@@ -27,7 +27,7 @@
     catch(err) {
     }
 //-->
-var data = {"i0":10,"i1":10,"i2":10,"i3":10,"i4":10,"i5":10,"i6":10,"i7":10,"i8":10,"i9":10,"i10":10,"i11":10,"i12":10,"i13":10,"i14":10,"i15":10,"i16":10,"i17":10,"i18":10,"i19":10,"i20":10,"i21":10,"i22":10,"i23":10,"i24":10,"i25":10,"i26":10,"i27":10};
+var data = {"i0":10,"i1":10,"i2":10,"i3":10,"i4":10,"i5":10,"i6":10,"i7":10,"i8":10,"i9":10,"i10":10,"i11":10,"i12":10,"i13":10,"i14":10,"i15":10,"i16":10,"i17":10,"i18":10,"i19":10,"i20":10,"i21":10,"i22":10,"i23":10,"i24":10,"i25":10,"i26":10,"i27":10,"i28":10};
 var tabs = {65535:["t0","All Methods"],2:["t2","Instance Methods"],8:["t4","Concrete Methods"]};
 var altColor = "altColor";
 var rowColor = "rowColor";
@@ -320,59 +320,66 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
 </tr>
 <tr id="i19" class="rowColor">
 <td class="colFirst"><code>void</code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#recoveryAborted()">recoveryAborted</a></span>()</code></th>
+<td class="colLast">
+<div class="block">The publisher exited with changes still missing.</div>
+</td>
+</tr>
+<tr id="i20" class="altColor">
+<td class="colFirst"><code>void</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#reStart(boolean)">reStart</a></span>&#8203;(boolean&nbsp;infiniteTry)</code></th>
 <td class="colLast">
 <div class="block">Restart the ReplicationBroker.</div>
 </td>
 </tr>
-<tr id="i20" class="altColor">
+<tr id="i21" class="rowColor">
 <td class="colFirst"><code>void</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#setGenerationID(long)">setGenerationID</a></span>&#8203;(long&nbsp;generationID)</code></th>
 <td class="colLast">
 <div class="block">Set the generation id - for test purpose.</div>
 </td>
 </tr>
-<tr id="i21" class="rowColor">
+<tr id="i22" class="altColor">
 <td class="colFirst"><code>void</code></td>
-<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#setRecoveryRequired(boolean)">setRecoveryRequired</a></span>&#8203;(boolean&nbsp;b)</code></th>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#setRecoveryRequired(boolean)">setRecoveryRequired</a></span>&#8203;(boolean&nbsp;required)</code></th>
 <td class="colLast">
-<div class="block">Set the connectRequiresRecovery to the provided value.</div>
+<div class="block">Sets the recovery state when a session requests missing changes or their publication completes.</div>
 </td>
 </tr>
-<tr id="i22" class="altColor">
+<tr id="i23" class="rowColor">
 <td class="colFirst"><code>void</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#setSoTimeout(int)">setSoTimeout</a></span>&#8203;(int&nbsp;timeout)</code></th>
 <td class="colLast">
 <div class="block">Set a timeout value.</div>
 </td>
 </tr>
-<tr id="i23" class="rowColor">
+<tr id="i24" class="altColor">
 <td class="colFirst"><code>void</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#signalStatusChange(org.opends.server.replication.common.ServerStatus)">signalStatusChange</a></span>&#8203;(<a href="../common/ServerStatus.html" title="enum in org.opends.server.replication.common">ServerStatus</a>&nbsp;newStatus)</code></th>
 <td class="colLast">
 <div class="block">Signals the RS we just entered a new status.</div>
 </td>
 </tr>
-<tr id="i24" class="altColor">
+<tr id="i25" class="rowColor">
 <td class="colFirst"><code>void</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#start()">start</a></span>()</code></th>
 <td class="colLast">
 <div class="block">Start the ReplicationBroker.</div>
 </td>
 </tr>
-<tr id="i25" class="rowColor">
+<tr id="i26" class="altColor">
 <td class="colFirst"><code>void</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#stop()">stop</a></span>()</code></th>
 <td class="colLast">
 <div class="block">Stop the server.</div>
 </td>
 </tr>
-<tr id="i26" class="altColor">
+<tr id="i27" class="rowColor">
 <td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a></code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#toString()">toString</a></span>()</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr id="i27" class="rowColor">
+<tr id="i28" class="altColor">
 <td class="colFirst"><code>void</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#updateWindowAfterReplay()">updateWindowAfterReplay</a></span>()</code></th>
 <td class="colLast">
@@ -564,11 +571,9 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
 <dd><code>session</code> - the session the recovery publishes on, as <a href="#getSession()"><code>getSession()</code></a> returned it
         when the recovery was started for it</dd>
 <dt><span class="returnLabel">Returns:</span></dt>
-<dd><code>false</code> if the broker refused the message: no replication
-         server was reachable, the session is not the one the broker publishes
-         on anymore, or the broker was stopped; <code>true</code> once the session
-         took it - which still drops it if it is closing, as it does any
-         message the broker publishes.</dd>
+<dd><code>true</code> if the session accepted the message, or <code>false</code> if
+         the broker no longer publishes on that session, was stopped, or the
+         session refused the message.</dd>
 </dl>
 </li>
 </ul>
@@ -836,16 +841,22 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
 <ul class="blockList">
 <li class="blockList">
 <h4>setRecoveryRequired</h4>
-<pre class="methodSignature">public&nbsp;void&nbsp;setRecoveryRequired&#8203;(boolean&nbsp;b)</pre>
-<div class="block">Set the connectRequiresRecovery to the provided value.
- This flag is used to indicate if a recovery of Update is necessary
- after a reconnection to a RS.
- It is the responsibility of the ReplicationDomain to set it during the
- sessionInitiated phase.</div>
+<pre class="methodSignature">public&nbsp;void&nbsp;setRecoveryRequired&#8203;(boolean&nbsp;required)</pre>
+<div class="block">Sets the recovery state when a session requests missing changes or their publication completes.</div>
 <dl>
 <dt><span class="paramLabel">Parameters:</span></dt>
-<dd><code>b</code> - the new value of the connectRequiresRecovery.</dd>
+<dd><code>required</code> - whether the session is waiting for its missing changes</dd>
 </dl>
+</li>
+</ul>
+<a id="recoveryAborted()">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>recoveryAborted</h4>
+<pre class="methodSignature">public&nbsp;void&nbsp;recoveryAborted()</pre>
+<div class="block">The publisher exited with changes still missing. Only a successful recovery releases the fence.</div>
 </li>
 </ul>
 <a id="toString()">

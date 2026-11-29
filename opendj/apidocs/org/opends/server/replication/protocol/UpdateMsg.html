@@ -27,7 +27,7 @@
     catch(err) {
     }
 //-->
-var data = {"i0":10,"i1":10,"i2":10,"i3":10,"i4":10,"i5":10,"i6":10,"i7":10,"i8":10,"i9":10,"i10":10,"i11":10,"i12":10,"i13":10,"i14":10,"i15":10,"i16":10,"i17":10};
+var data = {"i0":10,"i1":10,"i2":10,"i3":10,"i4":10,"i5":10,"i6":10,"i7":10,"i8":10,"i9":10,"i10":10,"i11":10,"i12":10,"i13":10,"i14":10,"i15":10,"i16":10,"i17":10,"i18":10,"i19":10};
 var tabs = {65535:["t0","All Methods"],2:["t2","Instance Methods"],8:["t4","Concrete Methods"]};
 var altColor = "altColor";
 var rowColor = "rowColor";
@@ -89,7 +89,7 @@ loadScripts(document, 'script');</script>
 <div>
 <ul class="subNavList">
 <li>Summary:&nbsp;</li>
-<li>Nested&nbsp;|&nbsp;</li>
+<li><a href="#nested.class.summary">Nested</a>&nbsp;|&nbsp;</li>
 <li><a href="#field.summary">Field</a>&nbsp;|&nbsp;</li>
 <li><a href="#constructor.summary">Constr</a>&nbsp;|&nbsp;</li>
 <li><a href="#method.summary">Method</a></li>
@@ -156,6 +156,31 @@ implements <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base
 <div class="summary">
 <ul class="blockList">
 <li class="blockList">
+<!-- ======== NESTED CLASS SUMMARY ======== -->
+<section>
+<ul class="blockList">
+<li class="blockList"><a id="nested.class.summary">
+<!--   -->
+</a>
+<h3>Nested Class Summary</h3>
+<table class="memberSummary">
+<caption><span>Nested Classes</span><span class="tabEnd">&nbsp;</span></caption>
+<tr>
+<th class="colFirst" scope="col">Modifier and Type</th>
+<th class="colSecond" scope="col">Class</th>
+<th class="colLast" scope="col">Description</th>
+</tr>
+<tr class="altColor">
+<td class="colFirst"><code>static interface&nbsp;</code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="UpdateMsg.AcknowledgementSender.html" title="interface in org.opends.server.replication.protocol">UpdateMsg.AcknowledgementSender</a></span></code></th>
+<td class="colLast">
+<div class="block">Sends a replay acknowledgement to the RS session that requested it.</div>
+</td>
+</tr>
+</table>
+</li>
+</ul>
+</section>
 <!-- =========== FIELD SUMMARY =========== -->
 <section>
 <ul class="blockList">
@@ -295,13 +320,20 @@ implements <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#equals(java.lang.Object)">equals</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/Object.html?is-external=true" title="class or interface in java.lang" class="externalLink">Object</a>&nbsp;obj)</code></th>
 </tr>
 <tr id="i5" class="rowColor">
+<td class="colFirst"><code><a href="UpdateMsg.AcknowledgementSender.html" title="interface in org.opends.server.replication.protocol">UpdateMsg.AcknowledgementSender</a></code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#getAcknowledgementSender()">getAcknowledgementSender</a></span>()</code></th>
+<td class="colLast">
+<div class="block">Returns the reply path for this delivery, or null if no reply was requested from this DS.</div>
+</td>
+</tr>
+<tr id="i6" class="altColor">
 <td class="colFirst"><code><a href="../common/AssuredMode.html" title="enum in org.opends.server.replication.common">AssuredMode</a></code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#getAssuredMode()">getAssuredMode</a></span>()</code></th>
 <td class="colLast">
 <div class="block">Get the assured mode in this message.</div>
 </td>
 </tr>
-<tr id="i6" class="altColor">
+<tr id="i7" class="rowColor">
 <td class="colFirst"><code>byte[]</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#getBytes()">getBytes</a></span>()</code></th>
 <td class="colLast">
@@ -309,7 +341,7 @@ implements <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base
  protocol version.</div>
 </td>
 </tr>
-<tr id="i7" class="rowColor">
+<tr id="i8" class="altColor">
 <td class="colFirst"><code>byte[]</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#getBytes(short)">getBytes</a></span>&#8203;(short&nbsp;protocolVersion)</code></th>
 <td class="colLast">
@@ -317,39 +349,39 @@ implements <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base
  force the protocol version.</div>
 </td>
 </tr>
-<tr id="i8" class="altColor">
+<tr id="i9" class="rowColor">
 <td class="colFirst"><code><a href="../common/CSN.html" title="class in org.opends.server.replication.common">CSN</a></code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#getCSN()">getCSN</a></span>()</code></th>
 <td class="colLast">
 <div class="block">Get the CSN from the message.</div>
 </td>
 </tr>
-<tr id="i9" class="rowColor">
+<tr id="i10" class="altColor">
 <td class="colFirst"><code>byte[]</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#getPayload()">getPayload</a></span>()</code></th>
 <td class="colLast">
 <div class="block">Get the payload of the UpdateMsg.</div>
 </td>
 </tr>
-<tr id="i10" class="altColor">
+<tr id="i11" class="rowColor">
 <td class="colFirst"><code>byte</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#getSafeDataLevel()">getSafeDataLevel</a></span>()</code></th>
 <td class="colLast">
 <div class="block">Get the safe data level in this message.</div>
 </td>
 </tr>
-<tr id="i11" class="rowColor">
+<tr id="i12" class="altColor">
 <td class="colFirst"><code>short</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#getVersion()">getVersion</a></span>()</code></th>
 <td class="colLast">
 <div class="block">Get the version included in the update message.</div>
 </td>
 </tr>
-<tr id="i12" class="altColor">
+<tr id="i13" class="rowColor">
 <td class="colFirst"><code>int</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#hashCode()">hashCode</a></span>()</code></th>
 </tr>
-<tr id="i13" class="rowColor">
+<tr id="i14" class="altColor">
 <td class="colFirst"><code>boolean</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#isAssured()">isAssured</a></span>()</code></th>
 <td class="colLast">
@@ -357,28 +389,35 @@ implements <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base
  Asynchronous or as an assured replication.</div>
 </td>
 </tr>
-<tr id="i14" class="altColor">
+<tr id="i15" class="rowColor">
+<td class="colFirst"><code>void</code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#setAcknowledgementSender(org.opends.server.replication.protocol.UpdateMsg.AcknowledgementSender)">setAcknowledgementSender</a></span>&#8203;(<a href="UpdateMsg.AcknowledgementSender.html" title="interface in org.opends.server.replication.protocol">UpdateMsg.AcknowledgementSender</a>&nbsp;sender)</code></th>
+<td class="colLast">
+<div class="block">Records where this delivery must be acknowledged after replay.</div>
+</td>
+</tr>
+<tr id="i16" class="altColor">
 <td class="colFirst"><code>void</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#setAssured(boolean)">setAssured</a></span>&#8203;(boolean&nbsp;assured)</code></th>
 <td class="colLast">
 <div class="block">Set the Update message as an assured message.</div>
 </td>
 </tr>
-<tr id="i15" class="rowColor">
+<tr id="i17" class="rowColor">
 <td class="colFirst"><code>void</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#setAssuredMode(org.opends.server.replication.common.AssuredMode)">setAssuredMode</a></span>&#8203;(<a href="../common/AssuredMode.html" title="enum in org.opends.server.replication.common">AssuredMode</a>&nbsp;assuredMode)</code></th>
 <td class="colLast">
 <div class="block">Set the assured mode.</div>
 </td>
 </tr>
-<tr id="i16" class="altColor">
+<tr id="i18" class="altColor">
 <td class="colFirst"><code>void</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#setSafeDataLevel(byte)">setSafeDataLevel</a></span>&#8203;(byte&nbsp;safeDataLevel)</code></th>
 <td class="colLast">
 <div class="block">Set the safe data level.</div>
 </td>
 </tr>
-<tr id="i17" class="rowColor">
+<tr id="i19" class="rowColor">
 <td class="colFirst"><code>int</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#size()">size</a></span>()</code></th>
 <td class="colLast">
@@ -526,6 +565,26 @@ implements <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base
 <dt><span class="returnLabel">Returns:</span></dt>
 <dd>the CSN</dd>
 </dl>
+</li>
+</ul>
+<a id="getAcknowledgementSender()">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>getAcknowledgementSender</h4>
+<pre class="methodSignature">public&nbsp;<a href="UpdateMsg.AcknowledgementSender.html" title="interface in org.opends.server.replication.protocol">UpdateMsg.AcknowledgementSender</a>&nbsp;getAcknowledgementSender()</pre>
+<div class="block">Returns the reply path for this delivery, or null if no reply was requested from this DS.</div>
+</li>
+</ul>
+<a id="setAcknowledgementSender(org.opends.server.replication.protocol.UpdateMsg.AcknowledgementSender)">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>setAcknowledgementSender</h4>
+<pre class="methodSignature">public&nbsp;void&nbsp;setAcknowledgementSender&#8203;(<a href="UpdateMsg.AcknowledgementSender.html" title="interface in org.opends.server.replication.protocol">UpdateMsg.AcknowledgementSender</a>&nbsp;sender)</pre>
+<div class="block">Records where this delivery must be acknowledged after replay.</div>
 </li>
 </ul>
 <a id="isAssured()">
@@ -843,7 +902,7 @@ implements <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base
 <div>
 <ul class="subNavList">
 <li>Summary:&nbsp;</li>
-<li>Nested&nbsp;|&nbsp;</li>
+<li><a href="#nested.class.summary">Nested</a>&nbsp;|&nbsp;</li>
 <li><a href="#field.summary">Field</a>&nbsp;|&nbsp;</li>
 <li><a href="#constructor.summary">Constr</a>&nbsp;|&nbsp;</li>
 <li><a href="#method.summary">Method</a></li>

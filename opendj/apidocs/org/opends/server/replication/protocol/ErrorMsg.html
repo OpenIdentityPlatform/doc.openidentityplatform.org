@@ -27,7 +27,7 @@
     catch(err) {
     }
 //-->
-var data = {"i0":10,"i1":10,"i2":10,"i3":10,"i4":10,"i5":10};
+var data = {"i0":10,"i1":10,"i2":10,"i3":10,"i4":10,"i5":10,"i6":10};
 var tabs = {65535:["t0","All Methods"],2:["t2","Instance Methods"],8:["t4","Concrete Methods"]};
 var altColor = "altColor";
 var rowColor = "rowColor";
@@ -199,6 +199,15 @@ extends <a href="RoutableMsg.html" title="class in org.opends.server.replication
 </td>
 </tr>
 <tr class="rowColor">
+<th class="colConstructorName" scope="row"><code><span class="memberNameLink"><a href="#%3Cinit%3E(int,int,org.forgerock.i18n.LocalizableMessage,java.lang.String)">ErrorMsg</a></span>&#8203;(int&nbsp;sender,
+        int&nbsp;destination,
+        org.forgerock.i18n.LocalizableMessage&nbsp;details,
+        <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a>&nbsp;initializationAttemptId)</code></th>
+<td class="colLast">
+<div class="block">Creates an error tied to the exporter's initialization attempt.</div>
+</td>
+</tr>
+<tr class="altColor">
 <th class="colConstructorName" scope="row"><code><span class="memberNameLink"><a href="#%3Cinit%3E(int,org.forgerock.i18n.LocalizableMessage)">ErrorMsg</a></span>&#8203;(int&nbsp;destination,
         org.forgerock.i18n.LocalizableMessage&nbsp;details)</code></th>
 <td class="colLast">
@@ -246,19 +255,24 @@ extends <a href="RoutableMsg.html" title="class in org.opends.server.replication
 </tr>
 <tr id="i3" class="rowColor">
 <td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a></code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#getInitializationAttemptId()">getInitializationAttemptId</a></span>()</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr id="i4" class="altColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a></code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#getMsgID()">getMsgID</a></span>()</code></th>
 <td class="colLast">
 <div class="block">Get the msgID from this message.</div>
 </td>
 </tr>
-<tr id="i4" class="altColor">
+<tr id="i5" class="rowColor">
 <td class="colFirst"><code>void</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#setCreationTime(long)">setCreationTime</a></span>&#8203;(long&nbsp;creationTime)</code></th>
 <td class="colLast">
 <div class="block">Get the creation time of this message.</div>
 </td>
 </tr>
-<tr id="i5" class="rowColor">
+<tr id="i6" class="altColor">
 <td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a></code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#toString()">toString</a></span>()</code></th>
 <td class="colLast">
@@ -321,6 +335,26 @@ extends <a href="RoutableMsg.html" title="class in org.opends.server.replication
 </dl>
 </li>
 </ul>
+<a id="&lt;init&gt;(int,int,org.forgerock.i18n.LocalizableMessage,java.lang.String)">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>ErrorMsg</h4>
+<pre>public&nbsp;ErrorMsg&#8203;(int&nbsp;sender,
+                int&nbsp;destination,
+                org.forgerock.i18n.LocalizableMessage&nbsp;details,
+                <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a>&nbsp;initializationAttemptId)</pre>
+<div class="block">Creates an error tied to the exporter's initialization attempt.</div>
+<dl>
+<dt><span class="paramLabel">Parameters:</span></dt>
+<dd><code>sender</code> - the server that refused the import</dd>
+<dd><code>destination</code> - the exporting server</dd>
+<dd><code>details</code> - the reason for the refusal</dd>
+<dd><code>initializationAttemptId</code> - the attempt identifier from the exporter's header, or null</dd>
+</dl>
+</li>
+</ul>
 <a id="&lt;init&gt;(int,org.forgerock.i18n.LocalizableMessage)">
 <!--   -->
 </a>
@@ -372,6 +406,19 @@ extends <a href="RoutableMsg.html" title="class in org.opends.server.replication
 <dl>
 <dt><span class="returnLabel">Returns:</span></dt>
 <dd>the msgID from this message.</dd>
+</dl>
+</li>
+</ul>
+<a id="getInitializationAttemptId()">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>getInitializationAttemptId</h4>
+<pre class="methodSignature">public&nbsp;<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a>&nbsp;getInitializationAttemptId()</pre>
+<dl>
+<dt><span class="returnLabel">Returns:</span></dt>
+<dd>the refused initialization attempt identifier, or null for an uncorrelated error</dd>
 </dl>
 </li>
 </ul>

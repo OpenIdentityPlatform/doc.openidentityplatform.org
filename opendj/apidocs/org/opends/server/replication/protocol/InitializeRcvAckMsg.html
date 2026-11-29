@@ -27,7 +27,7 @@
     catch(err) {
     }
 //-->
-var data = {"i0":10,"i1":10,"i2":10};
+var data = {"i0":10,"i1":10,"i2":10,"i3":10};
 var tabs = {65535:["t0","All Methods"],2:["t2","Instance Methods"],8:["t4","Concrete Methods"]};
 var altColor = "altColor";
 var rowColor = "rowColor";
@@ -202,6 +202,14 @@ extends <a href="RoutableMsg.html" title="class in org.opends.server.replication
 <div class="block">Create a new message..</div>
 </td>
 </tr>
+<tr class="rowColor">
+<th class="colConstructorName" scope="row"><code><span class="memberNameLink"><a href="#%3Cinit%3E(int,int,java.lang.String)">InitializeRcvAckMsg</a></span>&#8203;(int&nbsp;sender,
+                   int&nbsp;destination,
+                   <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a>&nbsp;initializationAttemptId)</code></th>
+<td class="colLast">
+<div class="block">Acknowledges readiness to receive the entries for a particular initialization.</div>
+</td>
+</tr>
 </table>
 </li>
 </ul>
@@ -228,13 +236,18 @@ extends <a href="RoutableMsg.html" title="class in org.opends.server.replication
 </td>
 </tr>
 <tr id="i1" class="rowColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a></code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#getInitializationAttemptId()">getInitializationAttemptId</a></span>()</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr id="i2" class="altColor">
 <td class="colFirst"><code>int</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#getNumAck()">getNumAck</a></span>()</code></th>
 <td class="colLast">
 <div class="block">Get the number of message acknowledged by this message.</div>
 </td>
 </tr>
-<tr id="i2" class="altColor">
+<tr id="i3" class="rowColor">
 <td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a></code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#toString()">toString</a></span>()</code></th>
 </tr>
@@ -279,7 +292,7 @@ extends <a href="RoutableMsg.html" title="class in org.opends.server.replication
 <a id="&lt;init&gt;(int,int,int)">
 <!--   -->
 </a>
-<ul class="blockListLast">
+<ul class="blockList">
 <li class="blockList">
 <h4>InitializeRcvAckMsg</h4>
 <pre>public&nbsp;InitializeRcvAckMsg&#8203;(int&nbsp;sender,
@@ -292,6 +305,24 @@ extends <a href="RoutableMsg.html" title="class in org.opends.server.replication
 <dd><code>destination</code> - The destination server or servers of this message.</dd>
 <dd><code>numAck</code> - The number of acknowledged messages.
                The window will be increase by this credit number.</dd>
+</dl>
+</li>
+</ul>
+<a id="&lt;init&gt;(int,int,java.lang.String)">
+<!--   -->
+</a>
+<ul class="blockListLast">
+<li class="blockList">
+<h4>InitializeRcvAckMsg</h4>
+<pre>public&nbsp;InitializeRcvAckMsg&#8203;(int&nbsp;sender,
+                           int&nbsp;destination,
+                           <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a>&nbsp;initializationAttemptId)</pre>
+<div class="block">Acknowledges readiness to receive the entries for a particular initialization.</div>
+<dl>
+<dt><span class="paramLabel">Parameters:</span></dt>
+<dd><code>sender</code> - the prepared importer</dd>
+<dd><code>destination</code> - the exporter</dd>
+<dd><code>initializationAttemptId</code> - the attempt identifier from the initialization header</dd>
 </dl>
 </li>
 </ul>
@@ -343,7 +374,7 @@ extends <a href="RoutableMsg.html" title="class in org.opends.server.replication
 <a id="getNumAck()">
 <!--   -->
 </a>
-<ul class="blockListLast">
+<ul class="blockList">
 <li class="blockList">
 <h4>getNumAck</h4>
 <pre class="methodSignature">public&nbsp;int&nbsp;getNumAck()</pre>
@@ -351,6 +382,19 @@ extends <a href="RoutableMsg.html" title="class in org.opends.server.replication
 <dl>
 <dt><span class="returnLabel">Returns:</span></dt>
 <dd>the number of message acknowledged by this message.</dd>
+</dl>
+</li>
+</ul>
+<a id="getInitializationAttemptId()">
+<!--   -->
+</a>
+<ul class="blockListLast">
+<li class="blockList">
+<h4>getInitializationAttemptId</h4>
+<pre class="methodSignature">public&nbsp;<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a>&nbsp;getInitializationAttemptId()</pre>
+<dl>
+<dt><span class="returnLabel">Returns:</span></dt>
+<dd>the preparation acknowledgement's attempt identifier, or null for an entry acknowledgement</dd>
 </dl>
 </li>
 </ul>

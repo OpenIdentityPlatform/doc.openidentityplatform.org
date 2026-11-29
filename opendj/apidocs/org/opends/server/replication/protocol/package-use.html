@@ -228,33 +228,41 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 </tr>
 <tbody>
 <tr class="altColor">
+<th class="colFirst" scope="row"><a href="class-use/AckMsg.html#org.opends.server.replication.protocol">AckMsg</a></th>
+<td class="colLast">
+<div class="block">AckMsg messages are used for acknowledging an update that has been sent
+ requesting an ack: update sent in Assured Mode, either safe data or safe
+ read sub mode.</div>
+</td>
+</tr>
+<tr class="rowColor">
 <th class="colFirst" scope="row"><a href="class-use/ByteArrayBuilder.html#org.opends.server.replication.protocol">ByteArrayBuilder</a></th>
 <td class="colLast">
 <div class="block">Byte array builder class encodes data into byte arrays to send messages over
  the replication protocol.</div>
 </td>
 </tr>
-<tr class="rowColor">
+<tr class="altColor">
 <th class="colFirst" scope="row"><a href="class-use/ByteArrayScanner.html#org.opends.server.replication.protocol">ByteArrayScanner</a></th>
 <td class="colLast">
 <div class="block">Byte array scanner class helps decode data from byte arrays received via
  messages over the replication protocol.</div>
 </td>
 </tr>
-<tr class="altColor">
+<tr class="rowColor">
 <th class="colFirst" scope="row"><a href="class-use/LDAPUpdateMsg.html#org.opends.server.replication.protocol">LDAPUpdateMsg</a></th>
 <td class="colLast">
 <div class="block">Abstract class that must be extended to define a message
  used for sending Updates between servers.</div>
 </td>
 </tr>
-<tr class="rowColor">
+<tr class="altColor">
 <th class="colFirst" scope="row"><a href="class-use/ModifyCommonMsg.html#org.opends.server.replication.protocol">ModifyCommonMsg</a></th>
 <td class="colLast">
 <div class="block">This class holds every common code for the modify messages (mod, moddn).</div>
 </td>
 </tr>
-<tr class="altColor">
+<tr class="rowColor">
 <th class="colFirst" scope="row"><a href="class-use/NotSupportedOldVersionPDUException.html#org.opends.server.replication.protocol">NotSupportedOldVersionPDUException</a></th>
 <td class="colLast">
 <div class="block">This exception should be raised by the un-serialization code of a PDU
@@ -265,21 +273,21 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
  the current protocol version (if it exists).</div>
 </td>
 </tr>
-<tr class="rowColor">
+<tr class="altColor">
 <th class="colFirst" scope="row"><a href="class-use/OperationContext.html#org.opends.server.replication.protocol">OperationContext</a></th>
 <td class="colLast">
 <div class="block">This class describe the replication context that is attached
  to each Operation using the SYNCHROCONTEXT key.</div>
 </td>
 </tr>
-<tr class="altColor">
+<tr class="rowColor">
 <th class="colFirst" scope="row"><a href="class-use/ReplicationMsg.html#org.opends.server.replication.protocol">ReplicationMsg</a></th>
 <td class="colLast">
 <div class="block">Abstract class that must be used when defining messages that can
  be sent for replication purpose between servers.</div>
 </td>
 </tr>
-<tr class="rowColor">
+<tr class="altColor">
 <th class="colFirst" scope="row"><a href="class-use/RoutableMsg.html#org.opends.server.replication.protocol">RoutableMsg</a></th>
 <td class="colLast">
 <div class="block">This is an abstract class of messages of the replication protocol for message
@@ -287,24 +295,30 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
  destination servers to which they should be sent.</div>
 </td>
 </tr>
-<tr class="altColor">
+<tr class="rowColor">
 <th class="colFirst" scope="row"><a href="class-use/Session.html#org.opends.server.replication.protocol">Session</a></th>
 <td class="colLast">
 <div class="block">This class defines a replication session using TLS.</div>
 </td>
 </tr>
-<tr class="rowColor">
+<tr class="altColor">
 <th class="colFirst" scope="row"><a href="class-use/StartMsg.html#org.opends.server.replication.protocol">StartMsg</a></th>
 <td class="colLast">
 <div class="block">This abstract message class is the superclass for start messages used
  by LDAP servers and Replication servers to initiate their communications.</div>
 </td>
 </tr>
-<tr class="altColor">
+<tr class="rowColor">
 <th class="colFirst" scope="row"><a href="class-use/UpdateMsg.html#org.opends.server.replication.protocol">UpdateMsg</a></th>
 <td class="colLast">
 <div class="block">Abstract class that must be extended to define a message
  used for sending Updates between servers.</div>
+</td>
+</tr>
+<tr class="altColor">
+<th class="colFirst" scope="row"><a href="class-use/UpdateMsg.AcknowledgementSender.html#org.opends.server.replication.protocol">UpdateMsg.AcknowledgementSender</a></th>
+<td class="colLast">
+<div class="block">Sends a replay acknowledgement to the RS session that requested it.</div>
 </td>
 </tr>
 </tbody>

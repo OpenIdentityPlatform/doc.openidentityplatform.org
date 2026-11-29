@@ -27,7 +27,7 @@
     catch(err) {
     }
 //-->
-var data = {"i0":10,"i1":10,"i2":10,"i3":10,"i4":6,"i5":10,"i6":10,"i7":10,"i8":10,"i9":6,"i10":10,"i11":10,"i12":10,"i13":10,"i14":10,"i15":10,"i16":10,"i17":10,"i18":10,"i19":10,"i20":10,"i21":10,"i22":10,"i23":10,"i24":10,"i25":10,"i26":10,"i27":10,"i28":10,"i29":10,"i30":10,"i31":10,"i32":10,"i33":10,"i34":10,"i35":10,"i36":10,"i37":10,"i38":10,"i39":10,"i40":10,"i41":10,"i42":10,"i43":10,"i44":10,"i45":10,"i46":10,"i47":10,"i48":6,"i49":10,"i50":10,"i51":10,"i52":10,"i53":10,"i54":10,"i55":10,"i56":10,"i57":10,"i58":10,"i59":10,"i60":10,"i61":6,"i62":10,"i63":10,"i64":10,"i65":10,"i66":10,"i67":10,"i68":10,"i69":10,"i70":10,"i71":10,"i72":10,"i73":10,"i74":10,"i75":10,"i76":10,"i77":10,"i78":10,"i79":10,"i80":10};
+var data = {"i0":10,"i1":10,"i2":10,"i3":10,"i4":6,"i5":10,"i6":10,"i7":10,"i8":10,"i9":6,"i10":10,"i11":10,"i12":10,"i13":10,"i14":10,"i15":10,"i16":10,"i17":10,"i18":10,"i19":10,"i20":10,"i21":10,"i22":10,"i23":10,"i24":10,"i25":10,"i26":10,"i27":10,"i28":10,"i29":10,"i30":10,"i31":10,"i32":10,"i33":10,"i34":10,"i35":10,"i36":10,"i37":10,"i38":10,"i39":10,"i40":10,"i41":10,"i42":10,"i43":10,"i44":10,"i45":10,"i46":10,"i47":10,"i48":6,"i49":10,"i50":10,"i51":10,"i52":10,"i53":10,"i54":10,"i55":10,"i56":10,"i57":10,"i58":10,"i59":10,"i60":10,"i61":10,"i62":6,"i63":10,"i64":10,"i65":10,"i66":10,"i67":10,"i68":10,"i69":10,"i70":10,"i71":10,"i72":10,"i73":10,"i74":10,"i75":10,"i76":10,"i77":10,"i78":10,"i79":10,"i80":10,"i81":10};
 var tabs = {65535:["t0","All Methods"],2:["t2","Instance Methods"],4:["t3","Abstract Methods"],8:["t4","Concrete Methods"]};
 var altColor = "altColor";
 var rowColor = "rowColor";
@@ -206,6 +206,13 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="ReplicationDomain.ImportExportContext.html" title="class in org.opends.server.replication.service">ReplicationDomain.ImportExportContext</a></span></code></th>
 <td class="colLast">
 <div class="block">This class contains the context related to an import or export launched on the domain.</div>
+</td>
+</tr>
+<tr class="rowColor">
+<td class="colFirst"><code>protected static interface&nbsp;</code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="ReplicationDomain.ImportPreparation.html" title="interface in org.opends.server.replication.service">ReplicationDomain.ImportPreparation</a></span></code></th>
+<td class="colLast">
+<div class="block">Reports that the importer is ready to receive entries.</div>
 </td>
 </tr>
 </table>
@@ -682,6 +689,14 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
 </td>
 </tr>
 <tr id="i49" class="rowColor">
+<td class="colFirst"><code>protected void</code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#importBackend(java.io.InputStream,org.opends.server.replication.service.ReplicationDomain.ImportPreparation)">importBackend</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/io/InputStream.html?is-external=true" title="class or interface in java.io" class="externalLink">InputStream</a>&nbsp;input,
+             <a href="ReplicationDomain.ImportPreparation.html" title="interface in org.opends.server.replication.service">ReplicationDomain.ImportPreparation</a>&nbsp;onPrepared)</code></th>
+<td class="colLast">
+<div class="block">Imports data and announces when preparation has completed and the exporter can start streaming.</div>
+</td>
+</tr>
+<tr id="i50" class="altColor">
 <td class="colFirst"><code>protected boolean</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#importInProgress()">importInProgress</a></span>()</code></th>
 <td class="colLast">
@@ -689,14 +704,14 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
  processed, that is an import which is replacing the data of this domain.</div>
 </td>
 </tr>
-<tr id="i50" class="altColor">
+<tr id="i51" class="rowColor">
 <td class="colFirst"><code>protected void</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#incProcessedUpdates()">incProcessedUpdates</a></span>()</code></th>
 <td class="colLast">
 <div class="block">Increment the number of processed updates.</div>
 </td>
 </tr>
-<tr id="i51" class="rowColor">
+<tr id="i52" class="altColor">
 <td class="colFirst"><code>void</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#initializeFromRemote(int,org.opends.server.backends.task.Task)">initializeFromRemote</a></span>&#8203;(int&nbsp;source,
                     <a href="../../backends/task/Task.html" title="class in org.opends.server.backends.task">Task</a>&nbsp;initTask)</code></th>
@@ -704,7 +719,7 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
 <div class="block">Initializes asynchronously this domain from a remote source server.</div>
 </td>
 </tr>
-<tr id="i52" class="altColor">
+<tr id="i53" class="rowColor">
 <td class="colFirst"><code>protected void</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#initializeRemote(int,int,org.opends.server.backends.task.Task,int)">initializeRemote</a></span>&#8203;(int&nbsp;serverToInitialize,
                 int&nbsp;serverRunningTheTask,
@@ -716,7 +731,7 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
  server that requests the initialization.</div>
 </td>
 </tr>
-<tr id="i53" class="rowColor">
+<tr id="i54" class="altColor">
 <td class="colFirst"><code>void</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#initializeRemote(int,org.opends.server.backends.task.Task)">initializeRemote</a></span>&#8203;(int&nbsp;target,
                 <a href="../../backends/task/Task.html" title="class in org.opends.server.backends.task">Task</a>&nbsp;initTask)</code></th>
@@ -724,28 +739,28 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
 <div class="block">Initializes a remote server from this server.</div>
 </td>
 </tr>
-<tr id="i54" class="altColor">
+<tr id="i55" class="rowColor">
 <td class="colFirst"><code>boolean</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#isAssured()">isAssured</a></span>()</code></th>
 <td class="colLast">
 <div class="block">Tells if assured replication is enabled for this domain.</div>
 </td>
 </tr>
-<tr id="i55" class="rowColor">
+<tr id="i56" class="altColor">
 <td class="colFirst"><code>boolean</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#isConnected()">isConnected</a></span>()</code></th>
 <td class="colLast">
 <div class="block">Check if the domain is connected to a ReplicationServer.</div>
 </td>
 </tr>
-<tr id="i56" class="altColor">
+<tr id="i57" class="rowColor">
 <td class="colFirst"><code>protected boolean</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#isCurrentListenerThread()">isCurrentListenerThread</a></span>()</code></th>
 <td class="colLast">
 <div class="block">Returns whether the calling thread is still the registered listener for this session.</div>
 </td>
 </tr>
-<tr id="i57" class="rowColor">
+<tr id="i58" class="altColor">
 <td class="colFirst"><code>protected boolean</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#isListenerShuttingDown()">isListenerShuttingDown</a></span>()</code></th>
 <td class="colLast">
@@ -753,14 +768,14 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
  shutdown.</div>
 </td>
 </tr>
-<tr id="i58" class="altColor">
+<tr id="i59" class="rowColor">
 <td class="colFirst"><code>protected boolean</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#isServicePermanentlyStopped()">isServicePermanentlyStopped</a></span>()</code></th>
 <td class="colLast">
 <div class="block">Returns whether a failed import has permanently stopped this service.</div>
 </td>
 </tr>
-<tr id="i59" class="rowColor">
+<tr id="i60" class="altColor">
 <td class="colFirst"><code>protected void</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#onSessionRestartSuppressed()">onSessionRestartSuppressed</a></span>()</code></th>
 <td class="colLast">
@@ -768,14 +783,14 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
  session was not restarted for it.</div>
 </td>
 </tr>
-<tr id="i60" class="altColor">
+<tr id="i61" class="rowColor">
 <td class="colFirst"><code>protected void</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#prepareWaitForAckIfAssuredEnabled(org.opends.server.replication.protocol.UpdateMsg)">prepareWaitForAckIfAssuredEnabled</a></span>&#8203;(<a href="../protocol/UpdateMsg.html" title="class in org.opends.server.replication.protocol">UpdateMsg</a>&nbsp;msg)</code></th>
 <td class="colLast">
 <div class="block">Prepare a message if it is to be sent in assured mode.</div>
 </td>
 </tr>
-<tr id="i61" class="rowColor">
+<tr id="i62" class="altColor">
 <td class="colFirst"><code>abstract boolean</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#processUpdate(org.opends.server.replication.protocol.UpdateMsg)">processUpdate</a></span>&#8203;(<a href="../protocol/UpdateMsg.html" title="class in org.opends.server.replication.protocol">UpdateMsg</a>&nbsp;updateMsg)</code></th>
 <td class="colLast">
@@ -783,7 +798,7 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
  remote replication entities.</div>
 </td>
 </tr>
-<tr id="i62" class="altColor">
+<tr id="i63" class="rowColor">
 <td class="colFirst"><code>protected void</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#processUpdateDone(org.opends.server.replication.protocol.UpdateMsg,java.lang.String)">processUpdateDone</a></span>&#8203;(<a href="../protocol/UpdateMsg.html" title="class in org.opends.server.replication.protocol">UpdateMsg</a>&nbsp;msg,
                  <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a>&nbsp;replayErrorMsg)</code></th>
@@ -793,14 +808,14 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
  update is completed.</div>
 </td>
 </tr>
-<tr id="i63" class="rowColor">
+<tr id="i64" class="altColor">
 <td class="colFirst"><code>boolean</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#publish(org.opends.server.replication.protocol.UpdateMsg)">publish</a></span>&#8203;(<a href="../protocol/UpdateMsg.html" title="class in org.opends.server.replication.protocol">UpdateMsg</a>&nbsp;msg)</code></th>
 <td class="colLast">
 <div class="block">Publish an <a href="../protocol/UpdateMsg.html" title="class in org.opends.server.replication.protocol"><code>UpdateMsg</code></a> to the Replication Service.</div>
 </td>
 </tr>
-<tr id="i64" class="altColor">
+<tr id="i65" class="rowColor">
 <td class="colFirst"><code>void</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#publishReplicaOfflineMsg()">publishReplicaOfflineMsg</a></span>()</code></th>
 <td class="colLast">
@@ -808,7 +823,7 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
  replica have been sent out.</div>
 </td>
 </tr>
-<tr id="i65" class="rowColor">
+<tr id="i66" class="altColor">
 <td class="colFirst"><code>protected void</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#readAssuredConfig(org.forgerock.opendj.server.config.server.ReplicationDomainCfg,boolean)">readAssuredConfig</a></span>&#8203;(<a href="../../../../forgerock/opendj/server/config/server/ReplicationDomainCfg.html" title="interface in org.forgerock.opendj.server.config.server">ReplicationDomainCfg</a>&nbsp;config,
                  boolean&nbsp;allowReconnection)</code></th>
@@ -816,7 +831,7 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
 <div class="block">Gets and stores the assured replication configuration parameters.</div>
 </td>
 </tr>
-<tr id="i66" class="altColor">
+<tr id="i67" class="rowColor">
 <td class="colFirst"><code>protected byte[]</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#receiveEntryBytes()">receiveEntryBytes</a></span>()</code></th>
 <td class="colLast">
@@ -824,14 +839,14 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
  initialize the domain (called by ReplLDIFInputStream).</div>
 </td>
 </tr>
-<tr id="i67" class="rowColor">
+<tr id="i68" class="altColor">
 <td class="colFirst"><code>void</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#resetGenerationId(java.lang.Long)">resetGenerationId</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/Long.html?is-external=true" title="class or interface in java.lang" class="externalLink">Long</a>&nbsp;generationIdNewValue)</code></th>
 <td class="colLast">
 <div class="block">Reset the generationId of this domain in the whole topology.</div>
 </td>
 </tr>
-<tr id="i68" class="altColor">
+<tr id="i69" class="rowColor">
 <td class="colFirst"><code>protected void</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#restartService()">restartService</a></span>()</code></th>
 <td class="colLast">
@@ -839,7 +854,7 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
  configuration which has just changed.</div>
 </td>
 </tr>
-<tr id="i69" class="rowColor">
+<tr id="i70" class="altColor">
 <td class="colFirst"><code>void</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#sessionInitiated(org.opends.server.replication.common.ServerStatus,org.opends.server.replication.common.ServerState)">sessionInitiated</a></span>&#8203;(<a href="../common/ServerStatus.html" title="enum in org.opends.server.replication.common">ServerStatus</a>&nbsp;initStatus,
                 <a href="../common/ServerState.html" title="class in org.opends.server.replication.common">ServerState</a>&nbsp;rsState)</code></th>
@@ -847,7 +862,7 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
 <div class="block">Set the initial status of the domain and perform necessary initializations.</div>
 </td>
 </tr>
-<tr id="i70" class="altColor">
+<tr id="i71" class="rowColor">
 <td class="colFirst"><code>boolean</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#setEclIncludes(int,java.util.Set,java.util.Set)">setEclIncludes</a></span>&#8203;(int&nbsp;serverId,
               <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/Set.html?is-external=true" title="class or interface in java.util" class="externalLink">Set</a>&lt;<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a>&gt;&nbsp;includeAttributes,
@@ -856,14 +871,14 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
 <div class="block">Set the attributes configured on a server to be included in the ECL.</div>
 </td>
 </tr>
-<tr id="i71" class="rowColor">
+<tr id="i72" class="altColor">
 <td class="colFirst"><code>void</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#setGenerationID(long)">setGenerationID</a></span>&#8203;(long&nbsp;generationId)</code></th>
 <td class="colLast">
 <div class="block">Sets the generationId for this replication domain.</div>
 </td>
 </tr>
-<tr id="i72" class="altColor">
+<tr id="i73" class="rowColor">
 <td class="colFirst"><code>void</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#setImportClaimHook(java.lang.Runnable)">setImportClaimHook</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/Runnable.html?is-external=true" title="class or interface in java.lang" class="externalLink">Runnable</a>&nbsp;hook)</code></th>
 <td class="colLast">
@@ -872,14 +887,14 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
  asked for, its read of the context the request claimed.</div>
 </td>
 </tr>
-<tr id="i73" class="rowColor">
+<tr id="i74" class="altColor">
 <td class="colFirst"><code>void</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#setServiceStopHook(java.lang.Runnable)">setServiceStopHook</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/Runnable.html?is-external=true" title="class or interface in java.lang" class="externalLink">Runnable</a>&nbsp;hook)</code></th>
 <td class="colLast">
 <div class="block">Sets what <a href="#disableService()"><code>disableService()</code></a> runs, under its locks, before it stops the broker.</div>
 </td>
 </tr>
-<tr id="i74" class="altColor">
+<tr id="i75" class="rowColor">
 <td class="colFirst"><code>protected void</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#signalNewStatus(org.opends.server.replication.common.StatusMachineEvent)">signalNewStatus</a></span>&#8203;(<a href="../common/StatusMachineEvent.html" title="enum in org.opends.server.replication.common">StatusMachineEvent</a>&nbsp;event)</code></th>
 <td class="colLast">
@@ -887,40 +902,40 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
  event.</div>
 </td>
 </tr>
-<tr id="i75" class="rowColor">
+<tr id="i76" class="altColor">
 <td class="colFirst"><code>void</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#startListenService()">startListenService</a></span>()</code></th>
 <td class="colLast">
 <div class="block">Starts the receiver side of the Replication Service.</div>
 </td>
 </tr>
-<tr id="i76" class="altColor">
+<tr id="i77" class="rowColor">
 <td class="colFirst"><code>void</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#startPublishService()">startPublishService</a></span>()</code></th>
 <td class="colLast">
 <div class="block">Start the publish mechanism of the Replication Service.</div>
 </td>
 </tr>
-<tr id="i77" class="rowColor">
+<tr id="i78" class="altColor">
 <td class="colFirst"><code>protected void</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#stopServiceAfterAbortedImport()">stopServiceAfterAbortedImport</a></span>()</code></th>
 <td class="colLast">
 <div class="block">Stops an import's session reversibly when preparation left its backend unavailable.</div>
 </td>
 </tr>
-<tr id="i78" class="altColor">
+<tr id="i79" class="rowColor">
 <td class="colFirst"><code>protected void</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#stopServicePermanently()">stopServicePermanently</a></span>()</code></th>
 <td class="colLast">
 <div class="block">Stops the broker without joining the listener which may be running this import.</div>
 </td>
 </tr>
-<tr id="i79" class="rowColor">
+<tr id="i80" class="altColor">
 <td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a></code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#toString()">toString</a></span>()</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr id="i80" class="altColor">
+<tr id="i81" class="rowColor">
 <td class="colFirst"><code>protected void</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#waitForAckIfAssuredEnabled(org.opends.server.replication.protocol.UpdateMsg)">waitForAckIfAssuredEnabled</a></span>&#8203;(<a href="../protocol/UpdateMsg.html" title="class in org.opends.server.replication.protocol">UpdateMsg</a>&nbsp;msg)</code></th>
 <td class="colLast">
@@ -2159,6 +2174,25 @@ protected final&nbsp;long&nbsp;getSessionGeneration()</pre>
                              the import should be reading entries.</dd>
 <dt><span class="throwsLabel">Throws:</span></dt>
 <dd><code><a href="../../types/DirectoryException.html" title="class in org.opends.server.types">DirectoryException</a></code> - When needed.</dd>
+</dl>
+</li>
+</ul>
+<a id="importBackend(java.io.InputStream,org.opends.server.replication.service.ReplicationDomain.ImportPreparation)">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>importBackend</h4>
+<pre class="methodSignature">protected&nbsp;void&nbsp;importBackend&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/io/InputStream.html?is-external=true" title="class or interface in java.io" class="externalLink">InputStream</a>&nbsp;input,
+                             <a href="ReplicationDomain.ImportPreparation.html" title="interface in org.opends.server.replication.service">ReplicationDomain.ImportPreparation</a>&nbsp;onPrepared)
+                      throws <a href="../../types/DirectoryException.html" title="class in org.opends.server.types">DirectoryException</a></pre>
+<div class="block">Imports data and announces when preparation has completed and the exporter can start streaming.</div>
+<dl>
+<dt><span class="paramLabel">Parameters:</span></dt>
+<dd><code>input</code> - the stream of entries</dd>
+<dd><code>onPrepared</code> - reports readiness before reading the stream</dd>
+<dt><span class="throwsLabel">Throws:</span></dt>
+<dd><code><a href="../../types/DirectoryException.html" title="class in org.opends.server.types">DirectoryException</a></code> - if the import fails</dd>
 </dl>
 </li>
 </ul>

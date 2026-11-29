@@ -27,7 +27,7 @@
     catch(err) {
     }
 //-->
-var data = {"i0":10,"i1":10,"i2":10,"i3":10};
+var data = {"i0":10,"i1":10,"i2":10,"i3":10,"i4":10};
 var tabs = {65535:["t0","All Methods"],2:["t2","Instance Methods"],8:["t4","Concrete Methods"]};
 var altColor = "altColor";
 var rowColor = "rowColor";
@@ -202,13 +202,24 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
 </tr>
 <tr id="i1" class="rowColor">
 <td class="colFirst"><code><a href="Session.html" title="class in org.opends.server.replication.protocol">Session</a></code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#createClientSession(java.net.Socket,int,java.lang.String,int,org.forgerock.opendj.ldap.DN)">createClientSession</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/net/Socket.html?is-external=true" title="class or interface in java.net" class="externalLink">Socket</a>&nbsp;socket,
+                   int&nbsp;soTimeout,
+                   <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a>&nbsp;role,
+                   int&nbsp;serverId,
+                   <a href="../../../../forgerock/opendj/ldap/DN.html" title="class in org.forgerock.opendj.ldap">DN</a>&nbsp;baseDN)</code></th>
+<td class="colLast">
+<div class="block">Creates a client session with optional per-attempt TLS diagnostics.</div>
+</td>
+</tr>
+<tr id="i2" class="altColor">
+<td class="colFirst"><code><a href="Session.html" title="class in org.opends.server.replication.protocol">Session</a></code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#createServerSession(java.net.Socket,int)">createServerSession</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/net/Socket.html?is-external=true" title="class or interface in java.net" class="externalLink">Socket</a>&nbsp;socket,
                    int&nbsp;soTimeout)</code></th>
 <td class="colLast">
 <div class="block">Create a new protocol session in the server role on the provided socket.</div>
 </td>
 </tr>
-<tr id="i2" class="altColor">
+<tr id="i3" class="rowColor">
 <td class="colFirst"><code>boolean</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#isSslEncryption()">isSslEncryption</a></span>()</code></th>
 <td class="colLast">
@@ -216,7 +227,7 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
  encrypted.</div>
 </td>
 </tr>
-<tr id="i3" class="rowColor">
+<tr id="i4" class="altColor">
 <td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a></code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#toString()">toString</a></span>()</code></th>
 </tr>
@@ -319,6 +330,37 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
            configuration problem.</dd>
 <dd><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/io/IOException.html?is-external=true" title="class or interface in java.io" class="externalLink">IOException</a></code> - If the protocol session could not be established for some other
            reason.</dd>
+</dl>
+</li>
+</ul>
+<a id="createClientSession(java.net.Socket,int,java.lang.String,int,org.forgerock.opendj.ldap.DN)">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>createClientSession</h4>
+<pre class="methodSignature">public&nbsp;<a href="Session.html" title="class in org.opends.server.replication.protocol">Session</a>&nbsp;createClientSession&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/net/Socket.html?is-external=true" title="class or interface in java.net" class="externalLink">Socket</a>&nbsp;socket,
+                                   int&nbsp;soTimeout,
+                                   <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a>&nbsp;role,
+                                   int&nbsp;serverId,
+                                   <a href="../../../../forgerock/opendj/ldap/DN.html" title="class in org.forgerock.opendj.ldap">DN</a>&nbsp;baseDN)
+                            throws <a href="../../../../forgerock/opendj/config/server/ConfigException.html" title="class in org.forgerock.opendj.config.server">ConfigException</a>,
+                                   <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/io/IOException.html?is-external=true" title="class or interface in java.io" class="externalLink">IOException</a></pre>
+<div class="block">Creates a client session with optional per-attempt TLS diagnostics. The
+ diagnostic records the socket endpoints before closing the socket, even
+ if the caller has already reported the outage.</div>
+<dl>
+<dt><span class="paramLabel">Parameters:</span></dt>
+<dd><code>socket</code> - The connected socket.</dd>
+<dd><code>soTimeout</code> - The socket timeout option.</dd>
+<dd><code>role</code> - The client role (DS or RS).</dd>
+<dd><code>serverId</code> - The client ID for the attempted session.</dd>
+<dd><code>baseDN</code> - The domain for the attempted session, or null to omit diagnostics.</dd>
+<dt><span class="returnLabel">Returns:</span></dt>
+<dd>The new protocol session.</dd>
+<dt><span class="throwsLabel">Throws:</span></dt>
+<dd><code><a href="../../../../forgerock/opendj/config/server/ConfigException.html" title="class in org.forgerock.opendj.config.server">ConfigException</a></code> - If the session configuration is invalid.</dd>
+<dd><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/io/IOException.html?is-external=true" title="class or interface in java.io" class="externalLink">IOException</a></code> - If the session cannot be established.</dd>
 </dl>
 </li>
 </ul>

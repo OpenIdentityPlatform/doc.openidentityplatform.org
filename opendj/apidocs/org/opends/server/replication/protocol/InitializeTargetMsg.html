@@ -27,7 +27,7 @@
     catch(err) {
     }
 //-->
-var data = {"i0":10,"i1":10,"i2":10,"i3":10,"i4":10,"i5":10};
+var data = {"i0":10,"i1":10,"i2":10,"i3":10,"i4":10,"i5":10,"i6":10};
 var tabs = {65535:["t0","All Methods"],2:["t2","Instance Methods"],8:["t4","Concrete Methods"]};
 var altColor = "altColor";
 var rowColor = "rowColor";
@@ -201,6 +201,18 @@ extends <a href="RoutableMsg.html" title="class in org.opends.server.replication
 <div class="block">Creates a InitializeTargetMsg.</div>
 </td>
 </tr>
+<tr class="rowColor">
+<th class="colConstructorName" scope="row"><code><span class="memberNameLink"><a href="#%3Cinit%3E(org.forgerock.opendj.ldap.DN,int,int,int,long,int,java.lang.String)">InitializeTargetMsg</a></span>&#8203;(<a href="../../../../forgerock/opendj/ldap/DN.html" title="class in org.forgerock.opendj.ldap">DN</a>&nbsp;baseDN,
+                   int&nbsp;serverID,
+                   int&nbsp;destination,
+                   int&nbsp;requestorID,
+                   long&nbsp;entryCount,
+                   int&nbsp;initWindow,
+                   <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a>&nbsp;initializationAttemptId)</code></th>
+<td class="colLast">
+<div class="block">Creates the header of an initialization that can accept a correlated preparation refusal.</div>
+</td>
+</tr>
 </table>
 </li>
 </ul>
@@ -241,20 +253,25 @@ extends <a href="RoutableMsg.html" title="class in org.opends.server.replication
 </td>
 </tr>
 <tr id="i3" class="rowColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a></code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#getInitializationAttemptId()">getInitializationAttemptId</a></span>()</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr id="i4" class="altColor">
 <td class="colFirst"><code>long</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#getInitiatorID()">getInitiatorID</a></span>()</code></th>
 <td class="colLast">
 <div class="block">Get the serverID of the server that initiated the export.</div>
 </td>
 </tr>
-<tr id="i4" class="altColor">
+<tr id="i5" class="rowColor">
 <td class="colFirst"><code>int</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#getInitWindow()">getInitWindow</a></span>()</code></th>
 <td class="colLast">
 <div class="block">Get the initializationWindow.</div>
 </td>
 </tr>
-<tr id="i5" class="rowColor">
+<tr id="i6" class="altColor">
 <td class="colFirst"><code>void</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#setInitWindow(int)">setInitWindow</a></span>&#8203;(int&nbsp;initWindow)</code></th>
 <td class="colLast">
@@ -302,7 +319,7 @@ extends <a href="RoutableMsg.html" title="class in org.opends.server.replication
 <a id="&lt;init&gt;(org.forgerock.opendj.ldap.DN,int,int,int,long,int)">
 <!--   -->
 </a>
-<ul class="blockListLast">
+<ul class="blockList">
 <li class="blockList">
 <h4>InitializeTargetMsg</h4>
 <pre>public&nbsp;InitializeTargetMsg&#8203;(<a href="../../../../forgerock/opendj/ldap/DN.html" title="class in org.forgerock.opendj.ldap">DN</a>&nbsp;baseDN,
@@ -320,6 +337,32 @@ extends <a href="RoutableMsg.html" title="class in org.opends.server.replication
 <dd><code>requestorID</code> - The server that initiates this export.</dd>
 <dd><code>entryCount</code> - The count of entries that will be sent.</dd>
 <dd><code>initWindow</code> - the initialization window.</dd>
+</dl>
+</li>
+</ul>
+<a id="&lt;init&gt;(org.forgerock.opendj.ldap.DN,int,int,int,long,int,java.lang.String)">
+<!--   -->
+</a>
+<ul class="blockListLast">
+<li class="blockList">
+<h4>InitializeTargetMsg</h4>
+<pre>public&nbsp;InitializeTargetMsg&#8203;(<a href="../../../../forgerock/opendj/ldap/DN.html" title="class in org.forgerock.opendj.ldap">DN</a>&nbsp;baseDN,
+                           int&nbsp;serverID,
+                           int&nbsp;destination,
+                           int&nbsp;requestorID,
+                           long&nbsp;entryCount,
+                           int&nbsp;initWindow,
+                           <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a>&nbsp;initializationAttemptId)</pre>
+<div class="block">Creates the header of an initialization that can accept a correlated preparation refusal.</div>
+<dl>
+<dt><span class="paramLabel">Parameters:</span></dt>
+<dd><code>baseDN</code> - the replicated suffix</dd>
+<dd><code>serverID</code> - the exporting server</dd>
+<dd><code>destination</code> - the importing server</dd>
+<dd><code>requestorID</code> - the server initiating the export</dd>
+<dd><code>entryCount</code> - the count of entries to export</dd>
+<dd><code>initWindow</code> - the initialization window</dd>
+<dd><code>initializationAttemptId</code> - the exporter-assigned attempt identifier, or null</dd>
 </dl>
 </li>
 </ul>
@@ -389,6 +432,19 @@ extends <a href="RoutableMsg.html" title="class in org.opends.server.replication
 <dl>
 <dt><span class="returnLabel">Returns:</span></dt>
 <dd>the initialization window.</dd>
+</dl>
+</li>
+</ul>
+<a id="getInitializationAttemptId()">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>getInitializationAttemptId</h4>
+<pre class="methodSignature">public&nbsp;<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a>&nbsp;getInitializationAttemptId()</pre>
+<dl>
+<dt><span class="returnLabel">Returns:</span></dt>
+<dd>the exporter-assigned attempt identifier, or null for an uncorrelated header</dd>
 </dl>
 </li>
 </ul>

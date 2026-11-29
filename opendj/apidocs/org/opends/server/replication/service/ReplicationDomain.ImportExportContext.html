@@ -27,7 +27,7 @@
     catch(err) {
     }
 //-->
-var data = {"i0":10,"i1":10,"i2":10,"i3":10,"i4":10,"i5":10,"i6":10};
+var data = {"i0":10,"i1":10,"i2":10,"i3":10,"i4":10,"i5":10,"i6":10,"i7":10};
 var tabs = {65535:["t0","All Methods"],2:["t2","Instance Methods"],8:["t4","Concrete Methods"]};
 var altColor = "altColor";
 var rowColor = "rowColor";
@@ -160,27 +160,34 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
 <th class="colLast" scope="col">Description</th>
 </tr>
 <tr id="i0" class="altColor">
+<td class="colFirst"><code>void</code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#failImportPreparation(org.opends.server.types.DirectoryException)">failImportPreparation</a></span>&#8203;(<a href="../../types/DirectoryException.html" title="class in org.opends.server.types">DirectoryException</a>&nbsp;failure)</code></th>
+<td class="colLast">
+<div class="block">Records a failure while draining replay and state saves before replacing the backend.</div>
+</td>
+</tr>
+<tr id="i1" class="rowColor">
 <td class="colFirst"><code><a href="../../types/DirectoryException.html" title="class in org.opends.server.types">DirectoryException</a></code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#getException()">getException</a></span>()</code></th>
 <td class="colLast">
 <div class="block">Get the exception that occurred during the import/export.</div>
 </td>
 </tr>
-<tr id="i1" class="rowColor">
+<tr id="i2" class="altColor">
 <td class="colFirst"><code>int</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#getExportTarget()">getExportTarget</a></span>()</code></th>
 <td class="colLast">
 <div class="block">Gets the server id of the exporting server.</div>
 </td>
 </tr>
-<tr id="i2" class="altColor">
+<tr id="i3" class="rowColor">
 <td class="colFirst"><code>int</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#getImportSource()">getImportSource</a></span>()</code></th>
 <td class="colLast">
 <div class="block">Gets the server id of the importing server.</div>
 </td>
 </tr>
-<tr id="i3" class="rowColor">
+<tr id="i4" class="altColor">
 <td class="colFirst"><code>int</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#getSlowestServer()">getSlowestServer</a></span>()</code></th>
 <td class="colLast">
@@ -188,14 +195,14 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
  EntryMsg id.</div>
 </td>
 </tr>
-<tr id="i4" class="altColor">
+<tr id="i5" class="rowColor">
 <td class="colFirst"><code>void</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#setException(org.opends.server.types.DirectoryException)">setException</a></span>&#8203;(<a href="../../types/DirectoryException.html" title="class in org.opends.server.types">DirectoryException</a>&nbsp;exception)</code></th>
 <td class="colLast">
 <div class="block">Set the exception that occurred during the import/export.</div>
 </td>
 </tr>
-<tr id="i5" class="rowColor">
+<tr id="i6" class="altColor">
 <td class="colFirst"><code>void</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#setExceptionIfNoneSet(org.opends.server.types.DirectoryException)">setExceptionIfNoneSet</a></span>&#8203;(<a href="../../types/DirectoryException.html" title="class in org.opends.server.types">DirectoryException</a>&nbsp;exception)</code></th>
 <td class="colLast">
@@ -203,7 +210,7 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
  was already set on this object.</div>
 </td>
 </tr>
-<tr id="i6" class="altColor">
+<tr id="i7" class="rowColor">
 <td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a></code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#toString()">toString</a></span>()</code></th>
 <td class="colLast">&nbsp;</td>
@@ -313,6 +320,20 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
 <dl>
 <dt><span class="paramLabel">Parameters:</span></dt>
 <dd><code>exception</code> - the exception that occurred during the import/export.</dd>
+</dl>
+</li>
+</ul>
+<a id="failImportPreparation(org.opends.server.types.DirectoryException)">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>failImportPreparation</h4>
+<pre class="methodSignature">public&nbsp;void&nbsp;failImportPreparation&#8203;(<a href="../../types/DirectoryException.html" title="class in org.opends.server.types">DirectoryException</a>&nbsp;failure)</pre>
+<div class="block">Records a failure while draining replay and state saves before replacing the backend.</div>
+<dl>
+<dt><span class="paramLabel">Parameters:</span></dt>
+<dd><code>failure</code> - the preparation failure</dd>
 </dl>
 </li>
 </ul>

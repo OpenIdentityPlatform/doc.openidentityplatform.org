@@ -27,8 +27,8 @@
     catch(err) {
     }
 //-->
-var data = {"i0":10,"i1":10,"i2":10,"i3":10,"i4":10,"i5":10,"i6":10,"i7":10,"i8":10,"i9":10,"i10":10,"i11":10,"i12":10,"i13":10,"i14":10,"i15":10,"i16":10,"i17":10};
-var tabs = {65535:["t0","All Methods"],2:["t2","Instance Methods"],8:["t4","Concrete Methods"]};
+var data = {"i0":10,"i1":10,"i2":10,"i3":10,"i4":10,"i5":10,"i6":10,"i7":10,"i8":10,"i9":10,"i10":10,"i11":10,"i12":10,"i13":10,"i14":9,"i15":10,"i16":10,"i17":10,"i18":10,"i19":10,"i20":10,"i21":10,"i22":10};
+var tabs = {65535:["t0","All Methods"],1:["t1","Static Methods"],2:["t2","Instance Methods"],8:["t4","Concrete Methods"]};
 var altColor = "altColor";
 var rowColor = "rowColor";
 var tableTab = "tableTab";
@@ -236,7 +236,7 @@ implements <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base
 </a>
 <h3>Method Summary</h3>
 <table class="memberSummary">
-<caption><span id="t0" class="activeTableTab"><span>All Methods</span><span class="tabEnd">&nbsp;</span></span><span id="t2" class="tableTab"><span><a href="javascript:show(2);">Instance Methods</a></span><span class="tabEnd">&nbsp;</span></span><span id="t4" class="tableTab"><span><a href="javascript:show(8);">Concrete Methods</a></span><span class="tabEnd">&nbsp;</span></span></caption>
+<caption><span id="t0" class="activeTableTab"><span>All Methods</span><span class="tabEnd">&nbsp;</span></span><span id="t1" class="tableTab"><span><a href="javascript:show(1);">Static Methods</a></span><span class="tabEnd">&nbsp;</span></span><span id="t2" class="tableTab"><span><a href="javascript:show(2);">Instance Methods</a></span><span class="tabEnd">&nbsp;</span></span><span id="t4" class="tableTab"><span><a href="javascript:show(8);">Concrete Methods</a></span><span class="tabEnd">&nbsp;</span></span></caption>
 <tr>
 <th class="colFirst" scope="col">Modifier and Type</th>
 <th class="colSecond" scope="col">Method</th>
@@ -252,13 +252,27 @@ implements <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base
 </td>
 </tr>
 <tr id="i1" class="rowColor">
+<td class="colFirst"><code>boolean</code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#abortOnHeartbeatTimeout(java.io.IOException)">abortOnHeartbeatTimeout</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/io/IOException.html?is-external=true" title="class or interface in java.io" class="externalLink">IOException</a>&nbsp;cause)</code></th>
+<td class="colLast">
+<div class="block">A planned switch uses its own deadline while the peer drains and stops sending heartbeats.</div>
+</td>
+</tr>
+<tr id="i2" class="altColor">
 <td class="colFirst"><code>void</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#close()">close</a></span>()</code></th>
 <td class="colLast">
 <div class="block">This method is called when the session with the remote must be closed.</div>
 </td>
 </tr>
-<tr id="i2" class="altColor">
+<tr id="i3" class="rowColor">
+<td class="colFirst"><code>boolean</code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#closeForSwitch(java.util.concurrent.Executor)">closeForSwitch</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/concurrent/Executor.html?is-external=true" title="class or interface in java.util.concurrent" class="externalLink">Executor</a>&nbsp;sender)</code></th>
+<td class="colLast">
+<div class="block">Stops admitting ordinary publications before scheduling the final write.</div>
+</td>
+</tr>
+<tr id="i4" class="altColor">
 <td class="colFirst"><code>boolean</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#closeInitiated()">closeInitiated</a></span>()</code></th>
 <td class="colLast">
@@ -266,7 +280,7 @@ implements <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base
  on this Session.</div>
 </td>
 </tr>
-<tr id="i3" class="rowColor">
+<tr id="i5" class="rowColor">
 <td class="colFirst"><code>long</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#getLastPublishTime()">getLastPublishTime</a></span>()</code></th>
 <td class="colLast">
@@ -274,7 +288,7 @@ implements <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base
  session.</div>
 </td>
 </tr>
-<tr id="i4" class="altColor">
+<tr id="i6" class="altColor">
 <td class="colFirst"><code>long</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#getLastReceiveTime()">getLastReceiveTime</a></span>()</code></th>
 <td class="colLast">
@@ -282,49 +296,70 @@ implements <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base
  session.</div>
 </td>
 </tr>
-<tr id="i5" class="rowColor">
+<tr id="i7" class="rowColor">
 <td class="colFirst"><code><a href="../../types/HostPort.html" title="class in org.opends.server.types">HostPort</a></code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#getLocalUrl()">getLocalUrl</a></span>()</code></th>
 <td class="colLast">
 <div class="block">Retrieve the local URL in the form host:port.</div>
 </td>
 </tr>
-<tr id="i6" class="altColor">
+<tr id="i8" class="altColor">
 <td class="colFirst"><code>short</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#getProtocolVersion()">getProtocolVersion</a></span>()</code></th>
 <td class="colLast">
 <div class="block">Returns the version of the protocol that is currently used.</div>
 </td>
 </tr>
-<tr id="i7" class="rowColor">
+<tr id="i9" class="rowColor">
 <td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a></code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#getReadableRemoteAddress()">getReadableRemoteAddress</a></span>()</code></th>
 <td class="colLast">
 <div class="block">Retrieve the human readable address of the remote server.</div>
 </td>
 </tr>
-<tr id="i8" class="altColor">
+<tr id="i10" class="altColor">
 <td class="colFirst"><code><a href="../../types/HostPort.html" title="class in org.opends.server.types">HostPort</a></code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#getRemoteAddress()">getRemoteAddress</a></span>()</code></th>
 <td class="colLast">
 <div class="block">Retrieve the IP address and port of the remote server.</div>
 </td>
 </tr>
-<tr id="i9" class="rowColor">
+<tr id="i11" class="rowColor">
+<td class="colFirst"><code>boolean</code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#isClosingForSwitch()">isClosingForSwitch</a></span>()</code></th>
+<td class="colLast">
+<div class="block">Returns whether ordinary publication has ended for a planned switch.</div>
+</td>
+</tr>
+<tr id="i12" class="altColor">
 <td class="colFirst"><code>boolean</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#isEncrypted()">isEncrypted</a></span>()</code></th>
 <td class="colLast">
 <div class="block">Determine whether the session is using a security layer.</div>
 </td>
 </tr>
-<tr id="i10" class="altColor">
+<tr id="i13" class="rowColor">
+<td class="colFirst"><code>boolean</code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#isSocketCloseRequested()">isSocketCloseRequested</a></span>()</code></th>
+<td class="colLast">
+<div class="block">Returns whether the local side requested closing the socket, including an abort.</div>
+</td>
+</tr>
+<tr id="i14" class="altColor">
+<td class="colFirst"><code>static long</code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#plannedSwitchTimeoutMillis(int)">plannedSwitchTimeoutMillis</a></span>&#8203;(int&nbsp;connectionTimeoutMillis)</code></th>
+<td class="colLast">
+<div class="block">A planned switch allows time for the stop exchange and for the peer's queue to drain.</div>
+</td>
+</tr>
+<tr id="i15" class="rowColor">
 <td class="colFirst"><code>void</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#publish(org.opends.server.replication.protocol.ReplicationMsg)">publish</a></span>&#8203;(<a href="ReplicationMsg.html" title="class in org.opends.server.replication.protocol">ReplicationMsg</a>&nbsp;msg)</code></th>
 <td class="colLast">
 <div class="block">Sends a replication message to the remote peer.</div>
 </td>
 </tr>
-<tr id="i11" class="rowColor">
+<tr id="i16" class="altColor">
 <td class="colFirst"><code>boolean</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#publish(org.opends.server.replication.protocol.ReplicationMsg,java.lang.Runnable)">publish</a></span>&#8203;(<a href="ReplicationMsg.html" title="class in org.opends.server.replication.protocol">ReplicationMsg</a>&nbsp;msg,
        <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/Runnable.html?is-external=true" title="class or interface in java.lang" class="externalLink">Runnable</a>&nbsp;whenWritten)</code></th>
@@ -333,21 +368,21 @@ implements <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base
  message has been written to the socket.</div>
 </td>
 </tr>
-<tr id="i12" class="altColor">
+<tr id="i17" class="rowColor">
 <td class="colFirst"><code><a href="ReplicationMsg.html" title="class in org.opends.server.replication.protocol">ReplicationMsg</a></code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#receive()">receive</a></span>()</code></th>
 <td class="colLast">
 <div class="block">Attempt to receive a ReplicationMsg.</div>
 </td>
 </tr>
-<tr id="i13" class="rowColor">
+<tr id="i18" class="altColor">
 <td class="colFirst"><code>void</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#run()">run</a></span>()</code></th>
 <td class="colLast">
 <div class="block">Run method for the Session.</div>
 </td>
 </tr>
-<tr id="i14" class="altColor">
+<tr id="i19" class="rowColor">
 <td class="colFirst"><code>void</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#setProtocolVersion(short)">setProtocolVersion</a></span>&#8203;(short&nbsp;version)</code></th>
 <td class="colLast">
@@ -355,21 +390,21 @@ implements <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base
  be used to record the version of the protocol that is currently used.</div>
 </td>
 </tr>
-<tr id="i15" class="rowColor">
+<tr id="i20" class="altColor">
 <td class="colFirst"><code>void</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#setSoTimeout(int)">setSoTimeout</a></span>&#8203;(int&nbsp;timeout)</code></th>
 <td class="colLast">
 <div class="block">Set a timeout value.</div>
 </td>
 </tr>
-<tr id="i16" class="altColor">
+<tr id="i21" class="rowColor">
 <td class="colFirst"><code>void</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#stopEncryption()">stopEncryption</a></span>()</code></th>
 <td class="colLast">
 <div class="block">Stop using the security layer, if there is any.</div>
 </td>
 </tr>
-<tr id="i17" class="rowColor">
+<tr id="i22" class="altColor">
 <td class="colFirst"><code>void</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#waitForStartup()">waitForStartup</a></span>()</code></th>
 <td class="colLast">
@@ -467,6 +502,60 @@ implements <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base
 </dl>
 </li>
 </ul>
+<a id="plannedSwitchTimeoutMillis(int)">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>plannedSwitchTimeoutMillis</h4>
+<pre class="methodSignature">public static&nbsp;long&nbsp;plannedSwitchTimeoutMillis&#8203;(int&nbsp;connectionTimeoutMillis)</pre>
+<div class="block">A planned switch allows time for the stop exchange and for the peer's queue to drain.</div>
+<dl>
+<dt><span class="paramLabel">Parameters:</span></dt>
+<dd><code>connectionTimeoutMillis</code> - the configured connection timeout</dd>
+<dt><span class="returnLabel">Returns:</span></dt>
+<dd>the maximum time to wait for the old session to finish</dd>
+</dl>
+</li>
+</ul>
+<a id="closeForSwitch(java.util.concurrent.Executor)">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>closeForSwitch</h4>
+<pre class="methodSignature">public&nbsp;boolean&nbsp;closeForSwitch&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/concurrent/Executor.html?is-external=true" title="class or interface in java.util.concurrent" class="externalLink">Executor</a>&nbsp;sender)</pre>
+<div class="block">Stops admitting ordinary publications before scheduling the final write. The broker
+ stays on the receiver and closes this session on the peer's reply or aborts
+ it at its deadline.</div>
+<dl>
+<dt><span class="paramLabel">Parameters:</span></dt>
+<dd><code>sender</code> - executor for the remaining writes and the StopMsg</dd>
+<dt><span class="returnLabel">Returns:</span></dt>
+<dd>whether the session entered the switch</dd>
+</dl>
+</li>
+</ul>
+<a id="isClosingForSwitch()">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>isClosingForSwitch</h4>
+<pre class="methodSignature">public&nbsp;boolean&nbsp;isClosingForSwitch()</pre>
+<div class="block">Returns whether ordinary publication has ended for a planned switch.</div>
+</li>
+</ul>
+<a id="isSocketCloseRequested()">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>isSocketCloseRequested</h4>
+<pre class="methodSignature">public&nbsp;boolean&nbsp;isSocketCloseRequested()</pre>
+<div class="block">Returns whether the local side requested closing the socket, including an abort.</div>
+</li>
+</ul>
 <a id="abort(java.io.IOException)">
 <!--   -->
 </a>
@@ -491,6 +580,16 @@ implements <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base
 <dt><span class="paramLabel">Parameters:</span></dt>
 <dd><code>cause</code> - why the session is given up, which it then reports as its error</dd>
 </dl>
+</li>
+</ul>
+<a id="abortOnHeartbeatTimeout(java.io.IOException)">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>abortOnHeartbeatTimeout</h4>
+<pre class="methodSignature">public&nbsp;boolean&nbsp;abortOnHeartbeatTimeout&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/io/IOException.html?is-external=true" title="class or interface in java.io" class="externalLink">IOException</a>&nbsp;cause)</pre>
+<div class="block">A planned switch uses its own deadline while the peer drains and stops sending heartbeats.</div>
 </li>
 </ul>
 <a id="closeInitiated()">
