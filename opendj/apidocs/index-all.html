@@ -126504,6 +126504,11 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <div class="block">Receives bytes related to an entry in the context of an import to
  initialize the domain (called by ReplLDIFInputStream).</div>
 </dd>
+<dt><span class="memberNameLink"><a href="org/opends/server/replication/protocol/Session.html#receiveFirstMessage()">receiveFirstMessage()</a></span> - Method in class org.opends.server.replication.protocol.<a href="org/opends/server/replication/protocol/Session.html" title="class in org.opends.server.replication.protocol">Session</a></dt>
+<dd>
+<div class="block">Receives the first message of a new connection, distinguishing a disconnect before
+ any frame bytes arrive from a frame interrupted during transmission.</div>
+</dd>
 <dt><span class="memberNameLink"><a href="org/opends/server/replication/server/DataServerHandler.html#receiveNewStatus(org.opends.server.replication.protocol.ChangeStatusMsg)">receiveNewStatus(ChangeStatusMsg)</a></span> - Method in class org.opends.server.replication.server.<a href="org/opends/server/replication/server/DataServerHandler.html" title="class in org.opends.server.replication.server">DataServerHandler</a></dt>
 <dd>
 <div class="block">Process message of a remote server changing his status.</div>
@@ -134389,6 +134394,10 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <dt><span class="memberNameLink"><a href="org/opends/server/replication/protocol/Session.html#%3Cinit%3E(java.net.Socket,javax.net.ssl.SSLSocket)">Session(Socket, SSLSocket)</a></span> - Constructor for class org.opends.server.replication.protocol.<a href="org/opends/server/replication/protocol/Session.html" title="class in org.opends.server.replication.protocol">Session</a></dt>
 <dd>
 <div class="block">Creates a new Session.</div>
+</dd>
+<dt><a href="org/opends/server/replication/protocol/Session.EarlyPeerDisconnectException.html" title="class in org.opends.server.replication.protocol"><span class="typeNameLink">Session.EarlyPeerDisconnectException</span></a> - Exception in <a href="org/opends/server/replication/protocol/package-summary.html">org.opends.server.replication.protocol</a></dt>
+<dd>
+<div class="block">The peer disconnected before sending any bytes of its first replication frame.</div>
 </dd>
 <dt><span class="memberNameLink"><a href="org/opends/server/replication/plugin/LDAPReplicationDomain.html#sessionInitiated(org.opends.server.replication.common.ServerStatus,org.opends.server.replication.common.ServerState)">sessionInitiated(ServerStatus, ServerState)</a></span> - Method in class org.opends.server.replication.plugin.<a href="org/opends/server/replication/plugin/LDAPReplicationDomain.html" title="class in org.opends.server.replication.plugin">LDAPReplicationDomain</a></dt>
 <dd>&nbsp;</dd>
