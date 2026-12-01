@@ -283,6 +283,11 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 </tr>
 <tbody>
 <tr class="altColor">
+<td class="colFirst"><code>boolean</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">LDAPClientConnection2.</span><code><span class="memberNameLink"><a href="../../../../forgerock/opendj/reactive/LDAPClientConnection2.html#removeOperationInProgress(org.opends.server.types.Operation)">removeOperationInProgress</a></span>&#8203;(<a href="../Operation.html" title="interface in org.opends.server.types">Operation</a>&nbsp;operation)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr class="rowColor">
 <td class="colFirst"><code>void</code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">LDAPClientConnection2.</span><code><span class="memberNameLink"><a href="../../../../forgerock/opendj/reactive/LDAPClientConnection2.html#sendResponse(org.opends.server.types.Operation)">sendResponse</a></span>&#8203;(<a href="../Operation.html" title="interface in org.opends.server.types">Operation</a>&nbsp;operation)</code></th>
 <td class="colLast">
@@ -470,6 +475,13 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 </td>
 </tr>
 <tr class="rowColor">
+<td class="colFirst"><code>boolean</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">ClientConnection.</span><code><span class="memberNameLink"><a href="../../api/ClientConnection.html#removeOperationInProgress(org.opends.server.types.Operation)">removeOperationInProgress</a></span>&#8203;(<a href="../Operation.html" title="interface in org.opends.server.types">Operation</a>&nbsp;operation)</code></th>
+<td class="colLast">
+<div class="block">Removes a completed operation from this connection.</div>
+</td>
+</tr>
+<tr class="altColor">
 <td class="colFirst"><code>abstract void</code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">ClientConnection.</span><code><span class="memberNameLink"><a href="../../api/ClientConnection.html#sendResponse(org.opends.server.types.Operation)">sendResponse</a></span>&#8203;(<a href="../Operation.html" title="interface in org.opends.server.types">Operation</a>&nbsp;operation)</code></th>
 <td class="colLast">
@@ -477,14 +489,14 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
  provided operation.</div>
 </td>
 </tr>
-<tr class="altColor">
+<tr class="rowColor">
 <td class="colFirst"><code>abstract void</code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">WorkQueue.</span><code><span class="memberNameLink"><a href="../../api/WorkQueue.html#submitOperation(org.opends.server.types.Operation)">submitOperation</a></span>&#8203;(<a href="../Operation.html" title="interface in org.opends.server.types">Operation</a>&nbsp;operation)</code></th>
 <td class="colLast">
 <div class="block">Submits an operation to be processed in the server.</div>
 </td>
 </tr>
-<tr class="rowColor">
+<tr class="altColor">
 <td class="colFirst"><code>abstract boolean</code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">WorkQueue.</span><code><span class="memberNameLink"><a href="../../api/WorkQueue.html#trySubmitOperation(org.opends.server.types.Operation)">trySubmitOperation</a></span>&#8203;(<a href="../Operation.html" title="interface in org.opends.server.types">Operation</a>&nbsp;operation)</code></th>
 <td class="colLast">
@@ -936,6 +948,18 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <div class="block">Runs all the necessary checks prior to adding an operation to the work
  queue.</div>
 </td>
+</tr>
+<tr class="rowColor">
+<td class="colFirst"><code>default void</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">QueueingStrategy.</span><code><span class="memberNameLink"><a href="../../core/QueueingStrategy.html#enqueueDeferredRequest(org.opends.server.types.Operation)">enqueueDeferredRequest</a></span>&#8203;(<a href="../Operation.html" title="interface in org.opends.server.types">Operation</a>&nbsp;operation)</code></th>
+<td class="colLast">
+<div class="block">Submits a request after its response-ordering dependencies have finished.</div>
+</td>
+</tr>
+<tr class="altColor">
+<td class="colFirst"><code>void</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">WorkQueueStrategy.</span><code><span class="memberNameLink"><a href="../../core/WorkQueueStrategy.html#enqueueDeferredRequest(org.opends.server.types.Operation)">enqueueDeferredRequest</a></span>&#8203;(<a href="../Operation.html" title="interface in org.opends.server.types">Operation</a>&nbsp;operation)</code></th>
+<td class="colLast">&nbsp;</td>
 </tr>
 <tr class="rowColor">
 <td class="colFirst"><code>void</code></td>

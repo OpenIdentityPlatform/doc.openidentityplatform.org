@@ -27,7 +27,7 @@
     catch(err) {
     }
 //-->
-var data = {"i0":10};
+var data = {"i0":10,"i1":10};
 var tabs = {65535:["t0","All Methods"],2:["t2","Instance Methods"],8:["t4","Concrete Methods"]};
 var altColor = "altColor";
 var rowColor = "rowColor";
@@ -183,6 +183,13 @@ implements <a href="QueueingStrategy.html" title="interface in org.opends.server
 </tr>
 <tr id="i0" class="altColor">
 <td class="colFirst"><code>void</code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#enqueueDeferredRequest(org.opends.server.types.Operation)">enqueueDeferredRequest</a></span>&#8203;(<a href="../types/Operation.html" title="interface in org.opends.server.types">Operation</a>&nbsp;operation)</code></th>
+<td class="colLast">
+<div class="block">Submits a request after its response-ordering dependencies have finished.</div>
+</td>
+</tr>
+<tr id="i1" class="rowColor">
+<td class="colFirst"><code>void</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#enqueueRequest(org.opends.server.types.Operation)">enqueueRequest</a></span>&#8203;(<a href="../types/Operation.html" title="interface in org.opends.server.types">Operation</a>&nbsp;operation)</code></th>
 <td class="colLast">
 <div class="block">Put the request in the work queue.</div>
@@ -234,7 +241,7 @@ implements <a href="QueueingStrategy.html" title="interface in org.opends.server
 <a id="enqueueRequest(org.opends.server.types.Operation)">
 <!--   -->
 </a>
-<ul class="blockListLast">
+<ul class="blockList">
 <li class="blockList">
 <h4>enqueueRequest</h4>
 <pre class="methodSignature">public&nbsp;void&nbsp;enqueueRequest&#8203;(<a href="../types/Operation.html" title="interface in org.opends.server.types">Operation</a>&nbsp;operation)
@@ -247,6 +254,26 @@ implements <a href="QueueingStrategy.html" title="interface in org.opends.server
 <dd><code>operation</code> - Operation to put in the work queue.</dd>
 <dt><span class="throwsLabel">Throws:</span></dt>
 <dd><code><a href="../types/DirectoryException.html" title="class in org.opends.server.types">DirectoryException</a></code> - If a problem occurs in the Directory Server.</dd>
+</dl>
+</li>
+</ul>
+<a id="enqueueDeferredRequest(org.opends.server.types.Operation)">
+<!--   -->
+</a>
+<ul class="blockListLast">
+<li class="blockList">
+<h4>enqueueDeferredRequest</h4>
+<pre class="methodSignature">public&nbsp;void&nbsp;enqueueDeferredRequest&#8203;(<a href="../types/Operation.html" title="interface in org.opends.server.types">Operation</a>&nbsp;operation)
+                            throws <a href="../types/DirectoryException.html" title="class in org.opends.server.types">DirectoryException</a></pre>
+<div class="block"><span class="descfrmTypeLabel">Description copied from interface:&nbsp;<code><a href="QueueingStrategy.html#enqueueDeferredRequest(org.opends.server.types.Operation)">QueueingStrategy</a></code></span></div>
+<div class="block">Submits a request after its response-ordering dependencies have finished.</div>
+<dl>
+<dt><span class="overrideSpecifyLabel">Specified by:</span></dt>
+<dd><code><a href="QueueingStrategy.html#enqueueDeferredRequest(org.opends.server.types.Operation)">enqueueDeferredRequest</a></code>&nbsp;in interface&nbsp;<code><a href="QueueingStrategy.html" title="interface in org.opends.server.core">QueueingStrategy</a></code></dd>
+<dt><span class="paramLabel">Parameters:</span></dt>
+<dd><code>operation</code> - Operation to put in the queue.</dd>
+<dt><span class="throwsLabel">Throws:</span></dt>
+<dd><code><a href="../types/DirectoryException.html" title="class in org.opends.server.types">DirectoryException</a></code> - If the request cannot be submitted.</dd>
 </dl>
 </li>
 </ul>

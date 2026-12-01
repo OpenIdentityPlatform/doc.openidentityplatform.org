@@ -27,7 +27,7 @@
     catch(err) {
     }
 //-->
-var data = {"i0":10,"i1":10,"i2":10,"i3":10,"i4":10,"i5":10,"i6":10,"i7":10,"i8":10,"i9":10,"i10":10,"i11":10,"i12":10,"i13":10,"i14":10,"i15":10,"i16":10,"i17":10,"i18":10,"i19":10,"i20":10,"i21":10,"i22":10,"i23":10,"i24":10,"i25":10,"i26":10,"i27":10,"i28":10,"i29":10,"i30":10,"i31":10,"i32":10,"i33":10};
+var data = {"i0":10,"i1":10,"i2":10,"i3":10,"i4":10,"i5":10,"i6":10,"i7":10,"i8":10,"i9":10,"i10":10,"i11":10,"i12":10,"i13":10,"i14":10,"i15":10,"i16":10,"i17":10,"i18":10,"i19":10,"i20":10,"i21":10,"i22":10,"i23":10,"i24":10,"i25":10,"i26":10,"i27":10,"i28":10,"i29":10,"i30":10,"i31":10,"i32":10,"i33":10,"i34":10};
 var tabs = {65535:["t0","All Methods"],2:["t2","Instance Methods"],8:["t4","Concrete Methods"]};
 var altColor = "altColor";
 var rowColor = "rowColor";
@@ -418,20 +418,27 @@ implements <a href="../../../opends/server/extensions/TLSCapableConnection.html"
 </td>
 </tr>
 <tr id="i29" class="rowColor">
+<td class="colFirst"><code>boolean</code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#removeOperationInProgress(org.opends.server.types.Operation)">removeOperationInProgress</a></span>&#8203;(<a href="../../../opends/server/types/Operation.html" title="interface in org.opends.server.types">Operation</a>&nbsp;operation)</code></th>
+<td class="colLast">
+<div class="block">Removes a completed operation from this connection.</div>
+</td>
+</tr>
+<tr id="i30" class="altColor">
 <td class="colFirst"><code>protected boolean</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#sendIntermediateResponseMessage(org.opends.server.types.IntermediateResponse)">sendIntermediateResponseMessage</a></span>&#8203;(<a href="../../../opends/server/types/IntermediateResponse.html" title="class in org.opends.server.types">IntermediateResponse</a>&nbsp;intermediateResponse)</code></th>
 <td class="colLast">
 <div class="block">Sends the provided intermediate response message to the client.</div>
 </td>
 </tr>
-<tr id="i30" class="altColor">
+<tr id="i31" class="rowColor">
 <td class="colFirst"><code>void</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#sendResponse(org.opends.server.types.Operation)">sendResponse</a></span>&#8203;(<a href="../../../opends/server/types/Operation.html" title="interface in org.opends.server.types">Operation</a>&nbsp;operation)</code></th>
 <td class="colLast">
 <div class="block">Sends a response to the client based on the information in the provided operation.</div>
 </td>
 </tr>
-<tr id="i31" class="rowColor">
+<tr id="i32" class="altColor">
 <td class="colFirst"><code>void</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#sendSearchEntry(org.opends.server.core.SearchOperation,org.opends.server.types.SearchResultEntry)">sendSearchEntry</a></span>&#8203;(<a href="../../../opends/server/core/SearchOperation.html" title="interface in org.opends.server.core">SearchOperation</a>&nbsp;searchOperation,
                <a href="../../../opends/server/types/SearchResultEntry.html" title="class in org.opends.server.types">SearchResultEntry</a>&nbsp;searchEntry)</code></th>
@@ -439,7 +446,7 @@ implements <a href="../../../opends/server/extensions/TLSCapableConnection.html"
 <div class="block">Sends the provided search result entry to the client.</div>
 </td>
 </tr>
-<tr id="i32" class="altColor">
+<tr id="i33" class="rowColor">
 <td class="colFirst"><code>boolean</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#sendSearchReference(org.opends.server.core.SearchOperation,org.opends.server.types.SearchResultReference)">sendSearchReference</a></span>&#8203;(<a href="../../../opends/server/core/SearchOperation.html" title="interface in org.opends.server.core">SearchOperation</a>&nbsp;searchOperation,
                    <a href="../../../opends/server/types/SearchResultReference.html" title="class in org.opends.server.types">SearchResultReference</a>&nbsp;searchReference)</code></th>
@@ -447,7 +454,7 @@ implements <a href="../../../opends/server/extensions/TLSCapableConnection.html"
 <div class="block">Sends the provided search result reference to the client.</div>
 </td>
 </tr>
-<tr id="i33" class="rowColor">
+<tr id="i34" class="altColor">
 <td class="colFirst"><code>void</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#toString(java.lang.StringBuilder)">toString</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/StringBuilder.html?is-external=true" title="class or interface in java.lang" class="externalLink">StringBuilder</a>&nbsp;buffer)</code></th>
 <td class="colLast">
@@ -835,6 +842,25 @@ implements <a href="../../../opends/server/extensions/TLSCapableConnection.html"
 <dt><span class="returnLabel">Returns:</span></dt>
 <dd><CODE>true</CODE> if the operation was found and removed from the set of operations in progress, or
          <CODE>false</CODE> if not.</dd>
+</dl>
+</li>
+</ul>
+<a id="removeOperationInProgress(org.opends.server.types.Operation)">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>removeOperationInProgress</h4>
+<pre class="methodSignature">public&nbsp;boolean&nbsp;removeOperationInProgress&#8203;(<a href="../../../opends/server/types/Operation.html" title="interface in org.opends.server.types">Operation</a>&nbsp;operation)</pre>
+<div class="block"><span class="descfrmTypeLabel">Description copied from class:&nbsp;<code><a href="../../../opends/server/api/ClientConnection.html#removeOperationInProgress(org.opends.server.types.Operation)">ClientConnection</a></code></span></div>
+<div class="block">Removes a completed operation from this connection.</div>
+<dl>
+<dt><span class="overrideSpecifyLabel">Overrides:</span></dt>
+<dd><code><a href="../../../opends/server/api/ClientConnection.html#removeOperationInProgress(org.opends.server.types.Operation)">removeOperationInProgress</a></code>&nbsp;in class&nbsp;<code><a href="../../../opends/server/api/ClientConnection.html" title="class in org.opends.server.api">ClientConnection</a></code></dd>
+<dt><span class="paramLabel">Parameters:</span></dt>
+<dd><code>operation</code> - The operation to remove.</dd>
+<dt><span class="returnLabel">Returns:</span></dt>
+<dd>Whether the operation was removed.</dd>
 </dl>
 </li>
 </ul>
