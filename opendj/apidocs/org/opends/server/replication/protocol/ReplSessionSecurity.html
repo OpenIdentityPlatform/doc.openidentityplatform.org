@@ -27,7 +27,7 @@
     catch(err) {
     }
 //-->
-var data = {"i0":10,"i1":10,"i2":10,"i3":10,"i4":10};
+var data = {"i0":10,"i1":10,"i2":10,"i3":10,"i4":10,"i5":10};
 var tabs = {65535:["t0","All Methods"],2:["t2","Instance Methods"],8:["t4","Concrete Methods"]};
 var altColor = "altColor";
 var rowColor = "rowColor";
@@ -220,6 +220,14 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
 </td>
 </tr>
 <tr id="i3" class="rowColor">
+<td class="colFirst"><code><a href="Session.html" title="class in org.opends.server.replication.protocol">Session</a></code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#createServerSessionOrThrow(java.net.Socket,int)">createServerSessionOrThrow</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/net/Socket.html?is-external=true" title="class or interface in java.net" class="externalLink">Socket</a>&nbsp;socket,
+                          int&nbsp;soTimeout)</code></th>
+<td class="colLast">
+<div class="block">Creates a server session and propagates TLS failures to the caller.</div>
+</td>
+</tr>
+<tr id="i4" class="altColor">
 <td class="colFirst"><code>boolean</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#isSslEncryption()">isSslEncryption</a></span>()</code></th>
 <td class="colLast">
@@ -227,7 +235,7 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
  encrypted.</div>
 </td>
 </tr>
-<tr id="i4" class="altColor">
+<tr id="i5" class="rowColor">
 <td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a></code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#toString()">toString</a></span>()</code></th>
 </tr>
@@ -380,12 +388,35 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
 <dd><code>socket</code> - The connected socket.</dd>
 <dd><code>soTimeout</code> - The socket timeout option to use for the protocol session.</dd>
 <dt><span class="returnLabel">Returns:</span></dt>
-<dd>The new protocol session.</dd>
+<dd>The new protocol session, or <code>null</code> if TLS negotiation raised an <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/javax/net/ssl/SSLException.html?is-external=true" title="class or interface in javax.net.ssl" class="externalLink"><code>SSLException</code></a>.</dd>
 <dt><span class="throwsLabel">Throws:</span></dt>
 <dd><code><a href="../../../../forgerock/opendj/config/server/ConfigException.html" title="class in org.forgerock.opendj.config.server">ConfigException</a></code> - If the protocol session could not be established due to a
            configuration problem.</dd>
 <dd><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/io/IOException.html?is-external=true" title="class or interface in java.io" class="externalLink">IOException</a></code> - If the protocol session could not be established for some other
            reason.</dd>
+</dl>
+</li>
+</ul>
+<a id="createServerSessionOrThrow(java.net.Socket,int)">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>createServerSessionOrThrow</h4>
+<pre class="methodSignature">public&nbsp;<a href="Session.html" title="class in org.opends.server.replication.protocol">Session</a>&nbsp;createServerSessionOrThrow&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/net/Socket.html?is-external=true" title="class or interface in java.net" class="externalLink">Socket</a>&nbsp;socket,
+                                          int&nbsp;soTimeout)
+                                   throws <a href="../../../../forgerock/opendj/config/server/ConfigException.html" title="class in org.forgerock.opendj.config.server">ConfigException</a>,
+                                          <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/io/IOException.html?is-external=true" title="class or interface in java.io" class="externalLink">IOException</a></pre>
+<div class="block">Creates a server session and propagates TLS failures to the caller.</div>
+<dl>
+<dt><span class="paramLabel">Parameters:</span></dt>
+<dd><code>socket</code> - the connected socket</dd>
+<dd><code>soTimeout</code> - the socket read timeout in milliseconds</dd>
+<dt><span class="returnLabel">Returns:</span></dt>
+<dd>the new protocol session</dd>
+<dt><span class="throwsLabel">Throws:</span></dt>
+<dd><code><a href="../../../../forgerock/opendj/config/server/ConfigException.html" title="class in org.forgerock.opendj.config.server">ConfigException</a></code> - if the session configuration is invalid</dd>
+<dd><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/io/IOException.html?is-external=true" title="class or interface in java.io" class="externalLink">IOException</a></code> - if the session cannot be established, including an <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/javax/net/ssl/SSLException.html?is-external=true" title="class or interface in javax.net.ssl" class="externalLink"><code>SSLException</code></a> from TLS negotiation</dd>
 </dl>
 </li>
 </ul>
