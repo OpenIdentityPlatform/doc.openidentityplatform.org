@@ -9589,6 +9589,11 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <div class="block">Waits for the ReplicaOfflineMsg of every provided domain to be forwarded, or for their grace
  periods or the provided deadline to expire.</div>
 </dd>
+<dt><span class="memberNameLink"><a href="org/opends/server/replication/protocol/Session.html#awaitShutdownExchange(long)">awaitShutdownExchange(long)</a></span> - Method in class org.opends.server.replication.protocol.<a href="org/opends/server/replication/protocol/Session.html" title="class in org.opends.server.replication.protocol">Session</a></dt>
+<dd>
+<div class="block">Waits for the reader to close this session after the stop exchange and aborts
+ a blocked read or write when the replication server's shared deadline expires.</div>
+</dd>
 <dt><span class="memberNameLink"><a href="org/opends/server/util/CronExecutorService.html#awaitTermination(long,java.util.concurrent.TimeUnit)">awaitTermination(long, TimeUnit)</a></span> - Method in class org.opends.server.util.<a href="org/opends/server/util/CronExecutorService.html" title="class in org.opends.server.util">CronExecutorService</a></dt>
 <dd>&nbsp;</dd>
 </dl>
@@ -14185,6 +14190,10 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 </dd>
 <dt><span class="memberNameLink"><a href="org/opends/server/tools/makeldif/MakeLDIFInputStream.html#closeEntryWriter()">closeEntryWriter()</a></span> - Method in class org.opends.server.tools.makeldif.<a href="org/opends/server/tools/makeldif/MakeLDIFInputStream.html" title="class in org.opends.server.tools.makeldif">MakeLDIFInputStream</a></dt>
 <dd>&nbsp;</dd>
+<dt><span class="memberNameLink"><a href="org/opends/server/replication/protocol/Session.html#closeForShutdown(java.util.concurrent.Executor)">closeForShutdown(Executor)</a></span> - Method in class org.opends.server.replication.protocol.<a href="org/opends/server/replication/protocol/Session.html" title="class in org.opends.server.replication.protocol">Session</a></dt>
+<dd>
+<div class="block">Sends the final frames of an established RS session while its reader remains active.</div>
+</dd>
 <dt><span class="memberNameLink"><a href="org/opends/server/replication/protocol/Session.html#closeForSwitch(java.util.concurrent.Executor)">closeForSwitch(Executor)</a></span> - Method in class org.opends.server.replication.protocol.<a href="org/opends/server/replication/protocol/Session.html" title="class in org.opends.server.replication.protocol">Session</a></dt>
 <dd>
 <div class="block">Stops admitting ordinary publications before scheduling the final write.</div>
@@ -103753,6 +103762,10 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <dd>&nbsp;</dd>
 <dt><span class="memberNameLink"><a href="org/opends/server/protocols/http/SdkConnectionAdapter.html#isClosed()">isClosed()</a></span> - Method in class org.opends.server.protocols.http.<a href="org/opends/server/protocols/http/SdkConnectionAdapter.html" title="class in org.opends.server.protocols.http">SdkConnectionAdapter</a></dt>
 <dd>&nbsp;</dd>
+<dt><span class="memberNameLink"><a href="org/opends/server/replication/protocol/Session.html#isClosingForShutdown()">isClosingForShutdown()</a></span> - Method in class org.opends.server.replication.protocol.<a href="org/opends/server/replication/protocol/Session.html" title="class in org.opends.server.replication.protocol">Session</a></dt>
+<dd>
+<div class="block">Returns whether the shutdown and reader own the teardown of this RS session.</div>
+</dd>
 <dt><span class="memberNameLink"><a href="org/opends/server/replication/protocol/Session.html#isClosingForSwitch()">isClosingForSwitch()</a></span> - Method in class org.opends.server.replication.protocol.<a href="org/opends/server/replication/protocol/Session.html" title="class in org.opends.server.replication.protocol">Session</a></dt>
 <dd>
 <div class="block">Returns whether ordinary publication has ended for a planned switch.</div>
@@ -130457,6 +130470,10 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <dt><span class="memberNameLink"><a href="org/forgerock/opendj/server/embedded/ReplicationParameters.html#replicationParams()">replicationParams()</a></span> - Static method in class org.forgerock.opendj.server.embedded.<a href="org/forgerock/opendj/server/embedded/ReplicationParameters.html" title="class in org.forgerock.opendj.server.embedded">ReplicationParameters</a></dt>
 <dd>
 <div class="block">Creates a builder for the replication parameters.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="org/opends/server/replication/protocol/Session.html#replicationPeerStopped()">replicationPeerStopped()</a></span> - Method in class org.opends.server.replication.protocol.<a href="org/opends/server/replication/protocol/Session.html" title="class in org.opends.server.replication.protocol">Session</a></dt>
+<dd>
+<div class="block">Records the peer RS's final frame.</div>
 </dd>
 <dt><span class="memberNameLink"><a href="org/opends/guitools/controlpanel/util/ConfigReader.html#replicationPort">replicationPort</a></span> - Variable in class org.opends.guitools.controlpanel.util.<a href="org/opends/guitools/controlpanel/util/ConfigReader.html" title="class in org.opends.guitools.controlpanel.util">ConfigReader</a></dt>
 <dd>

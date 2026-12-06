@@ -633,12 +633,10 @@ extends <a href="ServerHandler.html" title="class in org.opends.server.replicati
 <div class="block">Connect the hosting RS to the RS represented by THIS handler
  on an outgoing connection.
  <p>
- A handshake which does not complete is aborted rather than thrown out of here, and
- three of its eight aborts carry no message at all: a peer which stops the handshake
- answers with a <a href="../protocol/StopMsg.html" title="class in org.opends.server.replication.protocol"><code>StopMsg</code></a>, which <code>Session.close()</code> publishes for every
- abort of its own, and <a href="ServerHandler.html#abortStart(org.forgerock.i18n.LocalizableMessage)"><code>ServerHandler.abortStart(org.forgerock.i18n.LocalizableMessage)</code></a> logs nothing when the reason is null. The
- caller is what is left to tell a connection from an attempt which only reached the
- replication port of a peer.</div>
+ A handshake which does not complete is aborted rather than thrown out of here.
+ A peer may stop the handshake with a <a href="../protocol/StopMsg.html" title="class in org.opends.server.replication.protocol"><code>StopMsg</code></a>, and <a href="ServerHandler.html#abortStart(org.forgerock.i18n.LocalizableMessage)"><code>ServerHandler.abortStart(org.forgerock.i18n.LocalizableMessage)</code></a>
+ logs nothing when the reason is null. The caller distinguishes a completed
+ connection from an attempt that reached the peer's replication port.</div>
 <dl>
 <dt><span class="paramLabel">Parameters:</span></dt>
 <dd><code>baseDN</code> - The baseDN</dd>
