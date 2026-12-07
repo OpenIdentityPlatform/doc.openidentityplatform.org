@@ -673,33 +673,40 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <tbody>
 <tr class="altColor">
 <td class="colFirst"><code><a href="../CSN.html" title="class in org.opends.server.replication.common">CSN</a></code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">ChangelogCoverageMsg.</span><code><span class="memberNameLink"><a href="../../protocol/ChangelogCoverageMsg.html#getAfter()">getAfter</a></span>()</code></th>
+<td class="colLast">
+<div class="block">Returns the exclusive lower bound, or null to start with the oldest retained CSN.</div>
+</td>
+</tr>
+<tr class="rowColor">
+<td class="colFirst"><code><a href="../CSN.html" title="class in org.opends.server.replication.common">CSN</a></code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">AckMsg.</span><code><span class="memberNameLink"><a href="../../protocol/AckMsg.html#getCSN()">getCSN</a></span>()</code></th>
 <td class="colLast">
 <div class="block">Get the CSN from the message.</div>
 </td>
 </tr>
-<tr class="rowColor">
+<tr class="altColor">
 <td class="colFirst"><code><a href="../CSN.html" title="class in org.opends.server.replication.common">CSN</a></code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">ChangeTimeHeartbeatMsg.</span><code><span class="memberNameLink"><a href="../../protocol/ChangeTimeHeartbeatMsg.html#getCSN()">getCSN</a></span>()</code></th>
 <td class="colLast">
 <div class="block">Get a CSN with the transmitted change time.</div>
 </td>
 </tr>
-<tr class="altColor">
+<tr class="rowColor">
 <td class="colFirst"><code><a href="../CSN.html" title="class in org.opends.server.replication.common">CSN</a></code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">OperationContext.</span><code><span class="memberNameLink"><a href="../../protocol/OperationContext.html#getCSN()">getCSN</a></span>()</code></th>
 <td class="colLast">
 <div class="block">Gets the CSN of the Operation.</div>
 </td>
 </tr>
-<tr class="rowColor">
+<tr class="altColor">
 <td class="colFirst"><code>static <a href="../CSN.html" title="class in org.opends.server.replication.common">CSN</a></code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">OperationContext.</span><code><span class="memberNameLink"><a href="../../protocol/OperationContext.html#getCSN(org.opends.server.types.Operation)">getCSN</a></span>&#8203;(<a href="../../../types/Operation.html" title="interface in org.opends.server.types">Operation</a>&nbsp;op)</code></th>
 <td class="colLast">
 <div class="block">Get the CSN of an operation.</div>
 </td>
 </tr>
-<tr class="altColor">
+<tr class="rowColor">
 <td class="colFirst"><code>static <a href="../CSN.html" title="class in org.opends.server.replication.common">CSN</a></code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">OperationContext.</span><code><span class="memberNameLink"><a href="../../protocol/OperationContext.html#getCSN(org.opends.server.types.operation.PluginOperation)">getCSN</a></span>&#8203;(<a href="../../../types/operation/PluginOperation.html" title="interface in org.opends.server.types.operation">PluginOperation</a>&nbsp;op)</code></th>
 <td class="colLast">
@@ -707,11 +714,18 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
  attached to the provided operation.</div>
 </td>
 </tr>
-<tr class="rowColor">
+<tr class="altColor">
 <td class="colFirst"><code><a href="../CSN.html" title="class in org.opends.server.replication.common">CSN</a></code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">UpdateMsg.</span><code><span class="memberNameLink"><a href="../../protocol/UpdateMsg.html#getCSN()">getCSN</a></span>()</code></th>
 <td class="colLast">
 <div class="block">Get the CSN from the message.</div>
+</td>
+</tr>
+<tr class="rowColor">
+<td class="colFirst"><code><a href="../CSN.html" title="class in org.opends.server.replication.common">CSN</a></code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">ChangelogCoverageMsg.</span><code><span class="memberNameLink"><a href="../../protocol/ChangelogCoverageMsg.html#getThrough()">getThrough</a></span>()</code></th>
+<td class="colLast">
+<div class="block">Returns the inclusive upper bound.</div>
 </td>
 </tr>
 <tr class="altColor">
@@ -811,20 +825,29 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 </td>
 </tr>
 <tr class="rowColor">
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="../../protocol/ChangelogCoverageMsg.html#%3Cinit%3E(int,long,org.opends.server.replication.common.CSN,org.opends.server.replication.common.CSN)">ChangelogCoverageMsg</a></span>&#8203;(int&nbsp;requestId,
+                    long&nbsp;generationId,
+                    <a href="../CSN.html" title="class in org.opends.server.replication.common">CSN</a>&nbsp;after,
+                    <a href="../CSN.html" title="class in org.opends.server.replication.common">CSN</a>&nbsp;through)</code></th>
+<td class="colLast">
+<div class="block">Creates a request for the given interval in the replication generation.</div>
+</td>
+</tr>
+<tr class="altColor">
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="../../protocol/ChangeTimeHeartbeatMsg.html#%3Cinit%3E(org.opends.server.replication.common.CSN)">ChangeTimeHeartbeatMsg</a></span>&#8203;(<a href="../CSN.html" title="class in org.opends.server.replication.common">CSN</a>&nbsp;csn)</code></th>
 <td class="colLast">
 <div class="block">Constructor of a Change Time Heartbeat message providing the change time
  value in a CSN.</div>
 </td>
 </tr>
-<tr class="altColor">
+<tr class="rowColor">
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="../../protocol/DeleteContext.html#%3Cinit%3E(org.opends.server.replication.common.CSN,java.lang.String)">DeleteContext</a></span>&#8203;(<a href="../CSN.html" title="class in org.opends.server.replication.common">CSN</a>&nbsp;csn,
              <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a>&nbsp;entryUUID)</code></th>
 <td class="colLast">
 <div class="block">Creates a new DeleteContext with the provided information.</div>
 </td>
 </tr>
-<tr class="rowColor">
+<tr class="altColor">
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="../../protocol/DeleteMsg.html#%3Cinit%3E(org.forgerock.opendj.ldap.DN,org.opends.server.replication.common.CSN,java.lang.String)">DeleteMsg</a></span>&#8203;(<a href="../../../../../forgerock/opendj/ldap/DN.html" title="class in org.forgerock.opendj.ldap">DN</a>&nbsp;dn,
          <a href="../CSN.html" title="class in org.opends.server.replication.common">CSN</a>&nbsp;csn,
          <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a>&nbsp;entryUUID)</code></th>
@@ -832,7 +855,7 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <div class="block">Creates a new delete message.</div>
 </td>
 </tr>
-<tr class="altColor">
+<tr class="rowColor">
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="../../protocol/ModifyCommonMsg.html#%3Cinit%3E(org.opends.server.replication.common.CSN,java.lang.String,org.forgerock.opendj.ldap.DN)">ModifyCommonMsg</a></span>&#8203;(<a href="../CSN.html" title="class in org.opends.server.replication.common">CSN</a>&nbsp;csn,
                <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a>&nbsp;entryUUID,
                <a href="../../../../../forgerock/opendj/ldap/DN.html" title="class in org.forgerock.opendj.ldap">DN</a>&nbsp;dn)</code></th>
@@ -840,14 +863,14 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <div class="block">Creates a new ModifyCommonMsg with the given informations.</div>
 </td>
 </tr>
-<tr class="rowColor">
+<tr class="altColor">
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="../../protocol/ModifyContext.html#%3Cinit%3E(org.opends.server.replication.common.CSN,java.lang.String)">ModifyContext</a></span>&#8203;(<a href="../CSN.html" title="class in org.opends.server.replication.common">CSN</a>&nbsp;csn,
              <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a>&nbsp;entryUUID)</code></th>
 <td class="colLast">
 <div class="block">Creates a new Modify Context with the provided parameters.</div>
 </td>
 </tr>
-<tr class="altColor">
+<tr class="rowColor">
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="../../protocol/ModifyDnContext.html#%3Cinit%3E(org.opends.server.replication.common.CSN,java.lang.String,java.lang.String)">ModifyDnContext</a></span>&#8203;(<a href="../CSN.html" title="class in org.opends.server.replication.common">CSN</a>&nbsp;csn,
                <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a>&nbsp;entryUUID,
                <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a>&nbsp;newSuperiorEntryUUID)</code></th>
@@ -855,7 +878,7 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <div class="block">Creates a new ModifyDN Context with the provided parameters.</div>
 </td>
 </tr>
-<tr class="rowColor">
+<tr class="altColor">
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="../../protocol/ModifyDNMsg.html#%3Cinit%3E(org.forgerock.opendj.ldap.DN,org.opends.server.replication.common.CSN,java.lang.String,java.lang.String,boolean,java.lang.String,java.lang.String)">ModifyDNMsg</a></span>&#8203;(<a href="../../../../../forgerock/opendj/ldap/DN.html" title="class in org.forgerock.opendj.ldap">DN</a>&nbsp;dn,
            <a href="../CSN.html" title="class in org.opends.server.replication.common">CSN</a>&nbsp;csn,
            <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a>&nbsp;entryUUID,
@@ -867,7 +890,7 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <div class="block">Construct a new Modify DN message (no mods).</div>
 </td>
 </tr>
-<tr class="altColor">
+<tr class="rowColor">
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="../../protocol/ModifyDNMsg.html#%3Cinit%3E(org.forgerock.opendj.ldap.DN,org.opends.server.replication.common.CSN,java.lang.String,java.lang.String,boolean,java.lang.String,java.lang.String,java.util.List)">ModifyDNMsg</a></span>&#8203;(<a href="../../../../../forgerock/opendj/ldap/DN.html" title="class in org.forgerock.opendj.ldap">DN</a>&nbsp;dn,
            <a href="../CSN.html" title="class in org.opends.server.replication.common">CSN</a>&nbsp;csn,
            <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a>&nbsp;entryUUID,
@@ -880,7 +903,7 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <div class="block">Construct a new Modify DN message (with mods).</div>
 </td>
 </tr>
-<tr class="rowColor">
+<tr class="altColor">
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="../../protocol/ModifyMsg.html#%3Cinit%3E(org.opends.server.replication.common.CSN,org.forgerock.opendj.ldap.DN,java.util.List,java.lang.String)">ModifyMsg</a></span>&#8203;(<a href="../CSN.html" title="class in org.opends.server.replication.common">CSN</a>&nbsp;csn,
          <a href="../../../../../forgerock/opendj/ldap/DN.html" title="class in org.forgerock.opendj.ldap">DN</a>&nbsp;dn,
          <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/List.html?is-external=true" title="class or interface in java.util" class="externalLink">List</a>&lt;<a href="../../../types/Modification.html" title="class in org.opends.server.types">Modification</a>&gt;&nbsp;mods,
@@ -889,21 +912,21 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <div class="block">Creates a new Modify message using the provided information.</div>
 </td>
 </tr>
-<tr class="altColor">
+<tr class="rowColor">
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="../../protocol/OperationContext.html#%3Cinit%3E(org.opends.server.replication.common.CSN,java.lang.String)">OperationContext</a></span>&#8203;(<a href="../CSN.html" title="class in org.opends.server.replication.common">CSN</a>&nbsp;csn,
                 <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a>&nbsp;entryUUID)</code></th>
 <td class="colLast">
 <div class="block">Create a new OperationContext.</div>
 </td>
 </tr>
-<tr class="rowColor">
+<tr class="altColor">
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="../../protocol/ReplicaOfflineMsg.html#%3Cinit%3E(org.opends.server.replication.common.CSN)">ReplicaOfflineMsg</a></span>&#8203;(<a href="../CSN.html" title="class in org.opends.server.replication.common">CSN</a>&nbsp;offlineCSN)</code></th>
 <td class="colLast">
 <div class="block">Constructor of a replica offline message providing the offline timestamp in
  a CSN.</div>
 </td>
 </tr>
-<tr class="altColor">
+<tr class="rowColor">
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="../../protocol/UpdateMsg.html#%3Cinit%3E(org.opends.server.replication.common.CSN,byte%5B%5D)">UpdateMsg</a></span>&#8203;(<a href="../CSN.html" title="class in org.opends.server.replication.common">CSN</a>&nbsp;csn,
          byte[]&nbsp;payload)</code></th>
 <td class="colLast">

@@ -27,7 +27,7 @@
     catch(err) {
     }
 //-->
-var data = {"i0":10,"i1":10,"i2":10,"i3":10};
+var data = {"i0":10,"i1":10,"i2":10,"i3":10,"i4":10};
 var tabs = {65535:["t0","All Methods"],2:["t2","Instance Methods"],8:["t4","Concrete Methods"]};
 var altColor = "altColor";
 var rowColor = "rowColor";
@@ -196,6 +196,14 @@ extends <a href="ReplicationMsg.html" title="class in org.opends.server.replicat
 <div class="block">Creates a new message of the currently connected servers.</div>
 </td>
 </tr>
+<tr class="rowColor">
+<th class="colConstructorName" scope="row"><code><span class="memberNameLink"><a href="#%3Cinit%3E(java.util.Collection,java.util.List,boolean)">TopologyMsg</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/Collection.html?is-external=true" title="class or interface in java.util" class="externalLink">Collection</a>&lt;<a href="../common/DSInfo.html" title="class in org.opends.server.replication.common">DSInfo</a>&gt;&nbsp;dsInfos,
+           <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/List.html?is-external=true" title="class or interface in java.util" class="externalLink">List</a>&lt;<a href="../common/RSInfo.html" title="class in org.opends.server.replication.common">RSInfo</a>&gt;&nbsp;rsInfos,
+           boolean&nbsp;changelogCoverageSupported)</code></th>
+<td class="colLast">
+<div class="block">Creates a topology message with the sending RS's optional changelog coverage support.</div>
+</td>
+</tr>
 </table>
 </li>
 </ul>
@@ -236,6 +244,13 @@ extends <a href="ReplicationMsg.html" title="class in org.opends.server.replicat
 </td>
 </tr>
 <tr id="i3" class="rowColor">
+<td class="colFirst"><code>boolean</code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#supportsChangelogCoverage()">supportsChangelogCoverage</a></span>()</code></th>
+<td class="colLast">
+<div class="block">Returns whether the sending RS advertises changelog coverage support.</div>
+</td>
+</tr>
+<tr id="i4" class="altColor">
 <td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a></code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#toString()">toString</a></span>()</code></th>
 </tr>
@@ -273,7 +288,7 @@ extends <a href="ReplicationMsg.html" title="class in org.opends.server.replicat
 <a id="&lt;init&gt;(java.util.Collection,java.util.List)">
 <!--   -->
 </a>
-<ul class="blockListLast">
+<ul class="blockList">
 <li class="blockList">
 <h4>TopologyMsg</h4>
 <pre>public&nbsp;TopologyMsg&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/Collection.html?is-external=true" title="class or interface in java.util" class="externalLink">Collection</a>&lt;<a href="../common/DSInfo.html" title="class in org.opends.server.replication.common">DSInfo</a>&gt;&nbsp;dsInfos,
@@ -283,6 +298,24 @@ extends <a href="ReplicationMsg.html" title="class in org.opends.server.replicat
 <dt><span class="paramLabel">Parameters:</span></dt>
 <dd><code>dsInfos</code> - The collection of currently connected DS servers ID.</dd>
 <dd><code>rsInfos</code> - The list of currently connected RS servers ID.</dd>
+</dl>
+</li>
+</ul>
+<a id="&lt;init&gt;(java.util.Collection,java.util.List,boolean)">
+<!--   -->
+</a>
+<ul class="blockListLast">
+<li class="blockList">
+<h4>TopologyMsg</h4>
+<pre>public&nbsp;TopologyMsg&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/Collection.html?is-external=true" title="class or interface in java.util" class="externalLink">Collection</a>&lt;<a href="../common/DSInfo.html" title="class in org.opends.server.replication.common">DSInfo</a>&gt;&nbsp;dsInfos,
+                   <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/List.html?is-external=true" title="class or interface in java.util" class="externalLink">List</a>&lt;<a href="../common/RSInfo.html" title="class in org.opends.server.replication.common">RSInfo</a>&gt;&nbsp;rsInfos,
+                   boolean&nbsp;changelogCoverageSupported)</pre>
+<div class="block">Creates a topology message with the sending RS's optional changelog coverage support.</div>
+<dl>
+<dt><span class="paramLabel">Parameters:</span></dt>
+<dd><code>dsInfos</code> - the known directory servers</dd>
+<dd><code>rsInfos</code> - the known replication servers</dd>
+<dd><code>changelogCoverageSupported</code> - whether the sender can verify changelog ranges</dd>
 </dl>
 </li>
 </ul>
@@ -343,6 +376,16 @@ extends <a href="ReplicationMsg.html" title="class in org.opends.server.replicat
 <dt><span class="returnLabel">Returns:</span></dt>
 <dd>The DS infos</dd>
 </dl>
+</li>
+</ul>
+<a id="supportsChangelogCoverage()">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>supportsChangelogCoverage</h4>
+<pre class="methodSignature">public&nbsp;boolean&nbsp;supportsChangelogCoverage()</pre>
+<div class="block">Returns whether the sending RS advertises changelog coverage support.</div>
 </li>
 </ul>
 <a id="getRsInfos()">

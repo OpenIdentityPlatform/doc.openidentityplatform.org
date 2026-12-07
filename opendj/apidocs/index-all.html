@@ -12460,6 +12460,18 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <dd>
 <div class="block">Creates a new backend with the provided replication server.</div>
 </dd>
+<dt><a href="org/opends/server/replication/protocol/ChangelogCoverageMsg.html" title="class in org.opends.server.replication.protocol"><span class="typeNameLink">ChangelogCoverageMsg</span></a> - Class in <a href="org/opends/server/replication/protocol/package-summary.html">org.opends.server.replication.protocol</a></dt>
+<dd>
+<div class="block">An RS-to-RS request for a digest of the changelog CSNs in an interval, or the corresponding reply.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="org/opends/server/replication/protocol/ChangelogCoverageMsg.html#%3Cinit%3E(int,byte%5B%5D)">ChangelogCoverageMsg(int, byte[])</a></span> - Constructor for class org.opends.server.replication.protocol.<a href="org/opends/server/replication/protocol/ChangelogCoverageMsg.html" title="class in org.opends.server.replication.protocol">ChangelogCoverageMsg</a></dt>
+<dd>
+<div class="block">Creates a response with the digest, or null when the interval could not be verified.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="org/opends/server/replication/protocol/ChangelogCoverageMsg.html#%3Cinit%3E(int,long,org.opends.server.replication.common.CSN,org.opends.server.replication.common.CSN)">ChangelogCoverageMsg(int, long, CSN, CSN)</a></span> - Constructor for class org.opends.server.replication.protocol.<a href="org/opends/server/replication/protocol/ChangelogCoverageMsg.html" title="class in org.opends.server.replication.protocol">ChangelogCoverageMsg</a></dt>
+<dd>
+<div class="block">Creates a request for the given interval in the replication generation.</div>
+</dd>
 <dt><a href="org/opends/server/replication/server/changelog/api/ChangelogDB.html" title="interface in org.opends.server.replication.server.changelog.api"><span class="typeNameLink">ChangelogDB</span></a> - Interface in <a href="org/opends/server/replication/server/changelog/api/package-summary.html">org.opends.server.replication.server.changelog.api</a></dt>
 <dd>
 <div class="block">This interface is the entry point for the changelog database which stores the
@@ -48278,6 +48290,10 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <dd>
 <div class="block">Returns the affinity value.</div>
 </dd>
+<dt><span class="memberNameLink"><a href="org/opends/server/replication/protocol/ChangelogCoverageMsg.html#getAfter()">getAfter()</a></span> - Method in class org.opends.server.replication.protocol.<a href="org/opends/server/replication/protocol/ChangelogCoverageMsg.html" title="class in org.opends.server.replication.protocol">ChangelogCoverageMsg</a></dt>
+<dd>
+<div class="block">Returns the exclusive lower bound, or null to start with the oldest retained CSN.</div>
+</dd>
 <dt><span class="memberNameLink"><a href="org/forgerock/opendj/ldap/controls/VirtualListViewRequestControl.html#getAfterCount()">getAfterCount()</a></span> - Method in class org.forgerock.opendj.ldap.controls.<a href="org/forgerock/opendj/ldap/controls/VirtualListViewRequestControl.html" title="class in org.forgerock.opendj.ldap.controls">VirtualListViewRequestControl</a></dt>
 <dd>
 <div class="block">Returns the number of entries after the target entry to be included in
@@ -51833,6 +51849,8 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <dd>
 <div class="block">Serializes the PDU using the provided replication protocol version.</div>
 </dd>
+<dt><span class="memberNameLink"><a href="org/opends/server/replication/protocol/ChangelogCoverageMsg.html#getBytes(short)">getBytes(short)</a></span> - Method in class org.opends.server.replication.protocol.<a href="org/opends/server/replication/protocol/ChangelogCoverageMsg.html" title="class in org.opends.server.replication.protocol">ChangelogCoverageMsg</a></dt>
+<dd>&nbsp;</dd>
 <dt><span class="memberNameLink"><a href="org/opends/server/replication/protocol/ChangeStatusMsg.html#getBytes(short)">getBytes(short)</a></span> - Method in class org.opends.server.replication.protocol.<a href="org/opends/server/replication/protocol/ChangeStatusMsg.html" title="class in org.opends.server.replication.protocol">ChangeStatusMsg</a></dt>
 <dd>
 <div class="block">Serializes the PDU using the provided replication protocol version.</div>
@@ -56029,6 +56047,10 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <dd>
 <div class="block">Get the "dictionary-file" property definition.</div>
 </dd>
+<dt><span class="memberNameLink"><a href="org/opends/server/replication/protocol/ChangelogCoverageMsg.html#getDigest()">getDigest()</a></span> - Method in class org.opends.server.replication.protocol.<a href="org/opends/server/replication/protocol/ChangelogCoverageMsg.html" title="class in org.opends.server.replication.protocol">ChangelogCoverageMsg</a></dt>
+<dd>
+<div class="block">Returns the digest, or null when the peer could not verify the interval.</div>
+</dd>
 <dt><span class="memberNameLink"><a href="org/forgerock/opendj/server/config/client/CryptoManagerCfgClient.html#getDigestAlgorithm()">getDigestAlgorithm()</a></span> - Method in interface org.forgerock.opendj.server.config.client.<a href="org/forgerock/opendj/server/config/client/CryptoManagerCfgClient.html" title="interface in org.forgerock.opendj.server.config.client">CryptoManagerCfgClient</a></dt>
 <dd>
 <div class="block">Gets the "digest-algorithm" property.</div>
@@ -59932,6 +59954,10 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <dt><span class="memberNameLink"><a href="org/opends/server/replication/common/RSInfo.html#getGenerationId()">getGenerationId()</a></span> - Method in class org.opends.server.replication.common.<a href="org/opends/server/replication/common/RSInfo.html" title="class in org.opends.server.replication.common">RSInfo</a></dt>
 <dd>
 <div class="block">Get the generation id RS is using.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="org/opends/server/replication/protocol/ChangelogCoverageMsg.html#getGenerationId()">getGenerationId()</a></span> - Method in class org.opends.server.replication.protocol.<a href="org/opends/server/replication/protocol/ChangelogCoverageMsg.html" title="class in org.opends.server.replication.protocol">ChangelogCoverageMsg</a></dt>
+<dd>
+<div class="block">Returns the requested generation.</div>
 </dd>
 <dt><span class="memberNameLink"><a href="org/opends/server/replication/protocol/ResetGenerationIdMsg.html#getGenerationId()">getGenerationId()</a></span> - Method in class org.opends.server.replication.protocol.<a href="org/opends/server/replication/protocol/ResetGenerationIdMsg.html" title="class in org.opends.server.replication.protocol">ResetGenerationIdMsg</a></dt>
 <dd>
@@ -74544,6 +74570,10 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <dd>
 <div class="block">Returns the Common Audit request handler for the provided configuration.</div>
 </dd>
+<dt><span class="memberNameLink"><a href="org/opends/server/replication/protocol/ChangelogCoverageMsg.html#getRequestId()">getRequestId()</a></span> - Method in class org.opends.server.replication.protocol.<a href="org/opends/server/replication/protocol/ChangelogCoverageMsg.html" title="class in org.opends.server.replication.protocol">ChangelogCoverageMsg</a></dt>
+<dd>
+<div class="block">Returns the request identifier within the session.</div>
+</dd>
 <dt><span class="memberNameLink"><a href="org/forgerock/opendj/ldap/LdapPromise.html#getRequestID()">getRequestID()</a></span> - Method in interface org.forgerock.opendj.ldap.<a href="org/forgerock/opendj/ldap/LdapPromise.html" title="interface in org.forgerock.opendj.ldap">LdapPromise</a></dt>
 <dd>
 <div class="block">Returns the request ID of the request if appropriate.</div>
@@ -80301,6 +80331,10 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <dt><span class="memberNameLink"><a href="org/opends/server/types/LDIFImportConfig.html#getThreadCount()">getThreadCount()</a></span> - Method in class org.opends.server.types.<a href="org/opends/server/types/LDIFImportConfig.html" title="class in org.opends.server.types">LDIFImportConfig</a></dt>
 <dd>
 <div class="block">Return the specified thread count.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="org/opends/server/replication/protocol/ChangelogCoverageMsg.html#getThrough()">getThrough()</a></span> - Method in class org.opends.server.replication.protocol.<a href="org/opends/server/replication/protocol/ChangelogCoverageMsg.html" title="class in org.opends.server.replication.protocol">ChangelogCoverageMsg</a></dt>
+<dd>
+<div class="block">Returns the inclusive upper bound.</div>
 </dd>
 <dt><span class="memberNameLink"><a href="com/forgerock/opendj/cli/Utils.html#getThrowableMsg(org.forgerock.i18n.LocalizableMessage,java.lang.Throwable)">getThrowableMsg(LocalizableMessage, Throwable)</a></span> - Static method in class com.forgerock.opendj.cli.<a href="com/forgerock/opendj/cli/Utils.html" title="class in com.forgerock.opendj.cli">Utils</a></dt>
 <dd>
@@ -105299,6 +105333,8 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <div class="block">Returns whether the user provided subcommand is the enable replication
  or not.</div>
 </dd>
+<dt><span class="memberNameLink"><a href="org/opends/server/replication/protocol/ChangelogCoverageMsg.html#isEncodableFor(short)">isEncodableFor(short)</a></span> - Method in class org.opends.server.replication.protocol.<a href="org/opends/server/replication/protocol/ChangelogCoverageMsg.html" title="class in org.opends.server.replication.protocol">ChangelogCoverageMsg</a></dt>
+<dd>&nbsp;</dd>
 <dt><span class="memberNameLink"><a href="org/opends/server/replication/protocol/ReplicaOfflineMsg.html#isEncodableFor(short)">isEncodableFor(short)</a></span> - Method in class org.opends.server.replication.protocol.<a href="org/opends/server/replication/protocol/ReplicaOfflineMsg.html" title="class in org.opends.server.replication.protocol">ReplicaOfflineMsg</a></dt>
 <dd>
 <div class="block">Whether this message has an encoding for a peer which negotiated the
@@ -106958,6 +106994,10 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <dd>
 <div class="block">Check if the server associated to this ServerHandler is a replication
  server.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="org/opends/server/replication/protocol/ChangelogCoverageMsg.html#isRequest()">isRequest()</a></span> - Method in class org.opends.server.replication.protocol.<a href="org/opends/server/replication/protocol/ChangelogCoverageMsg.html" title="class in org.opends.server.replication.protocol">ChangelogCoverageMsg</a></dt>
+<dd>
+<div class="block">Returns whether the message requests a digest.</div>
 </dd>
 <dt><span class="memberNameLink"><a href="com/forgerock/opendj/cli/Argument.html#isRequired()">isRequired()</a></span> - Method in class com.forgerock.opendj.cli.<a href="com/forgerock/opendj/cli/Argument.html" title="class in com.forgerock.opendj.cli">Argument</a></dt>
 <dd>
@@ -130342,7 +130382,7 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 </dd>
 <dt><span class="memberNameLink"><a href="org/opends/server/replication/protocol/ProtocolVersion.html#REPLICATION_PROTOCOL_V9">REPLICATION_PROTOCOL_V9</a></span> - Static variable in class org.opends.server.replication.protocol.<a href="org/opends/server/replication/protocol/ProtocolVersion.html" title="class in org.opends.server.replication.protocol">ProtocolVersion</a></dt>
 <dd>
-<div class="block">Correlates import preparation acknowledgements and refusals with their initialization headers.</div>
+<div class="block">Correlates initialization replies and adds optional peer changelog coverage.</div>
 </dd>
 <dt><span class="memberNameLink"><a href="org/opends/guitools/controlpanel/datamodel/ConnectionHandlerDescriptor.Protocol.html#REPLICATION_SECURE">REPLICATION_SECURE</a></span> - org.opends.guitools.controlpanel.datamodel.<a href="org/opends/guitools/controlpanel/datamodel/ConnectionHandlerDescriptor.Protocol.html" title="enum in org.opends.guitools.controlpanel.datamodel">ConnectionHandlerDescriptor.Protocol</a></dt>
 <dd>
@@ -146196,6 +146236,10 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <dd>
 <div class="block">Returns <code>true</code> if this storage supports backup and restore.</div>
 </dd>
+<dt><span class="memberNameLink"><a href="org/opends/server/replication/protocol/TopologyMsg.html#supportsChangelogCoverage()">supportsChangelogCoverage()</a></span> - Method in class org.opends.server.replication.protocol.<a href="org/opends/server/replication/protocol/TopologyMsg.html" title="class in org.opends.server.replication.protocol">TopologyMsg</a></dt>
+<dd>
+<div class="block">Returns whether the sending RS advertises changelog coverage support.</div>
+</dd>
 <dt><span class="memberNameLink"><a href="org/forgerock/opendj/server/core/AbstractDataProvider.html#supportsChangeNotification(org.forgerock.opendj.ldap.DN)">supportsChangeNotification(DN)</a></span> - Method in class org.forgerock.opendj.server.core.<a href="org/forgerock/opendj/server/core/AbstractDataProvider.html" title="class in org.forgerock.opendj.server.core">AbstractDataProvider</a></dt>
 <dd>
 <div class="block">Indicates whether the provided base DN in this data provider
@@ -148327,6 +148371,10 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <dd>
 <div class="block">Creates a new message of the currently connected servers.</div>
 </dd>
+<dt><span class="memberNameLink"><a href="org/opends/server/replication/protocol/TopologyMsg.html#%3Cinit%3E(java.util.Collection,java.util.List,boolean)">TopologyMsg(Collection&lt;DSInfo&gt;, List&lt;RSInfo&gt;, boolean)</a></span> - Constructor for class org.opends.server.replication.protocol.<a href="org/opends/server/replication/protocol/TopologyMsg.html" title="class in org.opends.server.replication.protocol">TopologyMsg</a></dt>
+<dd>
+<div class="block">Creates a topology message with the sending RS's optional changelog coverage support.</div>
+</dd>
 <dt><span class="memberNameLink"><a href="org/forgerock/opendj/adapter/server3x/Converters.html#toRawModifications(java.util.List)">toRawModifications(List&lt;Modification&gt;)</a></span> - Static method in class org.forgerock.opendj.adapter.server3x.<a href="org/forgerock/opendj/adapter/server3x/Converters.html" title="class in org.forgerock.opendj.adapter.server3x">Converters</a></dt>
 <dd>
 <div class="block">Converts from a <code>List</code> of OpenDJ LDAP SDK
@@ -150177,6 +150225,11 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <dt><span class="memberNameLink"><a href="org/opends/server/replication/server/ReplicationServerDomain.html#tryLock(long)">tryLock(long)</a></span> - Method in class org.opends.server.replication.server.<a href="org/opends/server/replication/server/ReplicationServerDomain.html" title="class in org.opends.server.replication.server">ReplicationServerDomain</a></dt>
 <dd>
 <div class="block">Tries to acquire the lock on the domain within a given amount of time.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="org/opends/server/replication/protocol/Session.html#tryPublish(org.opends.server.replication.protocol.ReplicationMsg)">tryPublish(ReplicationMsg)</a></span> - Method in class org.opends.server.replication.protocol.<a href="org/opends/server/replication/protocol/Session.html" title="class in org.opends.server.replication.protocol">Session</a></dt>
+<dd>
+<div class="block">Attempts to queue an optional message on a running session without waiting for space,
+ touching the socket, or competing with the closing drain.</div>
 </dd>
 <dt><span class="memberNameLink"><a href="org/opends/server/types/LockManager.html#tryReadLockEntry(org.forgerock.opendj.ldap.DN)">tryReadLockEntry(DN)</a></span> - Method in class org.opends.server.types.<a href="org/opends/server/types/LockManager.html" title="class in org.opends.server.types">LockManager</a></dt>
 <dd>
