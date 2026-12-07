@@ -27,7 +27,7 @@
     catch(err) {
     }
 //-->
-var data = {"i0":10,"i1":10,"i2":10,"i3":10,"i4":10,"i5":10};
+var data = {"i0":10,"i1":10,"i2":10,"i3":10,"i4":10,"i5":10,"i6":10,"i7":10};
 var tabs = {65535:["t0","All Methods"],2:["t2","Instance Methods"],8:["t4","Concrete Methods"]};
 var altColor = "altColor";
 var rowColor = "rowColor";
@@ -211,27 +211,36 @@ implements <a href="../../../../com/sun/identity/sm/ServiceListener.html" title=
 <th class="colLast" scope="col">Description</th>
 </tr>
 <tr id="i0" class="altColor">
+<td class="colFirst"><code>boolean</code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#advertisesVerificationAddress(java.lang.String,java.net.URI,boolean)">advertisesVerificationAddress</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a>&nbsp;realm,
+                             <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/net/URI.html?is-external=true" title="class or interface in java.net" class="externalLink">URI</a>&nbsp;address,
+                             boolean&nbsp;fixedHttpsDestination)</code></th>
+<td class="colLast">
+<div class="block">Whether this realm explicitly advertises the address used to open the device form.</div>
+</td>
+</tr>
+<tr id="i1" class="rowColor">
 <td class="colFirst"><code><a href="OAuth2ProviderSettings.html" title="interface in org.forgerock.oauth2.core">OAuth2ProviderSettings</a></code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#get(org.forgerock.oauth2.core.OAuth2Request)">get</a></span>&#8203;(<a href="OAuth2Request.html" title="class in org.forgerock.oauth2.core">OAuth2Request</a>&nbsp;request)</code></th>
 <td class="colLast">
 <div class="block">Gets the instance of the OAuth2ProviderSettings</div>
 </td>
 </tr>
-<tr id="i1" class="rowColor">
+<tr id="i2" class="altColor">
 <td class="colFirst"><code><a href="OAuth2ProviderSettings.html" title="interface in org.forgerock.oauth2.core">OAuth2ProviderSettings</a></code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#get(org.forgerock.services.context.Context)">get</a></span>&#8203;(org.forgerock.services.context.Context&nbsp;context)</code></th>
 <td class="colLast">
 <div class="block">Gets the instance of the OAuth2ProviderSettings.</div>
 </td>
 </tr>
-<tr id="i2" class="altColor">
+<tr id="i3" class="rowColor">
 <td class="colFirst"><code><a href="OAuth2ProviderSettings.html" title="interface in org.forgerock.oauth2.core">OAuth2ProviderSettings</a></code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#getRealmProviderSettings(java.lang.String)">getRealmProviderSettings</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a>&nbsp;realm)</code></th>
 <td class="colLast">
 <div class="block">Gets the instance of the OAuth2ProviderSettings defined in the realm.</div>
 </td>
 </tr>
-<tr id="i3" class="rowColor">
+<tr id="i4" class="altColor">
 <td class="colFirst"><code>void</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#globalConfigChanged(java.lang.String,java.lang.String,java.lang.String,java.lang.String,int)">globalConfigChanged</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a>&nbsp;serviceName,
                    <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a>&nbsp;version,
@@ -243,7 +252,14 @@ implements <a href="../../../../com/sun/identity/sm/ServiceListener.html" title=
  has been changed.</div>
 </td>
 </tr>
-<tr id="i4" class="altColor">
+<tr id="i5" class="rowColor">
+<td class="colFirst"><code>boolean</code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#isConfiguredVerificationAddress(java.net.URI)">isConfiguredVerificationAddress</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/net/URI.html?is-external=true" title="class or interface in java.net" class="externalLink">URI</a>&nbsp;address)</code></th>
+<td class="colLast">
+<div class="block">A signed-out visitor has no session or device code to identify the provider advertising an alias.</div>
+</td>
+</tr>
+<tr id="i6" class="altColor">
 <td class="colFirst"><code>void</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#organizationConfigChanged(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,int)">organizationConfigChanged</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a>&nbsp;serviceName,
                          <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a>&nbsp;version,
@@ -256,7 +272,7 @@ implements <a href="../../../../com/sun/identity/sm/ServiceListener.html" title=
  data has been changed.</div>
 </td>
 </tr>
-<tr id="i5" class="rowColor">
+<tr id="i7" class="rowColor">
 <td class="colFirst"><code>void</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#schemaChanged(java.lang.String,java.lang.String)">schemaChanged</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a>&nbsp;serviceName,
              <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a>&nbsp;version)</code></th>
@@ -333,6 +349,33 @@ public&nbsp;OAuth2ProviderSettingsFactory&#8203;(<a href="../../openam/oauth2/re
 <dd>The OAuth2ProviderSettings instance.</dd>
 <dt><span class="throwsLabel">Throws:</span></dt>
 <dd><code><a href="exceptions/NotFoundException.html" title="class in org.forgerock.oauth2.core.exceptions">NotFoundException</a></code></dd>
+</dl>
+</li>
+</ul>
+<a id="isConfiguredVerificationAddress(java.net.URI)">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>isConfiguredVerificationAddress</h4>
+<pre class="methodSignature">public&nbsp;boolean&nbsp;isConfiguredVerificationAddress&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/net/URI.html?is-external=true" title="class or interface in java.net" class="externalLink">URI</a>&nbsp;address)</pre>
+<div class="block">A signed-out visitor has no session or device code to identify the provider advertising an alias.</div>
+</li>
+</ul>
+<a id="advertisesVerificationAddress(java.lang.String,java.net.URI,boolean)">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>advertisesVerificationAddress</h4>
+<pre class="methodSignature">public&nbsp;boolean&nbsp;advertisesVerificationAddress&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a>&nbsp;realm,
+                                             <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/net/URI.html?is-external=true" title="class or interface in java.net" class="externalLink">URI</a>&nbsp;address,
+                                             boolean&nbsp;fixedHttpsDestination)
+                                      throws <a href="exceptions/ServerException.html" title="class in org.forgerock.oauth2.core.exceptions">ServerException</a></pre>
+<div class="block">Whether this realm explicitly advertises the address used to open the device form.</div>
+<dl>
+<dt><span class="throwsLabel">Throws:</span></dt>
+<dd><code><a href="exceptions/ServerException.html" title="class in org.forgerock.oauth2.core.exceptions">ServerException</a></code></dd>
 </dl>
 </li>
 </ul>

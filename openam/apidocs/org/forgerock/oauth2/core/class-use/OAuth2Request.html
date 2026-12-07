@@ -802,6 +802,39 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 </td>
 </tr>
 <tr class="rowColor">
+<td class="colFirst"><code>void</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">ResourceOwnerSessionValidator.</span><code><span class="memberNameLink"><a href="../ResourceOwnerSessionValidator.html#requireSessionForDeviceForm(org.forgerock.oauth2.core.OAuth2Request,java.net.URI,boolean)">requireSessionForDeviceForm</a></span>&#8203;(<a href="../OAuth2Request.html" title="class in org.forgerock.oauth2.core">OAuth2Request</a>&nbsp;request,
+                           <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/net/URI.html?is-external=true" title="class or interface in java.net" class="externalLink">URI</a>&nbsp;formAddress,
+                           boolean&nbsp;fixedHttpsDestination)</code></th>
+<td class="colLast">
+<div class="block">The initial form can also be shared by the provider in the user's session realm.</div>
+</td>
+</tr>
+<tr class="altColor">
+<td class="colFirst"><code>void</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">ResourceOwnerSessionValidator.</span><code><span class="memberNameLink"><a href="../ResourceOwnerSessionValidator.html#requireSessionForDeviceVerification(org.forgerock.oauth2.core.OAuth2Request)">requireSessionForDeviceVerification</a></span>&#8203;(<a href="../OAuth2Request.html" title="class in org.forgerock.oauth2.core">OAuth2Request</a>&nbsp;request)</code></th>
+<td class="colLast">
+<div class="block">Requires a session in the verification realm before asking for a device's user code.</div>
+</td>
+</tr>
+<tr class="rowColor">
+<td class="colFirst"><code>void</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">ResourceOwnerSessionValidator.</span><code><span class="memberNameLink"><a href="../ResourceOwnerSessionValidator.html#requireSessionForDeviceVerification(org.forgerock.oauth2.core.OAuth2Request,java.lang.String)">requireSessionForDeviceVerification</a></span>&#8203;(<a href="../OAuth2Request.html" title="class in org.forgerock.oauth2.core">OAuth2Request</a>&nbsp;request,
+                                   <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a>&nbsp;acrValues)</code></th>
+<td class="colLast">
+<div class="block">After a device-initiated login, honor the authentication chain on the submitted code.</div>
+</td>
+</tr>
+<tr class="altColor">
+<td class="colFirst"><code>void</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">ResourceOwnerSessionValidator.</span><code><span class="memberNameLink"><a href="../ResourceOwnerSessionValidator.html#requireSessionForDeviceVerification(org.forgerock.oauth2.core.OAuth2Request,java.lang.String,boolean)">requireSessionForDeviceVerification</a></span>&#8203;(<a href="../OAuth2Request.html" title="class in org.forgerock.oauth2.core">OAuth2Request</a>&nbsp;request,
+                                   <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a>&nbsp;acrValues,
+                                   boolean&nbsp;acrLoginAttempted)</code></th>
+<td class="colLast">
+<div class="block">A login requested for the submitted code must satisfy its ACR before the user can confirm it.</div>
+</td>
+</tr>
+<tr class="rowColor">
 <td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a></code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">RedirectUriResolver.</span><code><span class="memberNameLink"><a href="../RedirectUriResolver.html#resolve(org.forgerock.oauth2.core.OAuth2Request)">resolve</a></span>&#8203;(<a href="../OAuth2Request.html" title="class in org.forgerock.oauth2.core">OAuth2Request</a>&nbsp;request)</code></th>
 <td class="colLast">

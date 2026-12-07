@@ -27,7 +27,7 @@
     catch(err) {
     }
 //-->
-var data = {"i0":10,"i1":10};
+var data = {"i0":10,"i1":10,"i2":10,"i3":10,"i4":10,"i5":10};
 var tabs = {65535:["t0","All Methods"],2:["t2","Instance Methods"],8:["t4","Concrete Methods"]};
 var altColor = "altColor";
 var rowColor = "rowColor";
@@ -193,6 +193,39 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
 </td>
 </tr>
 <tr id="i1" class="rowColor">
+<td class="colFirst"><code>void</code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#requireSessionForDeviceForm(org.forgerock.oauth2.core.OAuth2Request,java.net.URI,boolean)">requireSessionForDeviceForm</a></span>&#8203;(<a href="OAuth2Request.html" title="class in org.forgerock.oauth2.core">OAuth2Request</a>&nbsp;request,
+                           <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/net/URI.html?is-external=true" title="class or interface in java.net" class="externalLink">URI</a>&nbsp;formAddress,
+                           boolean&nbsp;fixedHttpsDestination)</code></th>
+<td class="colLast">
+<div class="block">The initial form can also be shared by the provider in the user's session realm.</div>
+</td>
+</tr>
+<tr id="i2" class="altColor">
+<td class="colFirst"><code>void</code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#requireSessionForDeviceVerification(org.forgerock.oauth2.core.OAuth2Request)">requireSessionForDeviceVerification</a></span>&#8203;(<a href="OAuth2Request.html" title="class in org.forgerock.oauth2.core">OAuth2Request</a>&nbsp;request)</code></th>
+<td class="colLast">
+<div class="block">Requires a session in the verification realm before asking for a device's user code.</div>
+</td>
+</tr>
+<tr id="i3" class="rowColor">
+<td class="colFirst"><code>void</code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#requireSessionForDeviceVerification(org.forgerock.oauth2.core.OAuth2Request,java.lang.String)">requireSessionForDeviceVerification</a></span>&#8203;(<a href="OAuth2Request.html" title="class in org.forgerock.oauth2.core">OAuth2Request</a>&nbsp;request,
+                                   <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a>&nbsp;acrValues)</code></th>
+<td class="colLast">
+<div class="block">After a device-initiated login, honor the authentication chain on the submitted code.</div>
+</td>
+</tr>
+<tr id="i4" class="altColor">
+<td class="colFirst"><code>void</code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#requireSessionForDeviceVerification(org.forgerock.oauth2.core.OAuth2Request,java.lang.String,boolean)">requireSessionForDeviceVerification</a></span>&#8203;(<a href="OAuth2Request.html" title="class in org.forgerock.oauth2.core">OAuth2Request</a>&nbsp;request,
+                                   <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a>&nbsp;acrValues,
+                                   boolean&nbsp;acrLoginAttempted)</code></th>
+<td class="colLast">
+<div class="block">A login requested for the submitted code must satisfy its ACR before the user can confirm it.</div>
+</td>
+</tr>
+<tr id="i5" class="rowColor">
 <td class="colFirst"><code><a href="ResourceOwner.html" title="class in org.forgerock.oauth2.core">ResourceOwner</a></code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#validate(org.forgerock.oauth2.core.OAuth2Request)">validate</a></span>&#8203;(<a href="OAuth2Request.html" title="class in org.forgerock.oauth2.core">OAuth2Request</a>&nbsp;request)</code></th>
 <td class="colLast">
@@ -277,6 +310,98 @@ public&nbsp;ResourceOwnerSessionValidator&#8203;(<a href="../../openam/core/DNWr
 <dd><code><a href="exceptions/LoginRequiredException.html" title="class in org.forgerock.oauth2.core.exceptions">LoginRequiredException</a></code> - If authenticating the resource owner fails.</dd>
 <dd><code><a href="exceptions/ServerException.html" title="class in org.forgerock.oauth2.core.exceptions">ServerException</a></code> - If the server is misconfigured.</dd>
 <dd><code><a href="exceptions/NotFoundException.html" title="class in org.forgerock.oauth2.core.exceptions">NotFoundException</a></code> - If the realm does not have an OAuth 2.0 provider service.</dd>
+</dl>
+</li>
+</ul>
+<a id="requireSessionForDeviceVerification(org.forgerock.oauth2.core.OAuth2Request)">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>requireSessionForDeviceVerification</h4>
+<pre class="methodSignature">public&nbsp;void&nbsp;requireSessionForDeviceVerification&#8203;(<a href="OAuth2Request.html" title="class in org.forgerock.oauth2.core">OAuth2Request</a>&nbsp;request)
+                                         throws <a href="exceptions/ResourceOwnerAuthenticationRequired.html" title="class in org.forgerock.oauth2.core.exceptions">ResourceOwnerAuthenticationRequired</a>,
+                                                <a href="exceptions/AccessDeniedException.html" title="class in org.forgerock.oauth2.core.exceptions">AccessDeniedException</a>,
+                                                <a href="exceptions/ServerException.html" title="class in org.forgerock.oauth2.core.exceptions">ServerException</a>,
+                                                <a href="exceptions/NotFoundException.html" title="class in org.forgerock.oauth2.core.exceptions">NotFoundException</a></pre>
+<div class="block">Requires a session in the verification realm before asking for a device's user code.
+ Client-specific checks such as max_age are performed by <a href="#validate(org.forgerock.oauth2.core.OAuth2Request)"><code>validate(org.forgerock.oauth2.core.OAuth2Request)</code></a> once the code identifies the client.</div>
+<dl>
+<dt><span class="paramLabel">Parameters:</span></dt>
+<dd><code>request</code> - the verification request</dd>
+<dt><span class="throwsLabel">Throws:</span></dt>
+<dd><code><a href="exceptions/ResourceOwnerAuthenticationRequired.html" title="class in org.forgerock.oauth2.core.exceptions">ResourceOwnerAuthenticationRequired</a></code> - if the browser needs to log in</dd>
+<dd><code><a href="exceptions/AccessDeniedException.html" title="class in org.forgerock.oauth2.core.exceptions">AccessDeniedException</a></code> - if the session or login URL cannot be used</dd>
+<dd><code><a href="exceptions/ServerException.html" title="class in org.forgerock.oauth2.core.exceptions">ServerException</a></code> - if the provider is misconfigured</dd>
+<dd><code><a href="exceptions/NotFoundException.html" title="class in org.forgerock.oauth2.core.exceptions">NotFoundException</a></code> - if the realm or its provider is missing</dd>
+</dl>
+</li>
+</ul>
+<a id="requireSessionForDeviceVerification(org.forgerock.oauth2.core.OAuth2Request,java.lang.String)">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>requireSessionForDeviceVerification</h4>
+<pre class="methodSignature">public&nbsp;void&nbsp;requireSessionForDeviceVerification&#8203;(<a href="OAuth2Request.html" title="class in org.forgerock.oauth2.core">OAuth2Request</a>&nbsp;request,
+                                                <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a>&nbsp;acrValues)
+                                         throws <a href="exceptions/ResourceOwnerAuthenticationRequired.html" title="class in org.forgerock.oauth2.core.exceptions">ResourceOwnerAuthenticationRequired</a>,
+                                                <a href="exceptions/AccessDeniedException.html" title="class in org.forgerock.oauth2.core.exceptions">AccessDeniedException</a>,
+                                                <a href="exceptions/ServerException.html" title="class in org.forgerock.oauth2.core.exceptions">ServerException</a>,
+                                                <a href="exceptions/NotFoundException.html" title="class in org.forgerock.oauth2.core.exceptions">NotFoundException</a></pre>
+<div class="block">After a device-initiated login, honor the authentication chain on the submitted code.</div>
+<dl>
+<dt><span class="throwsLabel">Throws:</span></dt>
+<dd><code><a href="exceptions/ResourceOwnerAuthenticationRequired.html" title="class in org.forgerock.oauth2.core.exceptions">ResourceOwnerAuthenticationRequired</a></code></dd>
+<dd><code><a href="exceptions/AccessDeniedException.html" title="class in org.forgerock.oauth2.core.exceptions">AccessDeniedException</a></code></dd>
+<dd><code><a href="exceptions/ServerException.html" title="class in org.forgerock.oauth2.core.exceptions">ServerException</a></code></dd>
+<dd><code><a href="exceptions/NotFoundException.html" title="class in org.forgerock.oauth2.core.exceptions">NotFoundException</a></code></dd>
+</dl>
+</li>
+</ul>
+<a id="requireSessionForDeviceVerification(org.forgerock.oauth2.core.OAuth2Request,java.lang.String,boolean)">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>requireSessionForDeviceVerification</h4>
+<pre class="methodSignature">public&nbsp;void&nbsp;requireSessionForDeviceVerification&#8203;(<a href="OAuth2Request.html" title="class in org.forgerock.oauth2.core">OAuth2Request</a>&nbsp;request,
+                                                <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a>&nbsp;acrValues,
+                                                boolean&nbsp;acrLoginAttempted)
+                                         throws <a href="exceptions/ResourceOwnerAuthenticationRequired.html" title="class in org.forgerock.oauth2.core.exceptions">ResourceOwnerAuthenticationRequired</a>,
+                                                <a href="exceptions/AccessDeniedException.html" title="class in org.forgerock.oauth2.core.exceptions">AccessDeniedException</a>,
+                                                <a href="exceptions/ServerException.html" title="class in org.forgerock.oauth2.core.exceptions">ServerException</a>,
+                                                <a href="exceptions/NotFoundException.html" title="class in org.forgerock.oauth2.core.exceptions">NotFoundException</a></pre>
+<div class="block">A login requested for the submitted code must satisfy its ACR before the user can confirm it.</div>
+<dl>
+<dt><span class="throwsLabel">Throws:</span></dt>
+<dd><code><a href="exceptions/ResourceOwnerAuthenticationRequired.html" title="class in org.forgerock.oauth2.core.exceptions">ResourceOwnerAuthenticationRequired</a></code></dd>
+<dd><code><a href="exceptions/AccessDeniedException.html" title="class in org.forgerock.oauth2.core.exceptions">AccessDeniedException</a></code></dd>
+<dd><code><a href="exceptions/ServerException.html" title="class in org.forgerock.oauth2.core.exceptions">ServerException</a></code></dd>
+<dd><code><a href="exceptions/NotFoundException.html" title="class in org.forgerock.oauth2.core.exceptions">NotFoundException</a></code></dd>
+</dl>
+</li>
+</ul>
+<a id="requireSessionForDeviceForm(org.forgerock.oauth2.core.OAuth2Request,java.net.URI,boolean)">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>requireSessionForDeviceForm</h4>
+<pre class="methodSignature">public&nbsp;void&nbsp;requireSessionForDeviceForm&#8203;(<a href="OAuth2Request.html" title="class in org.forgerock.oauth2.core">OAuth2Request</a>&nbsp;request,
+                                        <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/net/URI.html?is-external=true" title="class or interface in java.net" class="externalLink">URI</a>&nbsp;formAddress,
+                                        boolean&nbsp;fixedHttpsDestination)
+                                 throws <a href="exceptions/ResourceOwnerAuthenticationRequired.html" title="class in org.forgerock.oauth2.core.exceptions">ResourceOwnerAuthenticationRequired</a>,
+                                        <a href="exceptions/AccessDeniedException.html" title="class in org.forgerock.oauth2.core.exceptions">AccessDeniedException</a>,
+                                        <a href="exceptions/ServerException.html" title="class in org.forgerock.oauth2.core.exceptions">ServerException</a>,
+                                        <a href="exceptions/NotFoundException.html" title="class in org.forgerock.oauth2.core.exceptions">NotFoundException</a></pre>
+<div class="block">The initial form can also be shared by the provider in the user's session realm.</div>
+<dl>
+<dt><span class="throwsLabel">Throws:</span></dt>
+<dd><code><a href="exceptions/ResourceOwnerAuthenticationRequired.html" title="class in org.forgerock.oauth2.core.exceptions">ResourceOwnerAuthenticationRequired</a></code></dd>
+<dd><code><a href="exceptions/AccessDeniedException.html" title="class in org.forgerock.oauth2.core.exceptions">AccessDeniedException</a></code></dd>
+<dd><code><a href="exceptions/ServerException.html" title="class in org.forgerock.oauth2.core.exceptions">ServerException</a></code></dd>
+<dd><code><a href="exceptions/NotFoundException.html" title="class in org.forgerock.oauth2.core.exceptions">NotFoundException</a></code></dd>
 </dl>
 </li>
 </ul>

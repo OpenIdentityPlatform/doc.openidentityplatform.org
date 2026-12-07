@@ -198,7 +198,7 @@ extends <a href="ConsentRequiredResource.html" title="class in org.forgerock.oau
 <th class="colLast" scope="col">Description</th>
 </tr>
 <tr class="altColor">
-<th class="colConstructorName" scope="row"><code><span class="memberNameLink"><a href="#%3Cinit%3E(org.forgerock.openam.xui.XUIState,org.restlet.routing.Router,org.forgerock.openam.services.baseurl.BaseURLProviderFactory,org.forgerock.oauth2.restlet.OAuth2Representation,org.forgerock.oauth2.core.TokenStore,org.forgerock.oauth2.core.OAuth2RequestFactory,org.forgerock.oauth2.core.AuthorizationService,org.forgerock.oauth2.core.OAuth2ProviderSettingsFactory,org.forgerock.oauth2.restlet.ExceptionHandler,org.forgerock.oauth2.core.ResourceOwnerSessionValidator,org.forgerock.oauth2.core.ClientRegistrationStore,org.forgerock.openam.oauth2.OAuth2Utils,org.forgerock.oauth2.core.CsrfProtection)">DeviceCodeVerificationResource</a></span>&#8203;(<a href="../../openam/xui/XUIState.html" title="class in org.forgerock.openam.xui">XUIState</a>&nbsp;xuiState,
+<th class="colConstructorName" scope="row"><code><span class="memberNameLink"><a href="#%3Cinit%3E(org.forgerock.openam.xui.XUIState,org.restlet.routing.Router,org.forgerock.openam.services.baseurl.BaseURLProviderFactory,org.forgerock.oauth2.restlet.OAuth2Representation,org.forgerock.oauth2.core.TokenStore,org.forgerock.oauth2.core.OAuth2RequestFactory,org.forgerock.oauth2.core.AuthorizationService,org.forgerock.oauth2.core.OAuth2ProviderSettingsFactory,org.forgerock.oauth2.restlet.ExceptionHandler,org.forgerock.oauth2.core.ResourceOwnerSessionValidator,org.forgerock.oauth2.core.ClientRegistrationStore,org.forgerock.openam.oauth2.OAuth2Utils,org.forgerock.oauth2.core.CsrfProtection,org.forgerock.openam.cts.CTSPersistentStore)">DeviceCodeVerificationResource</a></span>&#8203;(<a href="../../openam/xui/XUIState.html" title="class in org.forgerock.openam.xui">XUIState</a>&nbsp;xuiState,
                               org.restlet.routing.Router&nbsp;router,
                               <a href="../../openam/services/baseurl/BaseURLProviderFactory.html" title="class in org.forgerock.openam.services.baseurl">BaseURLProviderFactory</a>&nbsp;baseURLProviderFactory,
                               <a href="OAuth2Representation.html" title="class in org.forgerock.oauth2.restlet">OAuth2Representation</a>&nbsp;representation,
@@ -210,7 +210,8 @@ extends <a href="ConsentRequiredResource.html" title="class in org.forgerock.oau
                               <a href="../core/ResourceOwnerSessionValidator.html" title="class in org.forgerock.oauth2.core">ResourceOwnerSessionValidator</a>&nbsp;resourceOwnerSessionValidator,
                               <a href="../core/ClientRegistrationStore.html" title="interface in org.forgerock.oauth2.core">ClientRegistrationStore</a>&nbsp;clientRegistrationStore,
                               <a href="../../openam/oauth2/OAuth2Utils.html" title="class in org.forgerock.openam.oauth2">OAuth2Utils</a>&nbsp;oAuth2Utils,
-                              <a href="../core/CsrfProtection.html" title="class in org.forgerock.oauth2.core">CsrfProtection</a>&nbsp;csrfProtection)</code></th>
+                              <a href="../core/CsrfProtection.html" title="class in org.forgerock.oauth2.core">CsrfProtection</a>&nbsp;csrfProtection,
+                              <a href="../../openam/cts/CTSPersistentStore.html" title="interface in org.forgerock.openam.cts">CTSPersistentStore</a>&nbsp;continuations)</code></th>
 <td class="colLast">
 <div class="block">Constructs user code verification resource for OAuth2 Device Flow</div>
 </td>
@@ -245,7 +246,7 @@ extends <a href="ConsentRequiredResource.html" title="class in org.forgerock.oau
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#userCodeForm()">userCodeForm</a></span>()</code></th>
 <td class="colLast">
 <div class="block">Handles GET requests to the OAuth2 device/user endpoint, returning a form to allow the user to submit their
- user code.</div>
+ user code after authenticating in the verification realm.</div>
 </td>
 </tr>
 <tr id="i2" class="altColor">
@@ -307,7 +308,7 @@ extends <a href="ConsentRequiredResource.html" title="class in org.forgerock.oau
 <!--   -->
 </a>
 <h3>Constructor Detail</h3>
-<a id="&lt;init&gt;(org.forgerock.openam.xui.XUIState,org.restlet.routing.Router,org.forgerock.openam.services.baseurl.BaseURLProviderFactory,org.forgerock.oauth2.restlet.OAuth2Representation,org.forgerock.oauth2.core.TokenStore,org.forgerock.oauth2.core.OAuth2RequestFactory,org.forgerock.oauth2.core.AuthorizationService,org.forgerock.oauth2.core.OAuth2ProviderSettingsFactory,org.forgerock.oauth2.restlet.ExceptionHandler,org.forgerock.oauth2.core.ResourceOwnerSessionValidator,org.forgerock.oauth2.core.ClientRegistrationStore,org.forgerock.openam.oauth2.OAuth2Utils,org.forgerock.oauth2.core.CsrfProtection)">
+<a id="&lt;init&gt;(org.forgerock.openam.xui.XUIState,org.restlet.routing.Router,org.forgerock.openam.services.baseurl.BaseURLProviderFactory,org.forgerock.oauth2.restlet.OAuth2Representation,org.forgerock.oauth2.core.TokenStore,org.forgerock.oauth2.core.OAuth2RequestFactory,org.forgerock.oauth2.core.AuthorizationService,org.forgerock.oauth2.core.OAuth2ProviderSettingsFactory,org.forgerock.oauth2.restlet.ExceptionHandler,org.forgerock.oauth2.core.ResourceOwnerSessionValidator,org.forgerock.oauth2.core.ClientRegistrationStore,org.forgerock.openam.oauth2.OAuth2Utils,org.forgerock.oauth2.core.CsrfProtection,org.forgerock.openam.cts.CTSPersistentStore)">
 <!--   -->
 </a>
 <ul class="blockListLast">
@@ -327,7 +328,8 @@ public&nbsp;DeviceCodeVerificationResource&#8203;(<a href="../../openam/xui/XUIS
                                       <a href="../core/ResourceOwnerSessionValidator.html" title="class in org.forgerock.oauth2.core">ResourceOwnerSessionValidator</a>&nbsp;resourceOwnerSessionValidator,
                                       <a href="../core/ClientRegistrationStore.html" title="interface in org.forgerock.oauth2.core">ClientRegistrationStore</a>&nbsp;clientRegistrationStore,
                                       <a href="../../openam/oauth2/OAuth2Utils.html" title="class in org.forgerock.openam.oauth2">OAuth2Utils</a>&nbsp;oAuth2Utils,
-                                      <a href="../core/CsrfProtection.html" title="class in org.forgerock.oauth2.core">CsrfProtection</a>&nbsp;csrfProtection)</pre>
+                                      <a href="../core/CsrfProtection.html" title="class in org.forgerock.oauth2.core">CsrfProtection</a>&nbsp;csrfProtection,
+                                      <a href="../../openam/cts/CTSPersistentStore.html" title="interface in org.forgerock.openam.cts">CTSPersistentStore</a>&nbsp;continuations)</pre>
 <div class="block">Constructs user code verification resource for OAuth2 Device Flow</div>
 <dl>
 <dt><span class="paramLabel">Parameters:</span></dt>
@@ -379,9 +381,10 @@ public&nbsp;org.restlet.representation.Representation&nbsp;verify&#8203;(org.res
 <li class="blockList">
 <h4>userCodeForm</h4>
 <pre class="methodSignature">@Get
-public&nbsp;org.restlet.representation.Representation&nbsp;userCodeForm()</pre>
+public&nbsp;org.restlet.representation.Representation&nbsp;userCodeForm()
+                                                       throws <a href="OAuth2RestletException.html" title="class in org.forgerock.oauth2.restlet">OAuth2RestletException</a></pre>
 <div class="block">Handles GET requests to the OAuth2 device/user endpoint, returning a form to allow the user to submit their
- user code.
+ user code after authenticating in the verification realm.
 
  <p>A GET never acts on a user code, whatever the request carries. It is the one request a foreign origin
  can make the resource owner's browser send with its session cookie attached - <code>SameSite=Lax</code> blocks
@@ -395,7 +398,9 @@ public&nbsp;org.restlet.representation.Representation&nbsp;userCodeForm()</pre>
 <dl>
 <dt><span class="returnLabel">Returns:</span></dt>
 <dd>The form to allow the user to submit their user code, or <code>null</code> if the request is being
- redirected to the same address without its user code.</dd>
+ redirected to the same address without its user code or to login.</dd>
+<dt><span class="throwsLabel">Throws:</span></dt>
+<dd><code><a href="OAuth2RestletException.html" title="class in org.forgerock.oauth2.restlet">OAuth2RestletException</a></code> - if checking the session or resolving the login URL fails.</dd>
 </dl>
 </li>
 </ul>
