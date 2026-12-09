@@ -1939,22 +1939,8 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
 <div class="block">Stops the Replication Service the way <a href="#disableService()"><code>disableService()</code></a> does, unless a total
  update into this replica owns the session.
  <p>
- Whether one does is claimed rather than read (issue #1041): the listener thread claims
- the import context for an <code>InitializeTargetMsg</code> under no lock, so a read of it
- under <a href="#serviceStateLock"><code>serviceStateLock</code></a> orders nothing. The claim is
- <code>SESSION_BEING_STOPPED</code>, held for the length of the stop and released once the
- listener thread is gone - it is the one thread which claims a total update this replica
- did not ask for, and <a href="#disableService()"><code>disableService()</code></a> waits for it. An export in the context is
- not an owner here: the session is stopped from under it and the exporter reports the
- cut, as it does for every other stop. The session restart a replay asks for does not
- get this far while a total update runs - <code>runRequestedSessionRestarts()</code> leaves
- the request standing until it is over (issue #1048) - so an export reaches this arm only
- when it begins between that read and the claim below. A total update which lands
- between the end of that export
- and the stop is refused by the listener when it reads the broker as stopping after its
- claim; a stop which lands after that read still has the import run over a session which
- is going down, and end as a failed import over the suffix it has replaced (issue
- #1039): the read narrows that window, it does not close it.</div>
+ Claims the session against new imports and exports until the listener has stopped
+ (issue #1041). An existing export keeps its context and handles the loss of the session.</div>
 <dl>
 <dt><span class="returnLabel">Returns:</span></dt>
 <dd><code>true</code> when the service was stopped, <code>false</code> when a total update

@@ -14204,7 +14204,7 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <dd>&nbsp;</dd>
 <dt><span class="memberNameLink"><a href="org/opends/server/replication/protocol/Session.html#closeForShutdown(java.util.concurrent.Executor)">closeForShutdown(Executor)</a></span> - Method in class org.opends.server.replication.protocol.<a href="org/opends/server/replication/protocol/Session.html" title="class in org.opends.server.replication.protocol">Session</a></dt>
 <dd>
-<div class="block">Sends the final frames of an established RS session while its reader remains active.</div>
+<div class="block">Sends the final frames of an established session while its reader remains active.</div>
 </dd>
 <dt><span class="memberNameLink"><a href="org/opends/server/replication/protocol/Session.html#closeForSwitch(java.util.concurrent.Executor)">closeForSwitch(Executor)</a></span> - Method in class org.opends.server.replication.protocol.<a href="org/opends/server/replication/protocol/Session.html" title="class in org.opends.server.replication.protocol">Session</a></dt>
 <dd>
@@ -103798,7 +103798,7 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <dd>&nbsp;</dd>
 <dt><span class="memberNameLink"><a href="org/opends/server/replication/protocol/Session.html#isClosingForShutdown()">isClosingForShutdown()</a></span> - Method in class org.opends.server.replication.protocol.<a href="org/opends/server/replication/protocol/Session.html" title="class in org.opends.server.replication.protocol">Session</a></dt>
 <dd>
-<div class="block">Returns whether the shutdown and reader own the teardown of this RS session.</div>
+<div class="block">Returns whether shutdown or a restart owns the stop exchange for this session.</div>
 </dd>
 <dt><span class="memberNameLink"><a href="org/opends/server/replication/protocol/Session.html#isClosingForSwitch()">isClosingForSwitch()</a></span> - Method in class org.opends.server.replication.protocol.<a href="org/opends/server/replication/protocol/Session.html" title="class in org.opends.server.replication.protocol">Session</a></dt>
 <dd>
@@ -130513,7 +130513,7 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 </dd>
 <dt><span class="memberNameLink"><a href="org/opends/server/replication/protocol/Session.html#replicationPeerStopped()">replicationPeerStopped()</a></span> - Method in class org.opends.server.replication.protocol.<a href="org/opends/server/replication/protocol/Session.html" title="class in org.opends.server.replication.protocol">Session</a></dt>
 <dd>
-<div class="block">Records the peer RS's final frame.</div>
+<div class="block">Records the peer's final frame.</div>
 </dd>
 <dt><span class="memberNameLink"><a href="org/opends/guitools/controlpanel/util/ConfigReader.html#replicationPort">replicationPort</a></span> - Variable in class org.opends.guitools.controlpanel.util.<a href="org/opends/guitools/controlpanel/util/ConfigReader.html" title="class in org.opends.guitools.controlpanel.util">ConfigReader</a></dt>
 <dd>
@@ -144979,6 +144979,10 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 </dd>
 <dt><span class="memberNameLink"><a href="org/opends/server/extensions/TraditionalWorkQueue.html#stopAcceptingOperations()">stopAcceptingOperations()</a></span> - Method in class org.opends.server.extensions.<a href="org/opends/server/extensions/TraditionalWorkQueue.html" title="class in org.opends.server.extensions">TraditionalWorkQueue</a></dt>
 <dd>&nbsp;</dd>
+<dt><span class="memberNameLink"><a href="org/opends/server/replication/protocol/Session.html#stopAcceptingPublications()">stopAcceptingPublications()</a></span> - Method in class org.opends.server.replication.protocol.<a href="org/opends/server/replication/protocol/Session.html" title="class in org.opends.server.replication.protocol">Session</a></dt>
+<dd>
+<div class="block">Stops admitting frames before a directory server handler takes the domain lock to unregister.</div>
+</dd>
 <dt><span class="memberNameLink"><a href="org/opends/server/replication/server/ReplicationServerDomain.html#stopAllServers(boolean)">stopAllServers(boolean)</a></span> - Method in class org.opends.server.replication.server.<a href="org/opends/server/replication/server/ReplicationServerDomain.html" title="class in org.opends.server.replication.server">ReplicationServerDomain</a></dt>
 <dd>
 <div class="block">Stop operations with all servers this domain is connected with (RS and DS).</div>

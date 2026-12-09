@@ -27,7 +27,7 @@
     catch(err) {
     }
 //-->
-var data = {"i0":10,"i1":10,"i2":10,"i3":10,"i4":10,"i5":10,"i6":10,"i7":10,"i8":10,"i9":10,"i10":10,"i11":10,"i12":10,"i13":10,"i14":10,"i15":10,"i16":10,"i17":9,"i18":10,"i19":10,"i20":10,"i21":10,"i22":10,"i23":10,"i24":10,"i25":10,"i26":10,"i27":10,"i28":10};
+var data = {"i0":10,"i1":10,"i2":10,"i3":10,"i4":10,"i5":10,"i6":10,"i7":10,"i8":10,"i9":10,"i10":10,"i11":10,"i12":10,"i13":10,"i14":10,"i15":10,"i16":10,"i17":9,"i18":10,"i19":10,"i20":10,"i21":10,"i22":10,"i23":10,"i24":10,"i25":10,"i26":10,"i27":10,"i28":10,"i29":10};
 var tabs = {65535:["t0","All Methods"],1:["t1","Static Methods"],2:["t2","Instance Methods"],8:["t4","Concrete Methods"]};
 var altColor = "altColor";
 var rowColor = "rowColor";
@@ -292,7 +292,7 @@ implements <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base
 <td class="colFirst"><code>boolean</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#closeForShutdown(java.util.concurrent.Executor)">closeForShutdown</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/concurrent/Executor.html?is-external=true" title="class or interface in java.util.concurrent" class="externalLink">Executor</a>&nbsp;sender)</code></th>
 <td class="colLast">
-<div class="block">Sends the final frames of an established RS session while its reader remains active.</div>
+<div class="block">Sends the final frames of an established session while its reader remains active.</div>
 </td>
 </tr>
 <tr id="i5" class="rowColor">
@@ -358,7 +358,7 @@ implements <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base
 <td class="colFirst"><code>boolean</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#isClosingForShutdown()">isClosingForShutdown</a></span>()</code></th>
 <td class="colLast">
-<div class="block">Returns whether the shutdown and reader own the teardown of this RS session.</div>
+<div class="block">Returns whether shutdown or a restart owns the stop exchange for this session.</div>
 </td>
 </tr>
 <tr id="i14" class="altColor">
@@ -424,7 +424,7 @@ implements <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base
 <td class="colFirst"><code>void</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#replicationPeerStopped()">replicationPeerStopped</a></span>()</code></th>
 <td class="colLast">
-<div class="block">Records the peer RS's final frame.</div>
+<div class="block">Records the peer's final frame.</div>
 </td>
 </tr>
 <tr id="i23" class="rowColor">
@@ -451,12 +451,19 @@ implements <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base
 </tr>
 <tr id="i26" class="altColor">
 <td class="colFirst"><code>void</code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#stopAcceptingPublications()">stopAcceptingPublications</a></span>()</code></th>
+<td class="colLast">
+<div class="block">Stops admitting frames before a directory server handler takes the domain lock to unregister.</div>
+</td>
+</tr>
+<tr id="i27" class="rowColor">
+<td class="colFirst"><code>void</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#stopEncryption()">stopEncryption</a></span>()</code></th>
 <td class="colLast">
 <div class="block">Stop using the security layer, if there is any.</div>
 </td>
 </tr>
-<tr id="i27" class="rowColor">
+<tr id="i28" class="altColor">
 <td class="colFirst"><code>boolean</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#tryPublish(org.opends.server.replication.protocol.ReplicationMsg)">tryPublish</a></span>&#8203;(<a href="ReplicationMsg.html" title="class in org.opends.server.replication.protocol">ReplicationMsg</a>&nbsp;msg)</code></th>
 <td class="colLast">
@@ -464,7 +471,7 @@ implements <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base
  touching the socket, or competing with the closing drain.</div>
 </td>
 </tr>
-<tr id="i28" class="altColor">
+<tr id="i29" class="rowColor">
 <td class="colFirst"><code>void</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#waitForStartup()">waitForStartup</a></span>()</code></th>
 <td class="colLast">
@@ -603,7 +610,8 @@ implements <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base
 <li class="blockList">
 <h4>closeForShutdown</h4>
 <pre class="methodSignature">public&nbsp;boolean&nbsp;closeForShutdown&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/concurrent/Executor.html?is-external=true" title="class or interface in java.util.concurrent" class="externalLink">Executor</a>&nbsp;sender)</pre>
-<div class="block">Sends the final frames of an established RS session while its reader remains active.</div>
+<div class="block">Sends the final frames of an established session while its reader remains active.
+ A shutdown can take over an exchange already started by a planned switch.</div>
 <dl>
 <dt><span class="paramLabel">Parameters:</span></dt>
 <dd><code>sender</code> - runs the final writes without blocking the reader or the shutdown thread</dd>
@@ -619,7 +627,7 @@ implements <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base
 <li class="blockList">
 <h4>isClosingForShutdown</h4>
 <pre class="methodSignature">public&nbsp;boolean&nbsp;isClosingForShutdown()</pre>
-<div class="block">Returns whether the shutdown and reader own the teardown of this RS session.</div>
+<div class="block">Returns whether shutdown or a restart owns the stop exchange for this session.</div>
 </li>
 </ul>
 <a id="replicationPeerStopped()">
@@ -629,8 +637,8 @@ implements <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base
 <li class="blockList">
 <h4>replicationPeerStopped</h4>
 <pre class="methodSignature">public&nbsp;void&nbsp;replicationPeerStopped()</pre>
-<div class="block">Records the peer RS's final frame. During simultaneous shutdowns, the reader
- waits for the local final write before its teardown can close the socket.</div>
+<div class="block">Records the peer's final frame. The reader waits for the local final write
+ before closing the socket during a stop exchange.</div>
 </li>
 </ul>
 <a id="awaitShutdownExchange(long)">
@@ -666,6 +674,16 @@ implements <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base
 <h4>isSocketCloseRequested</h4>
 <pre class="methodSignature">public&nbsp;boolean&nbsp;isSocketCloseRequested()</pre>
 <div class="block">Returns whether the local side requested closing the socket, including an abort.</div>
+</li>
+</ul>
+<a id="stopAcceptingPublications()">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>stopAcceptingPublications</h4>
+<pre class="methodSignature">public&nbsp;void&nbsp;stopAcceptingPublications()</pre>
+<div class="block">Stops admitting frames before a directory server handler takes the domain lock to unregister.</div>
 </li>
 </ul>
 <a id="abort(java.io.IOException)">
