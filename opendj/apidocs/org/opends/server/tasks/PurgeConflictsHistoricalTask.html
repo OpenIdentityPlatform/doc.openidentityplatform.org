@@ -27,7 +27,7 @@
     catch(err) {
     }
 //-->
-var data = {"i0":10,"i1":10,"i2":10,"i3":10};
+var data = {"i0":10,"i1":10,"i2":10,"i3":10,"i4":10};
 var tabs = {65535:["t0","All Methods"],2:["t2","Instance Methods"],8:["t4","Concrete Methods"]};
 var altColor = "altColor";
 var rowColor = "rowColor";
@@ -213,6 +213,13 @@ extends <a href="../backends/task/Task.html" title="class in org.opends.server.b
 <th class="colLast" scope="col">Description</th>
 </tr>
 <tr id="i0" class="altColor">
+<td class="colFirst"><code>protected void</code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#authorizeSubmission(org.opends.server.types.Operation)">authorizeSubmission</a></span>&#8203;(<a href="../types/Operation.html" title="interface in org.opends.server.types">Operation</a>&nbsp;operation)</code></th>
+<td class="colLast">
+<div class="block">Checks task-specific privileges when a client submits or updates a task.</div>
+</td>
+</tr>
+<tr id="i1" class="rowColor">
 <td class="colFirst"><code>org.forgerock.i18n.LocalizableMessage</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#getDisplayName()">getDisplayName</a></span>()</code></th>
 <td class="colLast">
@@ -220,7 +227,7 @@ extends <a href="../backends/task/Task.html" title="class in org.opends.server.b
  presentation to humans in monitoring tools.</div>
 </td>
 </tr>
-<tr id="i1" class="rowColor">
+<tr id="i2" class="altColor">
 <td class="colFirst"><code>void</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#initializeTask()">initializeTask</a></span>()</code></th>
 <td class="colLast">
@@ -228,14 +235,14 @@ extends <a href="../backends/task/Task.html" title="class in org.opends.server.b
  processing can start.</div>
 </td>
 </tr>
-<tr id="i2" class="altColor">
+<tr id="i3" class="rowColor">
 <td class="colFirst"><code>protected <a href="../backends/task/TaskState.html" title="enum in org.opends.server.backends.task">TaskState</a></code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#runTask()">runTask</a></span>()</code></th>
 <td class="colLast">
 <div class="block">Performs the actual core processing for this task.</div>
 </td>
 </tr>
-<tr id="i3" class="rowColor">
+<tr id="i4" class="altColor">
 <td class="colFirst"><code>void</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#setProgressStats(org.opends.server.replication.common.CSN,int)">setProgressStats</a></span>&#8203;(<a href="../replication/common/CSN.html" title="class in org.opends.server.replication.common">CSN</a>&nbsp;lastCSN,
                 int&nbsp;purgeCount)</code></th>
@@ -377,7 +384,7 @@ extends <a href="../backends/task/Task.html" title="class in org.opends.server.b
 <a id="setProgressStats(org.opends.server.replication.common.CSN,int)">
 <!--   -->
 </a>
-<ul class="blockListLast">
+<ul class="blockList">
 <li class="blockList">
 <h4>setProgressStats</h4>
 <pre class="methodSignature">public&nbsp;void&nbsp;setProgressStats&#8203;(<a href="../replication/common/CSN.html" title="class in org.opends.server.replication.common">CSN</a>&nbsp;lastCSN,
@@ -388,6 +395,26 @@ extends <a href="../backends/task/Task.html" title="class in org.opends.server.b
 <dt><span class="paramLabel">Parameters:</span></dt>
 <dd><code>lastCSN</code> - the last CSN purged.</dd>
 <dd><code>purgeCount</code> - the count of purged values.</dd>
+</dl>
+</li>
+</ul>
+<a id="authorizeSubmission(org.opends.server.types.Operation)">
+<!--   -->
+</a>
+<ul class="blockListLast">
+<li class="blockList">
+<h4>authorizeSubmission</h4>
+<pre class="methodSignature">protected final&nbsp;void&nbsp;authorizeSubmission&#8203;(<a href="../types/Operation.html" title="interface in org.opends.server.types">Operation</a>&nbsp;operation)
+                                  throws <a href="../types/DirectoryException.html" title="class in org.opends.server.types">DirectoryException</a></pre>
+<div class="block"><span class="descfrmTypeLabel">Description copied from class:&nbsp;<code><a href="../backends/task/Task.html#authorizeSubmission(org.opends.server.types.Operation)">Task</a></code></span></div>
+<div class="block">Checks task-specific privileges when a client submits or updates a task.</div>
+<dl>
+<dt><span class="overrideSpecifyLabel">Overrides:</span></dt>
+<dd><code><a href="../backends/task/Task.html#authorizeSubmission(org.opends.server.types.Operation)">authorizeSubmission</a></code>&nbsp;in class&nbsp;<code><a href="../backends/task/Task.html" title="class in org.opends.server.backends.task">Task</a></code></dd>
+<dt><span class="paramLabel">Parameters:</span></dt>
+<dd><code>operation</code> - The client operation submitting or updating the task.</dd>
+<dt><span class="throwsLabel">Throws:</span></dt>
+<dd><code><a href="../types/DirectoryException.html" title="class in org.opends.server.types">DirectoryException</a></code> - If the client lacks the required privileges.</dd>
 </dl>
 </li>
 </ul>

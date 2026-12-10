@@ -293,7 +293,9 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <pre class="methodSignature">void&nbsp;disconnect&#8203;(<a href="ResultCode.html" title="class in org.forgerock.opendj.ldap">ResultCode</a>&nbsp;resultCode,
                 <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a>&nbsp;diagnosticMessage)</pre>
 <div class="block">Disconnects the client and sends a disconnect notification, containing the provided result code and diagnostic
- message. Invoking this method causes
+ message. Implementations may close the connection without the notification once TLS has been enabled by
+ <a href="#enableTLS(javax.net.ssl.SSLEngine,boolean)"><code>enableTLS(SSLEngine, boolean)</code></a> if no TLS handshake has completed yet, a TLS handshake is in progress,
+ or the last TLS handshake failed. Invoking this method causes
  <a href="LDAPClientContextEventListener.html#handleConnectionDisconnected(org.forgerock.opendj.ldap.LDAPClientContext,org.forgerock.opendj.ldap.ResultCode,java.lang.String)"><code>LDAPClientContextEventListener.handleConnectionDisconnected(LDAPClientContext, ResultCode, String)</code></a> to be
  called before this method returns.</div>
 <dl>

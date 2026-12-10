@@ -27,8 +27,8 @@
     catch(err) {
     }
 //-->
-var data = {"i0":10,"i1":10};
-var tabs = {65535:["t0","All Methods"],2:["t2","Instance Methods"],8:["t4","Concrete Methods"]};
+var data = {"i0":10,"i1":10,"i2":9};
+var tabs = {65535:["t0","All Methods"],1:["t1","Static Methods"],2:["t2","Instance Methods"],8:["t4","Concrete Methods"]};
 var altColor = "altColor";
 var rowColor = "rowColor";
 var tableTab = "tableTab";
@@ -175,7 +175,7 @@ implements <a href="QueueingStrategy.html" title="interface in org.opends.server
 </a>
 <h3>Method Summary</h3>
 <table class="memberSummary">
-<caption><span id="t0" class="activeTableTab"><span>All Methods</span><span class="tabEnd">&nbsp;</span></span><span id="t2" class="tableTab"><span><a href="javascript:show(2);">Instance Methods</a></span><span class="tabEnd">&nbsp;</span></span><span id="t4" class="tableTab"><span><a href="javascript:show(8);">Concrete Methods</a></span><span class="tabEnd">&nbsp;</span></span></caption>
+<caption><span id="t0" class="activeTableTab"><span>All Methods</span><span class="tabEnd">&nbsp;</span></span><span id="t1" class="tableTab"><span><a href="javascript:show(1);">Static Methods</a></span><span class="tabEnd">&nbsp;</span></span><span id="t2" class="tableTab"><span><a href="javascript:show(2);">Instance Methods</a></span><span class="tabEnd">&nbsp;</span></span><span id="t4" class="tableTab"><span><a href="javascript:show(8);">Concrete Methods</a></span><span class="tabEnd">&nbsp;</span></span></caption>
 <tr>
 <th class="colFirst" scope="col">Modifier and Type</th>
 <th class="colSecond" scope="col">Method</th>
@@ -193,6 +193,13 @@ implements <a href="QueueingStrategy.html" title="interface in org.opends.server
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#enqueueRequest(org.opends.server.types.Operation)">enqueueRequest</a></span>&#8203;(<a href="../types/Operation.html" title="interface in org.opends.server.types">Operation</a>&nbsp;operation)</code></th>
 <td class="colLast">
 <div class="block">Put the request in the work queue.</div>
+</td>
+</tr>
+<tr id="i2" class="altColor">
+<td class="colFirst"><code>static <a href="QueueingStrategy.html" title="interface in org.opends.server.core">QueueingStrategy</a></code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#rejectWhenFull()">rejectWhenFull</a></span>()</code></th>
+<td class="colLast">
+<div class="block">Returns a strategy that reports BUSY when the work queue is full.</div>
 </td>
 </tr>
 </table>
@@ -238,6 +245,20 @@ implements <a href="QueueingStrategy.html" title="interface in org.opends.server
 <!--   -->
 </a>
 <h3>Method Detail</h3>
+<a id="rejectWhenFull()">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>rejectWhenFull</h4>
+<pre class="methodSignature">public static&nbsp;<a href="QueueingStrategy.html" title="interface in org.opends.server.core">QueueingStrategy</a>&nbsp;rejectWhenFull()</pre>
+<div class="block">Returns a strategy that reports BUSY when the work queue is full.</div>
+<dl>
+<dt><span class="returnLabel">Returns:</span></dt>
+<dd>a strategy suitable for request handlers running on I/O threads</dd>
+</dl>
+</li>
+</ul>
 <a id="enqueueRequest(org.opends.server.types.Operation)">
 <!--   -->
 </a>

@@ -27,7 +27,7 @@
     catch(err) {
     }
 //-->
-var data = {"i0":10,"i1":10,"i2":10,"i3":10,"i4":10,"i5":10,"i6":10,"i7":10,"i8":10};
+var data = {"i0":10,"i1":10,"i2":10,"i3":10,"i4":10,"i5":10,"i6":10,"i7":10,"i8":10,"i9":10};
 var tabs = {65535:["t0","All Methods"],2:["t2","Instance Methods"],8:["t4","Concrete Methods"]};
 var altColor = "altColor";
 var rowColor = "rowColor";
@@ -199,6 +199,17 @@ implements <a href="AbandonOperation.html" title="interface in org.opends.server
 <div class="block">Creates a new abandon operation with the provided information.</div>
 </td>
 </tr>
+<tr class="rowColor">
+<th class="colConstructorName" scope="row"><code><span class="memberNameLink"><a href="#%3Cinit%3E(org.opends.server.api.ClientConnection,long,int,java.util.List,int,java.util.function.Function)">AbandonOperationBasis</a></span>&#8203;(<a href="../api/ClientConnection.html" title="class in org.opends.server.api">ClientConnection</a>&nbsp;clientConnection,
+                     long&nbsp;operationID,
+                     int&nbsp;messageID,
+                     <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/List.html?is-external=true" title="class or interface in java.util" class="externalLink">List</a>&lt;<a href="../types/Control.html" title="class in org.opends.server.types">Control</a>&gt;&nbsp;requestControls,
+                     int&nbsp;idToAbandon,
+                     <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/function/Function.html?is-external=true" title="class or interface in java.util.function" class="externalLink">Function</a>&lt;<a href="../types/CancelRequest.html" title="class in org.opends.server.types">CancelRequest</a>,&#8203;<a href="../types/CancelResult.html" title="class in org.opends.server.types">CancelResult</a>&gt;&nbsp;cancelTarget)</code></th>
+<td class="colLast">
+<div class="block">Creates an abandon operation with a cancellation action bound to its target.</div>
+</td>
+</tr>
 </table>
 </li>
 </ul>
@@ -272,13 +283,20 @@ implements <a href="AbandonOperation.html" title="interface in org.opends.server
 </tr>
 <tr id="i7" class="rowColor">
 <td class="colFirst"><code>void</code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#runWithCancellation(java.util.function.Function)">runWithCancellation</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/function/Function.html?is-external=true" title="class or interface in java.util.function" class="externalLink">Function</a>&lt;<a href="../types/CancelRequest.html" title="class in org.opends.server.types">CancelRequest</a>,&#8203;<a href="../types/CancelResult.html" title="class in org.opends.server.types">CancelResult</a>&gt;&nbsp;cancelTarget)</code></th>
+<td class="colLast">
+<div class="block">Processes this request using the supplied cancellation action.</div>
+</td>
+</tr>
+<tr id="i8" class="altColor">
+<td class="colFirst"><code>void</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#setProxiedAuthorizationDN(org.forgerock.opendj.ldap.DN)">setProxiedAuthorizationDN</a></span>&#8203;(<a href="../../../forgerock/opendj/ldap/DN.html" title="class in org.forgerock.opendj.ldap">DN</a>&nbsp;proxiedAuthorizationDN)</code></th>
 <td class="colLast">
 <div class="block">Set the proxied authorization DN for this operation if proxied
  authorization has been requested.</div>
 </td>
 </tr>
-<tr id="i8" class="altColor">
+<tr id="i9" class="rowColor">
 <td class="colFirst"><code>void</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#toString(java.lang.StringBuilder)">toString</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/StringBuilder.html?is-external=true" title="class or interface in java.lang" class="externalLink">StringBuilder</a>&nbsp;buffer)</code></th>
 <td class="colLast">
@@ -348,7 +366,7 @@ implements <a href="AbandonOperation.html" title="interface in org.opends.server
 <a id="&lt;init&gt;(org.opends.server.api.ClientConnection,long,int,java.util.List,int)">
 <!--   -->
 </a>
-<ul class="blockListLast">
+<ul class="blockList">
 <li class="blockList">
 <h4>AbandonOperationBasis</h4>
 <pre>public&nbsp;AbandonOperationBasis&#8203;(<a href="../api/ClientConnection.html" title="class in org.opends.server.api">ClientConnection</a>&nbsp;clientConnection,
@@ -367,6 +385,30 @@ implements <a href="AbandonOperation.html" title="interface in org.opends.server
 <dd><code>requestControls</code> - The set of controls included in the request.</dd>
 <dd><code>idToAbandon</code> - The message ID of the operation that should be
                            abandoned.</dd>
+</dl>
+</li>
+</ul>
+<a id="&lt;init&gt;(org.opends.server.api.ClientConnection,long,int,java.util.List,int,java.util.function.Function)">
+<!--   -->
+</a>
+<ul class="blockListLast">
+<li class="blockList">
+<h4>AbandonOperationBasis</h4>
+<pre>public&nbsp;AbandonOperationBasis&#8203;(<a href="../api/ClientConnection.html" title="class in org.opends.server.api">ClientConnection</a>&nbsp;clientConnection,
+                             long&nbsp;operationID,
+                             int&nbsp;messageID,
+                             <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/List.html?is-external=true" title="class or interface in java.util" class="externalLink">List</a>&lt;<a href="../types/Control.html" title="class in org.opends.server.types">Control</a>&gt;&nbsp;requestControls,
+                             int&nbsp;idToAbandon,
+                             <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/function/Function.html?is-external=true" title="class or interface in java.util.function" class="externalLink">Function</a>&lt;<a href="../types/CancelRequest.html" title="class in org.opends.server.types">CancelRequest</a>,&#8203;<a href="../types/CancelResult.html" title="class in org.opends.server.types">CancelResult</a>&gt;&nbsp;cancelTarget)</pre>
+<div class="block">Creates an abandon operation with a cancellation action bound to its target.</div>
+<dl>
+<dt><span class="paramLabel">Parameters:</span></dt>
+<dd><code>clientConnection</code> - the client connection for this operation</dd>
+<dd><code>operationID</code> - the operation ID</dd>
+<dd><code>messageID</code> - the message ID of this Abandon request</dd>
+<dd><code>requestControls</code> - the controls included in the request</dd>
+<dd><code>idToAbandon</code> - the message ID of the target operation</dd>
+<dd><code>cancelTarget</code> - the action that cancels the target of this Abandon</dd>
 </dl>
 </li>
 </ul>
@@ -545,6 +587,20 @@ implements <a href="AbandonOperation.html" title="interface in org.opends.server
 <dd><code><a href="../types/Operation.html#run()">run</a></code>&nbsp;in interface&nbsp;<code><a href="../types/Operation.html" title="interface in org.opends.server.types">Operation</a></code></dd>
 <dt><span class="overrideSpecifyLabel">Specified by:</span></dt>
 <dd><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/Runnable.html?is-external=true#run()" title="class or interface in java.lang" class="externalLink">run</a></code>&nbsp;in interface&nbsp;<code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/Runnable.html?is-external=true" title="class or interface in java.lang" class="externalLink">Runnable</a></code></dd>
+</dl>
+</li>
+</ul>
+<a id="runWithCancellation(java.util.function.Function)">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>runWithCancellation</h4>
+<pre class="methodSignature">public final&nbsp;void&nbsp;runWithCancellation&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/function/Function.html?is-external=true" title="class or interface in java.util.function" class="externalLink">Function</a>&lt;<a href="../types/CancelRequest.html" title="class in org.opends.server.types">CancelRequest</a>,&#8203;<a href="../types/CancelResult.html" title="class in org.opends.server.types">CancelResult</a>&gt;&nbsp;cancelTarget)</pre>
+<div class="block">Processes this request using the supplied cancellation action.</div>
+<dl>
+<dt><span class="paramLabel">Parameters:</span></dt>
+<dd><code>cancelTarget</code> - the action that cancels the target of this Abandon</dd>
 </dl>
 </li>
 </ul>

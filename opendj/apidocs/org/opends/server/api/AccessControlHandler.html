@@ -27,7 +27,7 @@
     catch(err) {
     }
 //-->
-var data = {"i0":10,"i1":6,"i2":6,"i3":6,"i4":6,"i5":6,"i6":6,"i7":6,"i8":6,"i9":6,"i10":6,"i11":6,"i12":6,"i13":6,"i14":10,"i15":6,"i16":6,"i17":6};
+var data = {"i0":10,"i1":6,"i2":6,"i3":6,"i4":6,"i5":6,"i6":10,"i7":6,"i8":6,"i9":6,"i10":6,"i11":6,"i12":6,"i13":6,"i14":6,"i15":10,"i16":6,"i17":6,"i18":6};
 var tabs = {65535:["t0","All Methods"],2:["t2","Instance Methods"],4:["t3","Abstract Methods"],8:["t4","Concrete Methods"]};
 var altColor = "altColor";
 var rowColor = "rowColor";
@@ -249,6 +249,14 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
 </td>
 </tr>
 <tr id="i6" class="altColor">
+<td class="colFirst"><code>boolean</code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#isAllowed(org.opends.server.core.DeleteOperation,org.opends.server.types.Entry)">isAllowed</a></span>&#8203;(<a href="../core/DeleteOperation.html" title="interface in org.opends.server.core">DeleteOperation</a>&nbsp;deleteOperation,
+         <a href="../types/Entry.html" title="class in org.opends.server.types">Entry</a>&nbsp;subordinate)</code></th>
+<td class="colLast">
+<div class="block">Indicates whether the delete operation's authorization identity can delete a subordinate entry.</div>
+</td>
+</tr>
+<tr id="i7" class="rowColor">
 <td class="colFirst"><code>abstract boolean</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#isAllowed(org.opends.server.core.ExtendedOperation)">isAllowed</a></span>&#8203;(<a href="../core/ExtendedOperation.html" title="interface in org.opends.server.core">ExtendedOperation</a>&nbsp;extendedOperation)</code></th>
 <td class="colLast">
@@ -256,7 +264,7 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
  based on the access control configuration.</div>
 </td>
 </tr>
-<tr id="i7" class="rowColor">
+<tr id="i8" class="altColor">
 <td class="colFirst"><code>abstract boolean</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#isAllowed(org.opends.server.core.ModifyDNOperation)">isAllowed</a></span>&#8203;(<a href="../core/ModifyDNOperation.html" title="interface in org.opends.server.core">ModifyDNOperation</a>&nbsp;modifyDNOperation)</code></th>
 <td class="colLast">
@@ -264,7 +272,7 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
  based on the access control configuration.</div>
 </td>
 </tr>
-<tr id="i8" class="altColor">
+<tr id="i9" class="rowColor">
 <td class="colFirst"><code>abstract boolean</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#isAllowed(org.opends.server.core.SearchOperation)">isAllowed</a></span>&#8203;(<a href="../core/SearchOperation.html" title="interface in org.opends.server.core">SearchOperation</a>&nbsp;searchOperation)</code></th>
 <td class="colLast">
@@ -272,7 +280,7 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
  on the access control configuration.</div>
 </td>
 </tr>
-<tr id="i9" class="rowColor">
+<tr id="i10" class="altColor">
 <td class="colFirst"><code>abstract boolean</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#isAllowed(org.opends.server.types.Operation,org.opends.server.types.Entry,org.opends.server.types.SearchFilter)">isAllowed</a></span>&#8203;(<a href="../types/Operation.html" title="interface in org.opends.server.types">Operation</a>&nbsp;operation,
          <a href="../types/Entry.html" title="class in org.opends.server.types">Entry</a>&nbsp;entry,
@@ -282,7 +290,7 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
  based on the access control configuration.</div>
 </td>
 </tr>
-<tr id="i10" class="altColor">
+<tr id="i11" class="rowColor">
 <td class="colFirst"><code>abstract boolean</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#isAllowed(org.opends.server.workflowelement.localbackend.LocalBackendAddOperation)">isAllowed</a></span>&#8203;(<a href="../workflowelement/localbackend/LocalBackendAddOperation.html" title="class in org.opends.server.workflowelement.localbackend">LocalBackendAddOperation</a>&nbsp;addOperation)</code></th>
 <td class="colLast">
@@ -290,7 +298,7 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
  the access control configuration.</div>
 </td>
 </tr>
-<tr id="i11" class="rowColor">
+<tr id="i12" class="altColor">
 <td class="colFirst"><code>abstract boolean</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#isAllowed(org.opends.server.workflowelement.localbackend.LocalBackendCompareOperation)">isAllowed</a></span>&#8203;(<a href="../workflowelement/localbackend/LocalBackendCompareOperation.html" title="class in org.opends.server.workflowelement.localbackend">LocalBackendCompareOperation</a>&nbsp;compareOperation)</code></th>
 <td class="colLast">
@@ -298,7 +306,7 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
  on the access control configuration.</div>
 </td>
 </tr>
-<tr id="i12" class="altColor">
+<tr id="i13" class="rowColor">
 <td class="colFirst"><code>abstract boolean</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#isAllowed(org.opends.server.workflowelement.localbackend.LocalBackendDeleteOperation)">isAllowed</a></span>&#8203;(<a href="../workflowelement/localbackend/LocalBackendDeleteOperation.html" title="class in org.opends.server.workflowelement.localbackend">LocalBackendDeleteOperation</a>&nbsp;deleteOperation)</code></th>
 <td class="colLast">
@@ -306,7 +314,7 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
  on the access control configuration.</div>
 </td>
 </tr>
-<tr id="i13" class="rowColor">
+<tr id="i14" class="altColor">
 <td class="colFirst"><code>abstract boolean</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#isAllowed(org.opends.server.workflowelement.localbackend.LocalBackendModifyOperation)">isAllowed</a></span>&#8203;(<a href="../workflowelement/localbackend/LocalBackendModifyOperation.html" title="class in org.opends.server.workflowelement.localbackend">LocalBackendModifyOperation</a>&nbsp;modifyOperation)</code></th>
 <td class="colLast">
@@ -314,7 +322,7 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
  on the access control configuration.</div>
 </td>
 </tr>
-<tr id="i14" class="altColor">
+<tr id="i15" class="rowColor">
 <td class="colFirst"><code>boolean</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#isConfigurationAcceptable(org.forgerock.opendj.server.config.server.AccessControlHandlerCfg,java.util.List)">isConfigurationAcceptable</a></span>&#8203;(<a href="../../../forgerock/opendj/server/config/server/AccessControlHandlerCfg.html" title="interface in org.forgerock.opendj.server.config.server">AccessControlHandlerCfg</a>&nbsp;configuration,
                          <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/List.html?is-external=true" title="class or interface in java.util" class="externalLink">List</a>&lt;org.forgerock.i18n.LocalizableMessage&gt;&nbsp;unacceptableReasons)</code></th>
@@ -323,7 +331,7 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
  this access control handler.</div>
 </td>
 </tr>
-<tr id="i15" class="rowColor">
+<tr id="i16" class="altColor">
 <td class="colFirst"><code>abstract boolean</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#mayProxy(org.opends.server.types.Entry,org.opends.server.types.Entry,org.opends.server.types.Operation)">mayProxy</a></span>&#8203;(<a href="../types/Entry.html" title="class in org.opends.server.types">Entry</a>&nbsp;proxyUser,
         <a href="../types/Entry.html" title="class in org.opends.server.types">Entry</a>&nbsp;proxiedUser,
@@ -333,7 +341,7 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
  the behalf of the specified proxied user entry.</div>
 </td>
 </tr>
-<tr id="i16" class="altColor">
+<tr id="i17" class="rowColor">
 <td class="colFirst"><code>abstract boolean</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#maySend(org.forgerock.opendj.ldap.DN,org.opends.server.types.Operation,org.opends.server.types.SearchResultReference)">maySend</a></span>&#8203;(<a href="../../../forgerock/opendj/ldap/DN.html" title="class in org.forgerock.opendj.ldap">DN</a>&nbsp;dn,
        <a href="../types/Operation.html" title="interface in org.opends.server.types">Operation</a>&nbsp;operation,
@@ -343,7 +351,7 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
  sent to the client based on the access control configuration.</div>
 </td>
 </tr>
-<tr id="i17" class="rowColor">
+<tr id="i18" class="altColor">
 <td class="colFirst"><code>abstract boolean</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#maySend(org.opends.server.types.Operation,org.opends.server.types.SearchResultEntry)">maySend</a></span>&#8203;(<a href="../types/Operation.html" title="interface in org.opends.server.types">Operation</a>&nbsp;operation,
        <a href="../types/SearchResultEntry.html" title="class in org.opends.server.types">SearchResultEntry</a>&nbsp;unfilteredEntry)</code></th>
@@ -617,6 +625,28 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
            control check. For example, if an attribute could not
            be decoded. Care must be taken not to expose any
            potentially sensitive information in the exception.</dd>
+</dl>
+</li>
+</ul>
+<a id="isAllowed(org.opends.server.core.DeleteOperation,org.opends.server.types.Entry)">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>isAllowed</h4>
+<pre class="methodSignature">public&nbsp;boolean&nbsp;isAllowed&#8203;(<a href="../core/DeleteOperation.html" title="interface in org.opends.server.core">DeleteOperation</a>&nbsp;deleteOperation,
+                         <a href="../types/Entry.html" title="class in org.opends.server.types">Entry</a>&nbsp;subordinate)
+                  throws <a href="../types/DirectoryException.html" title="class in org.opends.server.types">DirectoryException</a></pre>
+<div class="block">Indicates whether the delete operation's authorization identity can delete a subordinate entry.
+ Access control handlers that do not implement this check deny subordinate deletion.</div>
+<dl>
+<dt><span class="paramLabel">Parameters:</span></dt>
+<dd><code>deleteOperation</code> - the original delete operation</dd>
+<dd><code>subordinate</code> - the entry to authorize for deletion</dd>
+<dt><span class="returnLabel">Returns:</span></dt>
+<dd>whether the subordinate can be deleted</dd>
+<dt><span class="throwsLabel">Throws:</span></dt>
+<dd><code><a href="../types/DirectoryException.html" title="class in org.opends.server.types">DirectoryException</a></code> - if the authorization check fails</dd>
 </dl>
 </li>
 </ul>

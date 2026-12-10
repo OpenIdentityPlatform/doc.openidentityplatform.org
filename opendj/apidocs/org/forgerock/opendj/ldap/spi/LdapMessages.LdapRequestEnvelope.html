@@ -27,7 +27,7 @@
     catch(err) {
     }
 //-->
-var data = {"i0":10,"i1":10};
+var data = {"i0":10,"i1":10,"i2":10,"i3":10};
 var tabs = {65535:["t0","All Methods"],2:["t2","Instance Methods"],8:["t4","Concrete Methods"]};
 var altColor = "altColor";
 var rowColor = "rowColor";
@@ -173,6 +173,20 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
 <div class="block">Get the raw form of the <a href="../DN.html" title="class in org.forgerock.opendj.ldap"><code>DN</code></a> contained in the message (or null if the message doesn't contains a DN).</div>
 </td>
 </tr>
+<tr id="i2" class="altColor">
+<td class="colFirst"><code>void</code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#notifyBindResponseHandoff()">notifyBindResponseHandoff</a></span>()</code></th>
+<td class="colLast">
+<div class="block">Notifies the request handler that the final Bind response has reached the transport.</div>
+</td>
+</tr>
+<tr id="i3" class="rowColor">
+<td class="colFirst"><code>void</code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#onBindResponseHandoff(java.lang.Runnable)">onBindResponseHandoff</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/Runnable.html?is-external=true" title="class or interface in java.lang" class="externalLink">Runnable</a>&nbsp;handoff)</code></th>
+<td class="colLast">
+<div class="block">Registers an action to run when the transport takes the final Bind response for writing.</div>
+</td>
+</tr>
 </table>
 <ul class="blockList">
 <li class="blockList"><a id="methods.inherited.from.class.java.lang.Object">
@@ -214,7 +228,7 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
 <a id="getRawDn()">
 <!--   -->
 </a>
-<ul class="blockListLast">
+<ul class="blockList">
 <li class="blockList">
 <h4>getRawDn</h4>
 <pre class="methodSignature">public&nbsp;<a href="../ByteString.html" title="class in org.forgerock.opendj.ldap">ByteString</a>&nbsp;getRawDn()</pre>
@@ -223,6 +237,26 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
 <dt><span class="returnLabel">Returns:</span></dt>
 <dd>The <a href="../DN.html" title="class in org.forgerock.opendj.ldap"><code>DN</code></a> contained in request, or null if the message doesn't contains a DN.</dd>
 </dl>
+</li>
+</ul>
+<a id="onBindResponseHandoff(java.lang.Runnable)">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>onBindResponseHandoff</h4>
+<pre class="methodSignature">public&nbsp;void&nbsp;onBindResponseHandoff&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/Runnable.html?is-external=true" title="class or interface in java.lang" class="externalLink">Runnable</a>&nbsp;handoff)</pre>
+<div class="block">Registers an action to run when the transport takes the final Bind response for writing.</div>
+</li>
+</ul>
+<a id="notifyBindResponseHandoff()">
+<!--   -->
+</a>
+<ul class="blockListLast">
+<li class="blockList">
+<h4>notifyBindResponseHandoff</h4>
+<pre class="methodSignature">public&nbsp;void&nbsp;notifyBindResponseHandoff()</pre>
+<div class="block">Notifies the request handler that the final Bind response has reached the transport.</div>
 </li>
 </ul>
 </li>

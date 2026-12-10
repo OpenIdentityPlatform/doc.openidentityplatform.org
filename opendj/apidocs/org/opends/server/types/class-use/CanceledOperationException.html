@@ -233,6 +233,15 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 </td>
 </tr>
 <tr class="altColor">
+<td class="colFirst"><code>void</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">LocalBackend.</span><code><span class="memberNameLink"><a href="../../api/LocalBackend.html#deleteSubtree(org.forgerock.opendj.ldap.DN,org.opends.server.core.DeleteOperation,org.opends.server.api.LocalBackend.SubordinateDeleteCheck)">deleteSubtree</a></span>&#8203;(<a href="../../../../forgerock/opendj/ldap/DN.html" title="class in org.forgerock.opendj.ldap">DN</a>&nbsp;entryDN,
+             <a href="../../core/DeleteOperation.html" title="interface in org.opends.server.core">DeleteOperation</a>&nbsp;operation,
+             <a href="../../api/LocalBackend.SubordinateDeleteCheck.html" title="interface in org.opends.server.api">LocalBackend.SubordinateDeleteCheck</a>&nbsp;check)</code></th>
+<td class="colLast">
+<div class="block">Deletes a subtree after checking permission to delete every subordinate.</div>
+</td>
+</tr>
+<tr class="rowColor">
 <td class="colFirst"><code>abstract void</code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">LocalBackend.</span><code><span class="memberNameLink"><a href="../../api/LocalBackend.html#renameEntry(org.forgerock.opendj.ldap.DN,org.opends.server.types.Entry,org.opends.server.core.ModifyDNOperation)">renameEntry</a></span>&#8203;(<a href="../../../../forgerock/opendj/ldap/DN.html" title="class in org.forgerock.opendj.ldap">DN</a>&nbsp;currentDN,
            <a href="../Entry.html" title="class in org.opends.server.types">Entry</a>&nbsp;entry,
@@ -242,7 +251,7 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
  any subordinate entries as necessary.</div>
 </td>
 </tr>
-<tr class="rowColor">
+<tr class="altColor">
 <td class="colFirst"><code>abstract void</code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">LocalBackend.</span><code><span class="memberNameLink"><a href="../../api/LocalBackend.html#replaceEntry(org.opends.server.types.Entry,org.opends.server.types.Entry,org.opends.server.core.ModifyOperation)">replaceEntry</a></span>&#8203;(<a href="../Entry.html" title="class in org.opends.server.types">Entry</a>&nbsp;oldEntry,
             <a href="../Entry.html" title="class in org.opends.server.types">Entry</a>&nbsp;newEntry,
@@ -252,7 +261,7 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
  backend.</div>
 </td>
 </tr>
-<tr class="altColor">
+<tr class="rowColor">
 <td class="colFirst"><code>abstract void</code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">LocalBackend.</span><code><span class="memberNameLink"><a href="../../api/LocalBackend.html#search(org.opends.server.core.SearchOperation)">search</a></span>&#8203;(<a href="../../core/SearchOperation.html" title="interface in org.opends.server.core">SearchOperation</a>&nbsp;searchOperation)</code></th>
 <td class="colLast">
@@ -474,19 +483,26 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 </tr>
 <tr class="altColor">
 <td class="colFirst"><code>void</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">BackendImpl.</span><code><span class="memberNameLink"><a href="../../backends/pluggable/BackendImpl.html#deleteSubtree(org.forgerock.opendj.ldap.DN,org.opends.server.core.DeleteOperation,org.opends.server.api.LocalBackend.SubordinateDeleteCheck)">deleteSubtree</a></span>&#8203;(<a href="../../../../forgerock/opendj/ldap/DN.html" title="class in org.forgerock.opendj.ldap">DN</a>&nbsp;entryDN,
+             <a href="../../core/DeleteOperation.html" title="interface in org.opends.server.core">DeleteOperation</a>&nbsp;deleteOperation,
+             <a href="../../api/LocalBackend.SubordinateDeleteCheck.html" title="interface in org.opends.server.api">LocalBackend.SubordinateDeleteCheck</a>&nbsp;check)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr class="rowColor">
+<td class="colFirst"><code>void</code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">BackendImpl.</span><code><span class="memberNameLink"><a href="../../backends/pluggable/BackendImpl.html#renameEntry(org.forgerock.opendj.ldap.DN,org.opends.server.types.Entry,org.opends.server.core.ModifyDNOperation)">renameEntry</a></span>&#8203;(<a href="../../../../forgerock/opendj/ldap/DN.html" title="class in org.forgerock.opendj.ldap">DN</a>&nbsp;currentDN,
            <a href="../Entry.html" title="class in org.opends.server.types">Entry</a>&nbsp;entry,
            <a href="../../core/ModifyDNOperation.html" title="interface in org.opends.server.core">ModifyDNOperation</a>&nbsp;modifyDNOperation)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr class="rowColor">
+<tr class="altColor">
 <td class="colFirst"><code>void</code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">BackendImpl.</span><code><span class="memberNameLink"><a href="../../backends/pluggable/BackendImpl.html#replaceEntry(org.opends.server.types.Entry,org.opends.server.types.Entry,org.opends.server.core.ModifyOperation)">replaceEntry</a></span>&#8203;(<a href="../Entry.html" title="class in org.opends.server.types">Entry</a>&nbsp;oldEntry,
             <a href="../Entry.html" title="class in org.opends.server.types">Entry</a>&nbsp;newEntry,
             <a href="../../core/ModifyOperation.html" title="interface in org.opends.server.core">ModifyOperation</a>&nbsp;modifyOperation)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr class="altColor">
+<tr class="rowColor">
 <td class="colFirst"><code>void</code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">BackendImpl.</span><code><span class="memberNameLink"><a href="../../backends/pluggable/BackendImpl.html#search(org.opends.server.core.SearchOperation)">search</a></span>&#8203;(<a href="../../core/SearchOperation.html" title="interface in org.opends.server.core">SearchOperation</a>&nbsp;searchOperation)</code></th>
 <td class="colLast">&nbsp;</td>

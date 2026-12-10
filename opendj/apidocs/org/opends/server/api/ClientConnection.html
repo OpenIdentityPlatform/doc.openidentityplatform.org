@@ -27,7 +27,7 @@
     catch(err) {
     }
 //-->
-var data = {"i0":6,"i1":6,"i2":6,"i3":10,"i4":6,"i5":10,"i6":10,"i7":10,"i8":10,"i9":10,"i10":10,"i11":10,"i12":6,"i13":10,"i14":6,"i15":6,"i16":6,"i17":10,"i18":10,"i19":10,"i20":10,"i21":10,"i22":10,"i23":6,"i24":10,"i25":10,"i26":6,"i27":6,"i28":6,"i29":6,"i30":10,"i31":6,"i32":6,"i33":10,"i34":6,"i35":10,"i36":6,"i37":10,"i38":10,"i39":6,"i40":10,"i41":10,"i42":10,"i43":10,"i44":10,"i45":10,"i46":9,"i47":10,"i48":6,"i49":10,"i50":10,"i51":6,"i52":10,"i53":10,"i54":6,"i55":10,"i56":10,"i57":6,"i58":6,"i59":6,"i60":6,"i61":10,"i62":10,"i63":10,"i64":10,"i65":10,"i66":10,"i67":10,"i68":10,"i69":10,"i70":10,"i71":6,"i72":10,"i73":10};
+var data = {"i0":6,"i1":6,"i2":6,"i3":10,"i4":6,"i5":10,"i6":10,"i7":10,"i8":10,"i9":10,"i10":10,"i11":10,"i12":6,"i13":10,"i14":6,"i15":6,"i16":6,"i17":10,"i18":10,"i19":10,"i20":10,"i21":10,"i22":10,"i23":6,"i24":10,"i25":10,"i26":6,"i27":6,"i28":6,"i29":6,"i30":10,"i31":6,"i32":6,"i33":10,"i34":6,"i35":10,"i36":6,"i37":10,"i38":10,"i39":6,"i40":10,"i41":10,"i42":10,"i43":10,"i44":10,"i45":10,"i46":9,"i47":10,"i48":6,"i49":10,"i50":10,"i51":6,"i52":10,"i53":10,"i54":10,"i55":6,"i56":10,"i57":10,"i58":10,"i59":6,"i60":6,"i61":6,"i62":6,"i63":10,"i64":10,"i65":10,"i66":10,"i67":10,"i68":10,"i69":10,"i70":10,"i71":10,"i72":10,"i73":6,"i74":10,"i75":10};
 var tabs = {65535:["t0","All Methods"],1:["t1","Static Methods"],2:["t2","Instance Methods"],4:["t3","Abstract Methods"],8:["t4","Concrete Methods"]};
 var altColor = "altColor";
 var rowColor = "rowColor";
@@ -689,13 +689,20 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
 </td>
 </tr>
 <tr id="i53" class="rowColor">
+<td class="colFirst"><code>boolean</code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#prepareBindResponse(org.opends.server.core.BindOperation)">prepareBindResponse</a></span>&#8203;(<a href="../core/BindOperation.html" title="interface in org.opends.server.core">BindOperation</a>&nbsp;operation)</code></th>
+<td class="colLast">
+<div class="block">Reserves resources needed to send the Bind response and run its callback.</div>
+</td>
+</tr>
+<tr id="i54" class="altColor">
 <td class="colFirst"><code>void</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#registerPersistentSearch(org.opends.server.core.PersistentSearch)">registerPersistentSearch</a></span>&#8203;(<a href="../core/PersistentSearch.html" title="class in org.opends.server.core">PersistentSearch</a>&nbsp;persistentSearch)</code></th>
 <td class="colLast">
 <div class="block">Registers the provided persistent search for this client.</div>
 </td>
 </tr>
-<tr id="i54" class="altColor">
+<tr id="i55" class="rowColor">
 <td class="colFirst"><code>abstract boolean</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#removeOperationInProgress(int)">removeOperationInProgress</a></span>&#8203;(int&nbsp;messageID)</code></th>
 <td class="colLast">
@@ -703,14 +710,22 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
  progress for this client connection.</div>
 </td>
 </tr>
-<tr id="i55" class="rowColor">
+<tr id="i56" class="altColor">
 <td class="colFirst"><code>boolean</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#removeOperationInProgress(org.opends.server.types.Operation)">removeOperationInProgress</a></span>&#8203;(<a href="../types/Operation.html" title="interface in org.opends.server.types">Operation</a>&nbsp;operation)</code></th>
 <td class="colLast">
 <div class="block">Removes a completed operation from this connection.</div>
 </td>
 </tr>
-<tr id="i56" class="altColor">
+<tr id="i57" class="rowColor">
+<td class="colFirst"><code>void</code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#sendBindResponse(org.opends.server.core.BindOperation,java.lang.Runnable)">sendBindResponse</a></span>&#8203;(<a href="../core/BindOperation.html" title="interface in org.opends.server.core">BindOperation</a>&nbsp;operation,
+                <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/Runnable.html?is-external=true" title="class or interface in java.lang" class="externalLink">Runnable</a>&nbsp;afterResponse)</code></th>
+<td class="colLast">
+<div class="block">Submits a Bind response, resumes request admission, and invokes the continuation.</div>
+</td>
+</tr>
+<tr id="i58" class="altColor">
 <td class="colFirst"><code>boolean</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#sendIntermediateResponse(org.opends.server.types.IntermediateResponse)">sendIntermediateResponse</a></span>&#8203;(<a href="../types/IntermediateResponse.html" title="class in org.opends.server.types">IntermediateResponse</a>&nbsp;intermediateResponse)</code></th>
 <td class="colLast">
@@ -718,14 +733,14 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
  response message and sends it to the client.</div>
 </td>
 </tr>
-<tr id="i57" class="rowColor">
+<tr id="i59" class="rowColor">
 <td class="colFirst"><code>protected abstract boolean</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#sendIntermediateResponseMessage(org.opends.server.types.IntermediateResponse)">sendIntermediateResponseMessage</a></span>&#8203;(<a href="../types/IntermediateResponse.html" title="class in org.opends.server.types">IntermediateResponse</a>&nbsp;intermediateResponse)</code></th>
 <td class="colLast">
 <div class="block">Sends the provided intermediate response message to the client.</div>
 </td>
 </tr>
-<tr id="i58" class="altColor">
+<tr id="i60" class="altColor">
 <td class="colFirst"><code>abstract void</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#sendResponse(org.opends.server.types.Operation)">sendResponse</a></span>&#8203;(<a href="../types/Operation.html" title="interface in org.opends.server.types">Operation</a>&nbsp;operation)</code></th>
 <td class="colLast">
@@ -733,7 +748,7 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
  provided operation.</div>
 </td>
 </tr>
-<tr id="i59" class="rowColor">
+<tr id="i61" class="rowColor">
 <td class="colFirst"><code>abstract void</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#sendSearchEntry(org.opends.server.core.SearchOperation,org.opends.server.types.SearchResultEntry)">sendSearchEntry</a></span>&#8203;(<a href="../core/SearchOperation.html" title="interface in org.opends.server.core">SearchOperation</a>&nbsp;searchOperation,
                <a href="../types/SearchResultEntry.html" title="class in org.opends.server.types">SearchResultEntry</a>&nbsp;searchEntry)</code></th>
@@ -741,7 +756,7 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
 <div class="block">Sends the provided search result entry to the client.</div>
 </td>
 </tr>
-<tr id="i60" class="altColor">
+<tr id="i62" class="altColor">
 <td class="colFirst"><code>abstract boolean</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#sendSearchReference(org.opends.server.core.SearchOperation,org.opends.server.types.SearchResultReference)">sendSearchReference</a></span>&#8203;(<a href="../core/SearchOperation.html" title="interface in org.opends.server.core">SearchOperation</a>&nbsp;searchOperation,
                    <a href="../types/SearchResultReference.html" title="class in org.opends.server.types">SearchResultReference</a>&nbsp;searchReference)</code></th>
@@ -749,7 +764,7 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
 <div class="block">Sends the provided search result reference to the client.</div>
 </td>
 </tr>
-<tr id="i61" class="rowColor">
+<tr id="i63" class="rowColor">
 <td class="colFirst"><code>void</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#setAuthenticationInfo(org.opends.server.types.AuthenticationInfo)">setAuthenticationInfo</a></span>&#8203;(<a href="../types/AuthenticationInfo.html" title="class in org.opends.server.types">AuthenticationInfo</a>&nbsp;authenticationInfo)</code></th>
 <td class="colLast">
@@ -757,7 +772,7 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
  performed for this connection.</div>
 </td>
 </tr>
-<tr id="i62" class="altColor">
+<tr id="i64" class="altColor">
 <td class="colFirst"><code>void</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#setIdleTimeLimit(long)">setIdleTimeLimit</a></span>&#8203;(long&nbsp;idleTimeLimit)</code></th>
 <td class="colLast">
@@ -766,7 +781,7 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
  be disconnected.</div>
 </td>
 </tr>
-<tr id="i63" class="rowColor">
+<tr id="i65" class="rowColor">
 <td class="colFirst"><code>void</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#setLookthroughLimit(int)">setLookthroughLimit</a></span>&#8203;(int&nbsp;lookthroughLimit)</code></th>
 <td class="colLast">
@@ -774,7 +789,7 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
  be checked for matches during a search.</div>
 </td>
 </tr>
-<tr id="i64" class="altColor">
+<tr id="i66" class="altColor">
 <td class="colFirst"><code>void</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#setMustChangePassword(boolean)">setMustChangePassword</a></span>&#8203;(boolean&nbsp;mustChangePassword)</code></th>
 <td class="colLast">
@@ -783,7 +798,7 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
  anything else.</div>
 </td>
 </tr>
-<tr id="i65" class="rowColor">
+<tr id="i67" class="rowColor">
 <td class="colFirst"><code>void</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#setSASLAuthStateInfo(java.lang.Object)">setSASLAuthStateInfo</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/Object.html?is-external=true" title="class or interface in java.lang" class="externalLink">Object</a>&nbsp;saslAuthState)</code></th>
 <td class="colLast">
@@ -791,7 +806,7 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
  processing multi-stage SASL binds.</div>
 </td>
 </tr>
-<tr id="i66" class="altColor">
+<tr id="i68" class="altColor">
 <td class="colFirst"><code>void</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#setSizeLimit(int)">setSizeLimit</a></span>&#8203;(int&nbsp;sizeLimit)</code></th>
 <td class="colLast">
@@ -799,7 +814,7 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
  performed using this client connection.</div>
 </td>
 </tr>
-<tr id="i67" class="rowColor">
+<tr id="i69" class="rowColor">
 <td class="colFirst"><code>void</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#setTimeLimit(int)">setTimeLimit</a></span>&#8203;(int&nbsp;timeLimit)</code></th>
 <td class="colLast">
@@ -807,7 +822,7 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
  performed using this client connection.</div>
 </td>
 </tr>
-<tr id="i68" class="altColor">
+<tr id="i70" class="altColor">
 <td class="colFirst"><code>void</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#setUnauthenticated()">setUnauthenticated</a></span>()</code></th>
 <td class="colLast">
@@ -815,19 +830,19 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
  client is unauthenticated.</div>
 </td>
 </tr>
-<tr id="i69" class="rowColor">
+<tr id="i71" class="rowColor">
 <td class="colFirst"><code><a href="ClientConnection.Transaction.html" title="class in org.opends.server.api">ClientConnection.Transaction</a></code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#startTransaction()">startTransaction</a></span>()</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr id="i70" class="altColor">
+<tr id="i72" class="altColor">
 <td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a></code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#toString()">toString</a></span>()</code></th>
 <td class="colLast">
 <div class="block">Retrieves a string representation of this client connection.</div>
 </td>
 </tr>
-<tr id="i71" class="rowColor">
+<tr id="i73" class="rowColor">
 <td class="colFirst"><code>abstract void</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#toString(java.lang.StringBuilder)">toString</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/StringBuilder.html?is-external=true" title="class or interface in java.lang" class="externalLink">StringBuilder</a>&nbsp;buffer)</code></th>
 <td class="colLast">
@@ -835,7 +850,7 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
  provided buffer.</div>
 </td>
 </tr>
-<tr id="i72" class="altColor">
+<tr id="i74" class="altColor">
 <td class="colFirst"><code>void</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#updateAuthenticationInfo(org.opends.server.types.Entry,org.opends.server.types.Entry)">updateAuthenticationInfo</a></span>&#8203;(<a href="../types/Entry.html" title="class in org.opends.server.types">Entry</a>&nbsp;oldEntry,
                         <a href="../types/Entry.html" title="class in org.opends.server.types">Entry</a>&nbsp;newEntry)</code></th>
@@ -845,7 +860,7 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
  version.</div>
 </td>
 </tr>
-<tr id="i73" class="rowColor">
+<tr id="i75" class="rowColor">
 <td class="colFirst"><code>protected void</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#updatePrivileges(org.opends.server.types.Entry,boolean)">updatePrivileges</a></span>&#8203;(<a href="../types/Entry.html" title="class in org.opends.server.types">Entry</a>&nbsp;entry,
                 boolean&nbsp;isRoot)</code></th>
@@ -1290,6 +1305,40 @@ protected final&nbsp;void&nbsp;finalizeConnectionInternal()</pre>
 <dl>
 <dt><span class="paramLabel">Parameters:</span></dt>
 <dd><code>operation</code> - The operation for which to send the response.</dd>
+</dl>
+</li>
+</ul>
+<a id="prepareBindResponse(org.opends.server.core.BindOperation)">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>prepareBindResponse</h4>
+<pre class="methodSignature">public&nbsp;boolean&nbsp;prepareBindResponse&#8203;(<a href="../core/BindOperation.html" title="interface in org.opends.server.core">BindOperation</a>&nbsp;operation)</pre>
+<div class="block">Reserves resources needed to send the Bind response and run its callback.
+ A Bind that cannot reserve capacity returns BUSY before running its workflow.</div>
+<dl>
+<dt><span class="paramLabel">Parameters:</span></dt>
+<dd><code>operation</code> - The Bind operation being processed.</dd>
+<dt><span class="returnLabel">Returns:</span></dt>
+<dd>Whether the Bind can proceed.</dd>
+</dl>
+</li>
+</ul>
+<a id="sendBindResponse(org.opends.server.core.BindOperation,java.lang.Runnable)">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>sendBindResponse</h4>
+<pre class="methodSignature">public&nbsp;void&nbsp;sendBindResponse&#8203;(<a href="../core/BindOperation.html" title="interface in org.opends.server.core">BindOperation</a>&nbsp;operation,
+                             <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/Runnable.html?is-external=true" title="class or interface in java.lang" class="externalLink">Runnable</a>&nbsp;afterResponse)</pre>
+<div class="block">Submits a Bind response, resumes request admission, and invokes the continuation.
+ Connections that defer submission also defer request admission and the continuation.</div>
+<dl>
+<dt><span class="paramLabel">Parameters:</span></dt>
+<dd><code>operation</code> - The Bind operation for which to send the response.</dd>
+<dd><code>afterResponse</code> - The action to run after submitting the response, or null.</dd>
 </dl>
 </li>
 </ul>

@@ -182,7 +182,7 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
 <td class="colFirst"><code>static void</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#main(java.lang.String%5B%5D)">main</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a>[]&nbsp;args)</code></th>
 <td class="colLast">
-<div class="block">Invokes the net start on the service corresponding to this server.</div>
+<div class="block">Starts the Windows service corresponding to this server.</div>
 </td>
 </tr>
 <tr id="i1" class="rowColor">
@@ -190,8 +190,7 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#startWindowsService(java.io.OutputStream,java.io.OutputStream)">startWindowsService</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/io/OutputStream.html?is-external=true" title="class or interface in java.io" class="externalLink">OutputStream</a>&nbsp;outStream,
                    <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/io/OutputStream.html?is-external=true" title="class or interface in java.io" class="externalLink">OutputStream</a>&nbsp;errStream)</code></th>
 <td class="colLast">
-<div class="block">Invokes the net start on the service corresponding to this server, it
- writes information and error messages in the provided streams.</div>
+<div class="block">Starts the Windows service corresponding to this server.</div>
 </td>
 </tr>
 </table>
@@ -244,7 +243,7 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
 <li class="blockList">
 <h4>main</h4>
 <pre class="methodSignature">public static&nbsp;void&nbsp;main&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a>[]&nbsp;args)</pre>
-<div class="block">Invokes the net start on the service corresponding to this server.</div>
+<div class="block">Starts the Windows service corresponding to this server.</div>
 <dl>
 <dt><span class="paramLabel">Parameters:</span></dt>
 <dd><code>args</code> - The command-line arguments provided to this program.</dd>
@@ -259,18 +258,14 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
 <h4>startWindowsService</h4>
 <pre class="methodSignature">public static&nbsp;int&nbsp;startWindowsService&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/io/OutputStream.html?is-external=true" title="class or interface in java.io" class="externalLink">OutputStream</a>&nbsp;outStream,
                                       <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/io/OutputStream.html?is-external=true" title="class or interface in java.io" class="externalLink">OutputStream</a>&nbsp;errStream)</pre>
-<div class="block">Invokes the net start on the service corresponding to this server, it
- writes information and error messages in the provided streams.</div>
+<div class="block">Starts the Windows service corresponding to this server.</div>
 <dl>
 <dt><span class="paramLabel">Parameters:</span></dt>
 <dd><code>outStream</code> - The stream to write standard output messages.</dd>
 <dd><code>errStream</code> - The stream to write error messages.</dd>
 <dt><span class="returnLabel">Returns:</span></dt>
-<dd><CODE>SERVICE_START_SUCCESSFUL</CODE>,
-         <CODE>SERVICE_NOT_FOUND</CODE>,
-         <CODE>SERVICE_ALREADY_STARTED</CODE> or
-         <CODE>SERVICE_START_ERROR</CODE> depending on whether the service
-         could be stopped or not.</dd>
+<dd>The service startup result. Code 105 indicates temporary contention
+         with offline cryptographic initialization.</dd>
 </dl>
 </li>
 </ul>

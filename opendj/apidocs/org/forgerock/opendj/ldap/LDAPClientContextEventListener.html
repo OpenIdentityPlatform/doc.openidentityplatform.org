@@ -239,8 +239,8 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
 <dl>
 <dt><span class="paramLabel">Parameters:</span></dt>
 <dd><code>context</code> - The <a href="LDAPClientContext.html" title="interface in org.forgerock.opendj.ldap"><code>LDAPClientContext</code></a> which has been disconnected</dd>
-<dd><code>resultCode</code> - The result code which was included with the disconnect notification, or <code>null</code> if no
-            disconnect notification was sent.</dd>
+<dd><code>resultCode</code> - The result code supplied by the server for the disconnect, or <code>null</code> if none was supplied.
+            The code may be supplied even if no disconnect notification was sent.</dd>
 <dd><code>diagnosticMessage</code> - The diagnostic message, which may be empty or <code>null</code> indicating that none was provided.</dd>
 </dl>
 </li>

@@ -27,7 +27,7 @@
     catch(err) {
     }
 //-->
-var data = {"i0":6,"i1":6,"i2":6,"i3":6,"i4":6,"i5":6,"i6":6,"i7":6,"i8":6,"i9":6,"i10":6,"i11":6,"i12":6};
+var data = {"i0":6,"i1":6,"i2":6,"i3":6,"i4":6,"i5":6,"i6":6,"i7":6,"i8":6,"i9":6,"i10":6,"i11":6,"i12":6,"i13":6};
 var tabs = {65535:["t0","All Methods"],2:["t2","Instance Methods"],4:["t3","Abstract Methods"]};
 var altColor = "altColor";
 var rowColor = "rowColor";
@@ -234,12 +234,19 @@ extends <a href="../../../config/Configuration.html" title="interface in org.for
 </tr>
 <tr id="i11" class="rowColor">
 <td class="colFirst"><code>boolean</code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#isAllowLegacyKeyUnwrapping()">isAllowLegacyKeyUnwrapping</a></span>()</code></th>
+<td class="colLast">
+<div class="block">Gets the "allow-legacy-key-unwrapping" property.</div>
+</td>
+</tr>
+<tr id="i12" class="altColor">
+<td class="colFirst"><code>boolean</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#isSSLEncryption()">isSSLEncryption</a></span>()</code></th>
 <td class="colLast">
 <div class="block">Gets the "ssl-encryption" property.</div>
 </td>
 </tr>
-<tr id="i12" class="altColor">
+<tr id="i13" class="rowColor">
 <td class="colFirst"><code>void</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#removeChangeListener(org.forgerock.opendj.config.server.ConfigurationChangeListener)">removeChangeListener</a></span>&#8203;(<a href="../../../config/server/ConfigurationChangeListener.html" title="interface in org.forgerock.opendj.config.server">ConfigurationChangeListener</a>&lt;<a href="CryptoManagerCfg.html" title="interface in org.forgerock.opendj.server.config.server">CryptoManagerCfg</a>&gt;&nbsp;listener)</code></th>
 <td class="colLast">
@@ -311,6 +318,28 @@ extends <a href="../../../config/Configuration.html" title="interface in org.for
 <dl>
 <dt><span class="paramLabel">Parameters:</span></dt>
 <dd><code>listener</code> - The Crypto Manager configuration change listener.</dd>
+</dl>
+</li>
+</ul>
+<a id="isAllowLegacyKeyUnwrapping()">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>isAllowLegacyKeyUnwrapping</h4>
+<pre class="methodSignature">boolean&nbsp;isAllowLegacyKeyUnwrapping()</pre>
+<div class="block">Gets the "allow-legacy-key-unwrapping" property.
+ <p>
+ Allows existing symmetric keys with legacy wrapping algorithms to
+ be read during migration.
+ <p>
+ The crypto manager rewraps imported legacy keys for this instance
+ using the configured key wrapping transformation. Disable this
+ property once all replicas have migrated their keys. New key
+ wrapping always requires RSA-OAEP or RSASVE.</div>
+<dl>
+<dt><span class="returnLabel">Returns:</span></dt>
+<dd>Returns the value of the "allow-legacy-key-unwrapping" property.</dd>
 </dl>
 </li>
 </ul>
@@ -386,7 +415,7 @@ extends <a href="../../../config/Configuration.html" title="interface in org.for
  server. This value must be the same for all server instances in a
  replication topology.
  <p>
- Besides the transformations of the Java runtime, the value
+ RSA-OAEP and RSASVE are supported for new key wrapping. The value
  RSASVE/KDF-SHA256/AESKWP selects a scheme built on the hybrid key
  transport of NIST SP 800-56B Rev. 2, section 9.3, without a nonce
  of the receiving server, for a Java runtime which offers no

@@ -273,6 +273,14 @@ implements <a href="ConnectionFactory.html" title="interface in org.forgerock.op
 </td>
 </tr>
 <tr class="rowColor">
+<td class="colFirst"><code>static org.forgerock.util.Option&lt;<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a>&gt;</code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#SSL_PEER_HOST">SSL_PEER_HOST</a></span></code></th>
+<td class="colLast">
+<div class="block">Specifies the peer host used by the TLS engine, for example to advertise
+ the server name when the factory connects to a resolved address.</div>
+</td>
+</tr>
+<tr class="altColor">
 <td class="colFirst"><code>static org.forgerock.util.Option&lt;<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/Boolean.html?is-external=true" title="class or interface in java.lang" class="externalLink">Boolean</a>&gt;</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#SSL_USE_STARTTLS">SSL_USE_STARTTLS</a></span></code></th>
 <td class="colLast">
@@ -547,6 +555,18 @@ implements <a href="ConnectionFactory.html" title="interface in org.forgerock.op
  <p>
  By default no SSL context will be used, indicating that connections will not be secured. If an SSL context is set
  then connections will be secured using either SSL or StartTLS depending on <a href="#SSL_USE_STARTTLS"><code>SSL_USE_STARTTLS</code></a>.</div>
+</li>
+</ul>
+<a id="SSL_PEER_HOST">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>SSL_PEER_HOST</h4>
+<pre>public static final&nbsp;org.forgerock.util.Option&lt;<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a>&gt; SSL_PEER_HOST</pre>
+<div class="block">Specifies the peer host used by the TLS engine, for example to advertise
+ the server name when the factory connects to a resolved address.
+ The default leaves peer identification to the transport.</div>
 </li>
 </ul>
 <a id="SSL_ENABLED_CIPHER_SUITES">

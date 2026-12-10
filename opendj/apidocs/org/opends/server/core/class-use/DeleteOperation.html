@@ -120,59 +120,66 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 </td>
 </tr>
 <tr class="altColor">
+<th class="colFirst" scope="row"><a href="#org.opends.server.authorization.dseecompat">org.opends.server.authorization.dseecompat</a></th>
+<td class="colLast">
+<div class="block">Contains the Directory Server Sun Java System Directory Server Enterprise
+ Edition (dseecompat) compatability access control handler implementation.</div>
+</td>
+</tr>
+<tr class="rowColor">
 <th class="colFirst" scope="row"><a href="#org.opends.server.backends">org.opends.server.backends</a></th>
 <td class="colLast">
 <div class="block">Contains various Directory Server backend implementations.</div>
 </td>
 </tr>
-<tr class="rowColor">
+<tr class="altColor">
 <th class="colFirst" scope="row"><a href="#org.opends.server.backends.pluggable">org.opends.server.backends.pluggable</a></th>
 <td class="colLast">
 <div class="block">Contains the code for implementing Directory Server pluggable storage backends.</div>
 </td>
 </tr>
-<tr class="altColor">
+<tr class="rowColor">
 <th class="colFirst" scope="row"><a href="#org.opends.server.backends.task">org.opends.server.backends.task</a></th>
 <td class="colLast">
 <div class="block">Contains the code for the Directory Server backend that provides an interface
  for executing administrative tasks.</div>
 </td>
 </tr>
-<tr class="rowColor">
+<tr class="altColor">
 <th class="colFirst" scope="row"><a href="#org.opends.server.core">org.opends.server.core</a></th>
 <td class="colLast">
 <div class="block">Contains various classes that comprise the core of the Directory Server
  codebase.</div>
 </td>
 </tr>
-<tr class="altColor">
+<tr class="rowColor">
 <th class="colFirst" scope="row"><a href="#org.opends.server.loggers">org.opends.server.loggers</a></th>
 <td class="colLast">
 <div class="block">Contains implementations of Directory Server access, error, and debug
  loggers.</div>
 </td>
 </tr>
-<tr class="rowColor">
+<tr class="altColor">
 <th class="colFirst" scope="row"><a href="#org.opends.server.plugins">org.opends.server.plugins</a></th>
 <td class="colLast">
 <div class="block">Contains the implementation for various Directory Server plugins.</div>
 </td>
 </tr>
-<tr class="altColor">
+<tr class="rowColor">
 <th class="colFirst" scope="row"><a href="#org.opends.server.protocols.internal">org.opends.server.protocols.internal</a></th>
 <td class="colLast">
 <div class="block">Contains the implementation for the "internal" connection handler
  and its associated classes.</div>
 </td>
 </tr>
-<tr class="rowColor">
+<tr class="altColor">
 <th class="colFirst" scope="row"><a href="#org.opends.server.replication.protocol">org.opends.server.replication.protocol</a></th>
 <td class="colLast">
 <div class="block">This package contains the code used by the replication server and by the
  code running on the Directory Server side to exchange their information.</div>
 </td>
 </tr>
-<tr class="altColor">
+<tr class="rowColor">
 <th class="colFirst" scope="row"><a href="#org.opends.server.workflowelement.localbackend">org.opends.server.workflowelement.localbackend</a></th>
 <td class="colLast">
 <div class="block">This package contains source for the local backend workflow element, which
@@ -206,6 +213,23 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <div class="block">Removes the specified entry from this backend.</div>
 </td>
 </tr>
+<tr class="rowColor">
+<td class="colFirst"><code>void</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">LocalBackend.</span><code><span class="memberNameLink"><a href="../../api/LocalBackend.html#deleteSubtree(org.forgerock.opendj.ldap.DN,org.opends.server.core.DeleteOperation,org.opends.server.api.LocalBackend.SubordinateDeleteCheck)">deleteSubtree</a></span>&#8203;(<a href="../../../../forgerock/opendj/ldap/DN.html" title="class in org.forgerock.opendj.ldap">DN</a>&nbsp;entryDN,
+             <a href="../DeleteOperation.html" title="interface in org.opends.server.core">DeleteOperation</a>&nbsp;operation,
+             <a href="../../api/LocalBackend.SubordinateDeleteCheck.html" title="interface in org.opends.server.api">LocalBackend.SubordinateDeleteCheck</a>&nbsp;check)</code></th>
+<td class="colLast">
+<div class="block">Deletes a subtree after checking permission to delete every subordinate.</div>
+</td>
+</tr>
+<tr class="altColor">
+<td class="colFirst"><code>boolean</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">AccessControlHandler.</span><code><span class="memberNameLink"><a href="../../api/AccessControlHandler.html#isAllowed(org.opends.server.core.DeleteOperation,org.opends.server.types.Entry)">isAllowed</a></span>&#8203;(<a href="../DeleteOperation.html" title="interface in org.opends.server.core">DeleteOperation</a>&nbsp;deleteOperation,
+         <a href="../../types/Entry.html" title="class in org.opends.server.types">Entry</a>&nbsp;subordinate)</code></th>
+<td class="colLast">
+<div class="block">Indicates whether the delete operation's authorization identity can delete a subordinate entry.</div>
+</td>
+</tr>
 </tbody>
 </table>
 </section>
@@ -231,6 +255,29 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <div class="block">Performs any necessary processing that should be done whenever a
  subordinate entry is deleted as part of subtree delete operation.</div>
 </td>
+</tr>
+</tbody>
+</table>
+</section>
+</li>
+<li class="blockList">
+<section><a id="org.opends.server.authorization.dseecompat">
+<!--   -->
+</a>
+<h3>Uses of <a href="../DeleteOperation.html" title="interface in org.opends.server.core">DeleteOperation</a> in <a href="../../authorization/dseecompat/package-summary.html">org.opends.server.authorization.dseecompat</a></h3>
+<table class="useSummary">
+<caption><span>Methods in <a href="../../authorization/dseecompat/package-summary.html">org.opends.server.authorization.dseecompat</a> with parameters of type <a href="../DeleteOperation.html" title="interface in org.opends.server.core">DeleteOperation</a></span><span class="tabEnd">&nbsp;</span></caption>
+<tr>
+<th class="colFirst" scope="col">Modifier and Type</th>
+<th class="colSecond" scope="col">Method</th>
+<th class="colLast" scope="col">Description</th>
+</tr>
+<tbody>
+<tr class="altColor">
+<td class="colFirst"><code>boolean</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">AciHandler.</span><code><span class="memberNameLink"><a href="../../authorization/dseecompat/AciHandler.html#isAllowed(org.opends.server.core.DeleteOperation,org.opends.server.types.Entry)">isAllowed</a></span>&#8203;(<a href="../DeleteOperation.html" title="interface in org.opends.server.core">DeleteOperation</a>&nbsp;operation,
+         <a href="../../types/Entry.html" title="class in org.opends.server.types">Entry</a>&nbsp;subordinate)</code></th>
+<td class="colLast">&nbsp;</td>
 </tr>
 </tbody>
 </table>
@@ -309,6 +356,27 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
            <a href="../DeleteOperation.html" title="interface in org.opends.server.core">DeleteOperation</a>&nbsp;deleteOperation)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
+<tr class="altColor">
+<td class="colFirst"><code>void</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">LDIFBackend.</span><code><span class="memberNameLink"><a href="../../backends/LDIFBackend.html#deleteSubtree(org.forgerock.opendj.ldap.DN,org.opends.server.core.DeleteOperation,org.opends.server.api.LocalBackend.SubordinateDeleteCheck)">deleteSubtree</a></span>&#8203;(<a href="../../../../forgerock/opendj/ldap/DN.html" title="class in org.forgerock.opendj.ldap">DN</a>&nbsp;entryDN,
+             <a href="../DeleteOperation.html" title="interface in org.opends.server.core">DeleteOperation</a>&nbsp;deleteOperation,
+             <a href="../../api/LocalBackend.SubordinateDeleteCheck.html" title="interface in org.opends.server.api">LocalBackend.SubordinateDeleteCheck</a>&nbsp;check)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr class="rowColor">
+<td class="colFirst"><code>void</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">MemoryBackend.</span><code><span class="memberNameLink"><a href="../../backends/MemoryBackend.html#deleteSubtree(org.forgerock.opendj.ldap.DN,org.opends.server.core.DeleteOperation,org.opends.server.api.LocalBackend.SubordinateDeleteCheck)">deleteSubtree</a></span>&#8203;(<a href="../../../../forgerock/opendj/ldap/DN.html" title="class in org.forgerock.opendj.ldap">DN</a>&nbsp;entryDN,
+             <a href="../DeleteOperation.html" title="interface in org.opends.server.core">DeleteOperation</a>&nbsp;deleteOperation,
+             <a href="../../api/LocalBackend.SubordinateDeleteCheck.html" title="interface in org.opends.server.api">LocalBackend.SubordinateDeleteCheck</a>&nbsp;check)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr class="altColor">
+<td class="colFirst"><code>void</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">NullBackend.</span><code><span class="memberNameLink"><a href="../../backends/NullBackend.html#deleteSubtree(org.forgerock.opendj.ldap.DN,org.opends.server.core.DeleteOperation,org.opends.server.api.LocalBackend.SubordinateDeleteCheck)">deleteSubtree</a></span>&#8203;(<a href="../../../../forgerock/opendj/ldap/DN.html" title="class in org.forgerock.opendj.ldap">DN</a>&nbsp;entryDN,
+             <a href="../DeleteOperation.html" title="interface in org.opends.server.core">DeleteOperation</a>&nbsp;deleteOperation,
+             <a href="../../api/LocalBackend.SubordinateDeleteCheck.html" title="interface in org.opends.server.api">LocalBackend.SubordinateDeleteCheck</a>&nbsp;check)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
 </tbody>
 </table>
 </section>
@@ -330,6 +398,13 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <td class="colFirst"><code>void</code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">BackendImpl.</span><code><span class="memberNameLink"><a href="../../backends/pluggable/BackendImpl.html#deleteEntry(org.forgerock.opendj.ldap.DN,org.opends.server.core.DeleteOperation)">deleteEntry</a></span>&#8203;(<a href="../../../../forgerock/opendj/ldap/DN.html" title="class in org.forgerock.opendj.ldap">DN</a>&nbsp;entryDN,
            <a href="../DeleteOperation.html" title="interface in org.opends.server.core">DeleteOperation</a>&nbsp;deleteOperation)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr class="rowColor">
+<td class="colFirst"><code>void</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">BackendImpl.</span><code><span class="memberNameLink"><a href="../../backends/pluggable/BackendImpl.html#deleteSubtree(org.forgerock.opendj.ldap.DN,org.opends.server.core.DeleteOperation,org.opends.server.api.LocalBackend.SubordinateDeleteCheck)">deleteSubtree</a></span>&#8203;(<a href="../../../../forgerock/opendj/ldap/DN.html" title="class in org.forgerock.opendj.ldap">DN</a>&nbsp;entryDN,
+             <a href="../DeleteOperation.html" title="interface in org.opends.server.core">DeleteOperation</a>&nbsp;deleteOperation,
+             <a href="../../api/LocalBackend.SubordinateDeleteCheck.html" title="interface in org.opends.server.api">LocalBackend.SubordinateDeleteCheck</a>&nbsp;check)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
 </tbody>

@@ -9291,6 +9291,34 @@ Severity: ERROR
 +
 Message: This Java runtime does not provide the key wrapping transformation %s: %s. The key-wrapping-transformation property of the crypto manager must name a transformation which the runtime supports.
 
+[#log-ref-log-ref-ERR_CRYPTOMGR_KEY_WRAPPING_TRANSFORMATION_DISALLOWED_767]
+ID: 767::
+
+Severity: ERROR
++
+Message: The key wrapping transformation %s is disallowed by policy. The key-wrapping-transformation property of the crypto manager must name an RSA-OAEP or RSASVE transformation.
+
+[#log-ref-log-ref-ERR_DSCORE_OFFLINE_CRYPTO_IN_PROGRESS_769]
+ID: 769::
+
+Severity: ERROR
++
+Message: An offline tool is initializing cryptographic services. Retry starting the Directory Server after the tool finishes.
+
+[#log-ref-log-ref-ERR_REQUEST_DN_TOO_LONG_771]
+ID: 771::
+
+Severity: ERROR
++
+Message: The request DN exceeds the maximum encoded length of %d bytes.
+
+[#log-ref-log-ref-ERR_REQUEST_DN_TOO_DEEP_772]
+ID: 772::
+
+Severity: ERROR
++
+Message: The request DN exceeds the maximum depth of %d RDNs.
+
 --
 
 [#EXTENSION]
@@ -16842,6 +16870,13 @@ ID: 116::
 Severity: ERROR
 +
 Message: The changes made by the add schema file task failed schema validation: %s.
+
+[#log-ref-log-ref-ERR_TASK_REPLICATION_INSUFFICIENT_PRIVILEGES_117]
+ID: 117::
+
+Severity: ERROR
++
+Message: You need the data-sync or config-write privilege to submit a replication task.
 
 --
 

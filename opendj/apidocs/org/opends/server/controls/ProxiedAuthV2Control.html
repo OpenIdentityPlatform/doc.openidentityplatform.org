@@ -27,8 +27,8 @@
     catch(err) {
     }
 //-->
-var data = {"i0":10,"i1":10,"i2":10,"i3":10};
-var tabs = {65535:["t0","All Methods"],2:["t2","Instance Methods"],8:["t4","Concrete Methods"]};
+var data = {"i0":9,"i1":10,"i2":10,"i3":10,"i4":10};
+var tabs = {65535:["t0","All Methods"],1:["t1","Static Methods"],2:["t2","Instance Methods"],8:["t4","Concrete Methods"]};
 var altColor = "altColor";
 var rowColor = "rowColor";
 var tableTab = "tableTab";
@@ -216,13 +216,20 @@ extends <a href="../types/Control.html" title="class in org.opends.server.types"
 </a>
 <h3>Method Summary</h3>
 <table class="memberSummary">
-<caption><span id="t0" class="activeTableTab"><span>All Methods</span><span class="tabEnd">&nbsp;</span></span><span id="t2" class="tableTab"><span><a href="javascript:show(2);">Instance Methods</a></span><span class="tabEnd">&nbsp;</span></span><span id="t4" class="tableTab"><span><a href="javascript:show(8);">Concrete Methods</a></span><span class="tabEnd">&nbsp;</span></span></caption>
+<caption><span id="t0" class="activeTableTab"><span>All Methods</span><span class="tabEnd">&nbsp;</span></span><span id="t1" class="tableTab"><span><a href="javascript:show(1);">Static Methods</a></span><span class="tabEnd">&nbsp;</span></span><span id="t2" class="tableTab"><span><a href="javascript:show(2);">Instance Methods</a></span><span class="tabEnd">&nbsp;</span></span><span id="t4" class="tableTab"><span><a href="javascript:show(8);">Concrete Methods</a></span><span class="tabEnd">&nbsp;</span></span></caption>
 <tr>
 <th class="colFirst" scope="col">Modifier and Type</th>
 <th class="colSecond" scope="col">Method</th>
 <th class="colLast" scope="col">Description</th>
 </tr>
 <tr id="i0" class="altColor">
+<td class="colFirst"><code>static org.forgerock.i18n.LocalizableMessage</code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#getAccountUsabilityError(org.opends.server.types.Entry)">getAccountUsabilityError</a></span>&#8203;(<a href="../types/Entry.html" title="class in org.opends.server.types">Entry</a>&nbsp;userEntry)</code></th>
+<td class="colLast">
+<div class="block">Evaluates the account state for proxied authorization.</div>
+</td>
+</tr>
+<tr id="i1" class="rowColor">
 <td class="colFirst"><code><a href="../types/Entry.html" title="class in org.opends.server.types">Entry</a></code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#getAuthorizationEntry()">getAuthorizationEntry</a></span>()</code></th>
 <td class="colLast">
@@ -230,14 +237,14 @@ extends <a href="../types/Control.html" title="class in org.opends.server.types"
  control.</div>
 </td>
 </tr>
-<tr id="i1" class="rowColor">
+<tr id="i2" class="altColor">
 <td class="colFirst"><code><a href="../../../forgerock/opendj/ldap/ByteString.html" title="class in org.forgerock.opendj.ldap">ByteString</a></code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#getAuthorizationID()">getAuthorizationID</a></span>()</code></th>
 <td class="colLast">
 <div class="block">Retrieves the authorization ID for this proxied authorization V2 control.</div>
 </td>
 </tr>
-<tr id="i2" class="altColor">
+<tr id="i3" class="rowColor">
 <td class="colFirst"><code>void</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#toString(java.lang.StringBuilder)">toString</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/StringBuilder.html?is-external=true" title="class or interface in java.lang" class="externalLink">StringBuilder</a>&nbsp;buffer)</code></th>
 <td class="colLast">
@@ -245,7 +252,7 @@ extends <a href="../types/Control.html" title="class in org.opends.server.types"
  buffer.</div>
 </td>
 </tr>
-<tr id="i3" class="rowColor">
+<tr id="i4" class="altColor">
 <td class="colFirst"><code>protected void</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#writeValue(org.forgerock.opendj.io.ASN1Writer)">writeValue</a></span>&#8203;(<a href="../../../forgerock/opendj/io/ASN1Writer.html" title="interface in org.forgerock.opendj.io">ASN1Writer</a>&nbsp;writer)</code></th>
 <td class="colLast">
@@ -402,6 +409,25 @@ extends <a href="../types/Control.html" title="class in org.opends.server.types"
 <dd><code><a href="../types/DirectoryException.html" title="class in org.opends.server.types">DirectoryException</a></code> - If the target user does not exist or is not
                               available for use, or if a problem occurs
                               while making the determination.</dd>
+</dl>
+</li>
+</ul>
+<a id="getAccountUsabilityError(org.opends.server.types.Entry)">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>getAccountUsabilityError</h4>
+<pre class="methodSignature">public static&nbsp;org.forgerock.i18n.LocalizableMessage&nbsp;getAccountUsabilityError&#8203;(<a href="../types/Entry.html" title="class in org.opends.server.types">Entry</a>&nbsp;userEntry)
+                                                                      throws <a href="../types/DirectoryException.html" title="class in org.opends.server.types">DirectoryException</a></pre>
+<div class="block">Evaluates the account state for proxied authorization.</div>
+<dl>
+<dt><span class="paramLabel">Parameters:</span></dt>
+<dd><code>userEntry</code> - The resolved user entry.</dd>
+<dt><span class="returnLabel">Returns:</span></dt>
+<dd>The reason for denying authorization, or <code>null</code> if the account is usable.</dd>
+<dt><span class="throwsLabel">Throws:</span></dt>
+<dd><code><a href="../types/DirectoryException.html" title="class in org.opends.server.types">DirectoryException</a></code> - If the authentication policy cannot be evaluated.</dd>
 </dl>
 </li>
 </ul>
