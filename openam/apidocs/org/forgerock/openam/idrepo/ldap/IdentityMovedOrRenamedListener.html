@@ -27,8 +27,8 @@
     catch(err) {
     }
 //-->
-var data = {"i0":6};
-var tabs = {65535:["t0","All Methods"],2:["t2","Instance Methods"],4:["t3","Abstract Methods"]};
+var data = {"i0":18,"i1":6};
+var tabs = {65535:["t0","All Methods"],2:["t2","Instance Methods"],4:["t3","Abstract Methods"],16:["t5","Default Methods"]};
 var altColor = "altColor";
 var rowColor = "rowColor";
 var tableTab = "tableTab";
@@ -129,7 +129,7 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 </dl>
 <hr>
 <pre>public interface <span class="typeNameLabel">IdentityMovedOrRenamedListener</span></pre>
-<div class="block">Interface describing interactions when a watched identity is moved or renamed.</div>
+<div class="block">Listener for moves, renames, and deletions of watched identities.</div>
 </li>
 </ul>
 </div>
@@ -144,13 +144,20 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 </a>
 <h3>Method Summary</h3>
 <table class="memberSummary">
-<caption><span id="t0" class="activeTableTab"><span>All Methods</span><span class="tabEnd">&nbsp;</span></span><span id="t2" class="tableTab"><span><a href="javascript:show(2);">Instance Methods</a></span><span class="tabEnd">&nbsp;</span></span><span id="t3" class="tableTab"><span><a href="javascript:show(4);">Abstract Methods</a></span><span class="tabEnd">&nbsp;</span></span></caption>
+<caption><span id="t0" class="activeTableTab"><span>All Methods</span><span class="tabEnd">&nbsp;</span></span><span id="t2" class="tableTab"><span><a href="javascript:show(2);">Instance Methods</a></span><span class="tabEnd">&nbsp;</span></span><span id="t3" class="tableTab"><span><a href="javascript:show(4);">Abstract Methods</a></span><span class="tabEnd">&nbsp;</span></span><span id="t5" class="tableTab"><span><a href="javascript:show(16);">Default Methods</a></span><span class="tabEnd">&nbsp;</span></span></caption>
 <tr>
 <th class="colFirst" scope="col">Modifier and Type</th>
 <th class="colSecond" scope="col">Method</th>
 <th class="colLast" scope="col">Description</th>
 </tr>
 <tr id="i0" class="altColor">
+<td class="colFirst"><code>default void</code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#identityDeleted(org.forgerock.opendj.ldap.DN)">identityDeleted</a></span>&#8203;(org.forgerock.opendj.ldap.DN&nbsp;deletedDN)</code></th>
+<td class="colLast">
+<div class="block">Called when an identity is deleted from the identity store.</div>
+</td>
+</tr>
+<tr id="i1" class="rowColor">
 <td class="colFirst"><code>void</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#identityMovedOrRenamed(org.forgerock.opendj.ldap.DN)">identityMovedOrRenamed</a></span>&#8203;(org.forgerock.opendj.ldap.DN&nbsp;previousDN)</code></th>
 <td class="colLast">
@@ -177,7 +184,7 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <a id="identityMovedOrRenamed(org.forgerock.opendj.ldap.DN)">
 <!--   -->
 </a>
-<ul class="blockListLast">
+<ul class="blockList">
 <li class="blockList">
 <h4>identityMovedOrRenamed</h4>
 <pre class="methodSignature">void&nbsp;identityMovedOrRenamed&#8203;(org.forgerock.opendj.ldap.DN&nbsp;previousDN)</pre>
@@ -185,6 +192,21 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <dl>
 <dt><span class="paramLabel">Parameters:</span></dt>
 <dd><code>previousDN</code> - The DN of the identity before the move or rename</dd>
+</dl>
+</li>
+</ul>
+<a id="identityDeleted(org.forgerock.opendj.ldap.DN)">
+<!--   -->
+</a>
+<ul class="blockListLast">
+<li class="blockList">
+<h4>identityDeleted</h4>
+<pre class="methodSignature">default&nbsp;void&nbsp;identityDeleted&#8203;(org.forgerock.opendj.ldap.DN&nbsp;deletedDN)</pre>
+<div class="block">Called when an identity is deleted from the identity store. The default implementation
+ forwards the deleted DN to the same callback used for moves and renames.</div>
+<dl>
+<dt><span class="paramLabel">Parameters:</span></dt>
+<dd><code>deletedDN</code> - The DN of the deleted identity</dd>
 </dl>
 </li>
 </ul>

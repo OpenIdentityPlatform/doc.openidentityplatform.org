@@ -3523,7 +3523,7 @@ assertion.</div>
 <dt><span class="memberNameLink"><a href="org/forgerock/openam/idrepo/ldap/psearch/DJLDAPv3PersistentSearch.html#addMovedOrRenamedListener(org.forgerock.openam.idrepo.ldap.IdentityMovedOrRenamedListener)">addMovedOrRenamedListener(IdentityMovedOrRenamedListener)</a></span> - Method in class org.forgerock.openam.idrepo.ldap.psearch.<a href="org/forgerock/openam/idrepo/ldap/psearch/DJLDAPv3PersistentSearch.html" title="class in org.forgerock.openam.idrepo.ldap.psearch">DJLDAPv3PersistentSearch</a></dt>
 <dd>
 <div class="block">Adds an <a href="org/forgerock/openam/idrepo/ldap/IdentityMovedOrRenamedListener.html" title="interface in org.forgerock.openam.idrepo.ldap"><code>IdentityMovedOrRenamedListener</code></a> object, which needs to be notified about persistent search results
- where the identity has been renamed or moved.</div>
+ where the identity has been renamed, moved, or deleted.</div>
 </dd>
 <dt><span class="memberNameLink"><a href="com/iplanet/am/sdk/AMGroup.html#addNestedGroups(java.util.Set)">addNestedGroups(Set)</a></span> - Method in interface com.iplanet.am.sdk.<a href="com/iplanet/am/sdk/AMGroup.html" title="interface in com.iplanet.am.sdk">AMGroup</a></dt>
 <dd>
@@ -124881,6 +124881,12 @@ objects in the <code>Evidence</code></div>
 <div class="block">Deletes, (based on configuration), the resource servers policy application, policies and
  resource sets.</div>
 </dd>
+<dt><span class="memberNameLink"><a href="org/forgerock/openam/idrepo/ldap/DJLDAPv3Repo.html#identityDeleted(org.forgerock.opendj.ldap.DN)">identityDeleted(DN)</a></span> - Method in class org.forgerock.openam.idrepo.ldap.<a href="org/forgerock/openam/idrepo/ldap/DJLDAPv3Repo.html" title="class in org.forgerock.openam.idrepo.ldap">DJLDAPv3Repo</a></dt>
+<dd>&nbsp;</dd>
+<dt><span class="memberNameLink"><a href="org/forgerock/openam/idrepo/ldap/IdentityMovedOrRenamedListener.html#identityDeleted(org.forgerock.opendj.ldap.DN)">identityDeleted(DN)</a></span> - Method in interface org.forgerock.openam.idrepo.ldap.<a href="org/forgerock/openam/idrepo/ldap/IdentityMovedOrRenamedListener.html" title="interface in org.forgerock.openam.idrepo.ldap">IdentityMovedOrRenamedListener</a></dt>
+<dd>
+<div class="block">Called when an identity is deleted from the identity store.</div>
+</dd>
 <dt><a href="com/sun/identity/idsvcs/IdentityDetails.html" title="class in com.sun.identity.idsvcs"><span class="typeNameLink">IdentityDetails</span></a> - Class in <a href="com/sun/identity/idsvcs/package-summary.html">com.sun.identity.idsvcs</a></dt>
 <dd>&nbsp;</dd>
 <dt><span class="memberNameLink"><a href="com/sun/identity/idsvcs/IdentityDetails.html#%3Cinit%3E()">IdentityDetails()</a></span> - Constructor for class com.sun.identity.idsvcs.<a href="com/sun/identity/idsvcs/IdentityDetails.html" title="class in com.sun.identity.idsvcs">IdentityDetails</a></dt>
@@ -124943,16 +124949,14 @@ objects in the <code>Evidence</code></div>
 <div class="block">This is a helper class to Identity Membership Condition View Beans.</div>
 </dd>
 <dt><span class="memberNameLink"><a href="org/forgerock/openam/idrepo/ldap/DJLDAPv3Repo.html#identityMovedOrRenamed(org.forgerock.opendj.ldap.DN)">identityMovedOrRenamed(DN)</a></span> - Method in class org.forgerock.openam.idrepo.ldap.<a href="org/forgerock/openam/idrepo/ldap/DJLDAPv3Repo.html" title="class in org.forgerock.openam.idrepo.ldap">DJLDAPv3Repo</a></dt>
-<dd>
-<div class="block">Called if an identity has been renamed or moved within the identity store.</div>
-</dd>
+<dd>&nbsp;</dd>
 <dt><span class="memberNameLink"><a href="org/forgerock/openam/idrepo/ldap/IdentityMovedOrRenamedListener.html#identityMovedOrRenamed(org.forgerock.opendj.ldap.DN)">identityMovedOrRenamed(DN)</a></span> - Method in interface org.forgerock.openam.idrepo.ldap.<a href="org/forgerock/openam/idrepo/ldap/IdentityMovedOrRenamedListener.html" title="interface in org.forgerock.openam.idrepo.ldap">IdentityMovedOrRenamedListener</a></dt>
 <dd>
 <div class="block">Called if an identity has been renamed or moved within the identity store.</div>
 </dd>
 <dt><a href="org/forgerock/openam/idrepo/ldap/IdentityMovedOrRenamedListener.html" title="interface in org.forgerock.openam.idrepo.ldap"><span class="typeNameLink">IdentityMovedOrRenamedListener</span></a> - Interface in <a href="org/forgerock/openam/idrepo/ldap/package-summary.html">org.forgerock.openam.idrepo.ldap</a></dt>
 <dd>
-<div class="block">Interface describing interactions when a watched identity is moved or renamed.</div>
+<div class="block">Listener for moves, renames, and deletions of watched identities.</div>
 </dd>
 <dt><a href="org/forgerock/openam/idrepo/ldap/IdentityNotFoundException.html" title="class in org.forgerock.openam.idrepo.ldap"><span class="typeNameLink">IdentityNotFoundException</span></a> - Exception in <a href="org/forgerock/openam/idrepo/ldap/package-summary.html">org.forgerock.openam.idrepo.ldap</a></dt>
 <dd>&nbsp;</dd>
